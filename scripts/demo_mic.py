@@ -41,6 +41,7 @@ import torch
 from kws.data import CLASSES, SILENCE, TARGET_WORDS, UNKNOWN, load_wav_int16
 from kws.features import FeatureConfig, FrontEnd
 from kws.quant import input_spec_from_onnx, quantize_features
+from kws.utils import portable_path
 
 RATE = 16000
 HOP = RATE // 10  # 100 ms
@@ -144,7 +145,8 @@ def main() -> int:
     if args.replay:
         replay = load_wav_int16(args.replay, n_samples=None).astype(np.float32) / 32768.0
         args.seconds = min(args.seconds, len(replay) / RATE)
-        say(f"source: FILE REPLAY of {args.replay} ({len(replay) / RATE:.1f} s), not a microphone")
+        say(f"source: FILE REPLAY of {portable_path(args.replay)} ({len(replay) / RATE:.1f} s), "
+            "not a microphone")
     else:
         import sounddevice as sd
 

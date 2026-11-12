@@ -62,13 +62,13 @@ def main() -> int:
     ap.add_argument("--live", nargs=2, required=True)
     ap.add_argument("--replay", nargs=2, default=None)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--live-title", default="Live microphone, 20 s (MacBook Pro microphone): "
+                    "no detections, peak input amplitude 0.037")
     args = ap.parse_args()
     n = 2 if args.replay else 1
     fig, axes = plt.subplots(n, 2, figsize=(15, 3.8 * n), squeeze=False,
                              gridspec_kw={"width_ratios": [1.15, 1]})
-    panel(axes[0, 0], axes[0, 1], Path(args.live[0]), Path(args.live[1]),
-          "Live microphone, 20 s (MacBook Pro microphone): no detections, "
-          "peak input amplitude 0.037")
+    panel(axes[0, 0], axes[0, 1], Path(args.live[0]), Path(args.live[1]), args.live_title)
     if args.replay:
         panel(axes[1, 0], axes[1, 1], Path(args.replay[0]), Path(args.replay[1]),
               "Pipeline check: file replay of ten real test clips through the same code")

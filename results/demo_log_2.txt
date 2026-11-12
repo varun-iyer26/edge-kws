@@ -1,0 +1,11 @@
+edge-kws microphone demo, 2026-11-11T21:34:23-08:00
+model tcn_w48 seed 1: models/tcn_w48_s1/model_ptq.onnx
+int8 ONNX, onnxruntime 1 thread; hop 100 ms; window 1.0 s; smoothing 5 hops; threshold 0.7; refractory 1.0 s
+source: microphone 'MacBook Pro Microphone' at 16000 Hz
+[ 25.2 s] DETECTED 'yes'  smoothed score 0.714  (raw 0.907)
+[ 37.8 s] DETECTED 'on'  smoothed score 0.754  (raw 0.753)
+[ 39.6 s] DETECTED 'up'  smoothed score 0.730  (raw 0.930)
+[ 46.2 s] DETECTED 'left'  smoothed score 0.722  (raw 0.780)
+[ 47.7 s] DETECTED 'no'  smoothed score 0.722  (raw 0.894)
+ran 600 hops over 60.0 s; per-hop front end and inference, this host: p50 1.67 ms, max 82.70 ms
+peak input amplitude 0.2151; 5 detections

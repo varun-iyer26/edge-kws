@@ -129,3 +129,17 @@ def host_context() -> dict[str, str]:
 def repo_root() -> Path:
     """Repository root, found as the parent of ``src/``."""
     return Path(__file__).resolve().parents[2]
+
+
+def portable_path(p) -> str:
+    """A path for records and logs without the account name: $KWS_ROOT, ~, or $TMPDIR prefixes."""
+    s = str(p)
+    root = os.environ.get("KWS_ROOT")
+    if root and s.startswith(root):
+        return "$KWS_ROOT" + s[len(root):]
+    home = os.path.expanduser("~")
+    if s.startswith(home):
+        return "~" + s[len(home):]
+    if s.startswith("/private/tmp/") or s.startswith("/tmp/"):
+        return "$TMPDIR/" + Path(s).name
+    return s

@@ -1,0 +1,13 @@
+name,seed,family,params_trainable,macs,test_acc,source
+dscnn_w16,0,dscnn,2732,1027392,0.770552,results/eval_corrected.csv (held-out silence)
+dscnn_w16,1,dscnn,2732,1027392,0.787935,results/eval_corrected.csv (held-out silence)
+dscnn_w16,2,dscnn,2732,1027392,0.793865,results/eval_corrected.csv (held-out silence)
+dscnn_w24,0,dscnn,4860,1733088,0.864213,results/eval_corrected.csv (held-out silence)
+dscnn_w24,1,dscnn,4860,1733088,0.859918,results/eval_corrected.csv (held-out silence)
+dscnn_w24,2,dscnn,4860,1733088,0.851738,results/eval_corrected.csv (held-out silence)
+tcn_w32,0,tcn,16844,790656,0.917382,results/eval_corrected.csv (held-out silence)
+tcn_w32,1,tcn,16844,790656,0.916564,results/eval_corrected.csv (held-out silence)
+tcn_w32,2,tcn,16844,790656,0.928016,results/eval_corrected.csv (held-out silence)
+tcn_w48,0,tcn,34476,1637568,0.931288,results/eval_corrected.csv (held-out silence)
+tcn_w48,1,tcn,34476,1637568,0.933538,results/eval_corrected.csv (held-out silence)
+tcn_w48,2,tcn,34476,1637568,0.929243,results/eval_corrected.csv (held-out silence)

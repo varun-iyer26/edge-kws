@@ -385,3 +385,33 @@ pink_noise, white_noise. Held-out noise: exercise_bike, running_tap.
   they are wide and coarse by construction.
 - Silence accuracy is 1.000 in base and no-augmentation runs; see the silence
   leakage note.
+
+## Silence leak closed for evaluation (2026-11-11, about 21:37 to 21:52)
+
+- `scripts/fix_silence.py` re-rendered the 371 validation and 408 test silence
+  items from the two held-out recordings (validation from the first half of
+  each, test from the second half), keeping item counts, order, labels, gains,
+  and one-second lengths. Non-silence rows are byte-identical (checked).
+  Corrected caches: `$KWS_CACHE_DIR/logmel40_silence_heldout`; summary:
+  `results/data/silence_heldout.json`. Nothing was retrained; training data,
+  original caches, split file, and run records are unchanged.
+- All 24 checkpoints were re-scored on both caches as eval items on the CPU
+  workers (`scripts/quantize.py --eval-only`), in about 8 minutes:
+  `results/eval_corrected.csv`. Checks: every original re-score matches its run
+  record; 11-class accuracy (silence excluded) is identical on both caches.
+- Corrected test accuracy falls by 0.1 to 1.2 points for the sweep and
+  baseline configurations, and by 4.5 to 5.2 points for the 0.5 s ablation,
+  whose corrected silence accuracy is 0.42.
+- Model selection used the leaked sets. Checkpoints were selected by the best
+  epoch on the leaked validation set, and the base configuration (tcn_w48) was
+  chosen by median test accuracy, which is selection on the test set. Checked
+  afterwards on the corrected validation set: tcn_w48 still ranks first
+  (median 0.936; worst seed 0.935 above the best tcn_w32 seed, 0.929).
+- Quantization on the corrected sets: tcn_w48, three seeds, PTQ and a 3-epoch
+  QAT fine-tune (`runs/sweep/tcn_w48_s*/quant_corrected/`). Robustness with
+  held-out noise on the corrected test set: `results/robustness_corrected.csv`,
+  `figures/robustness_corrected.pdf`. Caveat: the corrected silence clips and
+  the added robustness noise come from the same two held-out recordings.
+- Regenerated figures carry `corrected` in the file name:
+  `figures/sweep_corrected.pdf`, `figures/ablation_corrected.pdf`,
+  `figures/robustness_corrected.pdf`. The original figures remain.

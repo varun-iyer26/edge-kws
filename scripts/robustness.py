@@ -42,6 +42,7 @@ from kws.augment import mix_at_snr
 from kws.data import CLASSES, HELDOUT_NOISE, SILENCE, TARGET_WORDS, load_noise_files
 from kws.features import FeatureConfig, FrontEnd, pcm16_to_float
 from kws.quant import int8_forward, load_qmodel, quantize_input
+from kws.utils import portable_path
 
 MIN_RMS = 1e-4
 
@@ -70,6 +71,7 @@ def main() -> int:
     ap.add_argument("--noise-seed", type=int, default=0)
     ap.add_argument("--out", required=True)
     ap.add_argument("--batch", type=int, default=1024)
+    ap.add_argument("--quant-subdir", default="quant", help="where qmodel_<variant>.pt lives")
     args = ap.parse_args()
 
     cache = Path(args.cache)
@@ -117,7 +119,7 @@ def main() -> int:
                         [fe(x[i : i + args.batch]) for i in range(0, n, args.batch)]
                     )
         for variant in args.variants:
-            qpath = run / "quant" / f"qmodel_{variant}.pt"
+            qpath = run / args.quant_subdir / f"qmodel_{variant}.pt"
             if not qpath.exists():
                 print(f"skip {qpath}: not found", file=sys.stderr)
                 continue
@@ -156,6 +158,8 @@ def main() -> int:
         "silence_reference_rms": ref_level,
         "clips_using_reference": int(use_ref.sum()),
         "snr_definition": "20*log10(rms_speech/rms_noise) = 10*log10 power ratio",
+        "cache": portable_path(cache),
+        "quant_subdir": args.quant_subdir,
         "realized": realized,
     }
     out.with_suffix(".meta.json").write_text(json.dumps(meta, indent=1) + "\n")

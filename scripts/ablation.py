@@ -36,10 +36,14 @@ LABELS = {"abl_no_augment": "no augmentation", "abl_half_second": "0.5 s input",
           "abl_depth_plus1": "depth + 1"}
 
 
-def metrics(rec: dict) -> dict:
-    pc = rec["test"]["per_class_acc"]
-    return {"test_acc": rec["test"]["acc"],
-            "keyword_acc": float(np.mean([pc[w] for w in TARGET_WORDS]))}
+def metrics(rec: dict, corrected: dict | None = None) -> dict:
+    """Test metrics from the run record, or from its corrected re-score when given."""
+    if corrected is None:
+        acc, pc = rec["test"]["acc"], rec["test"]["per_class_acc"]
+    else:
+        t = corrected["caches"]["corrected"]["test"]
+        acc, pc = t["acc_float"], t["per_class_float"]
+    return {"test_acc": acc, "keyword_acc": float(np.mean([pc[w] for w in TARGET_WORDS]))}
 
 
 def bootstrap_ci(d: np.ndarray, n: int, seed: int) -> tuple[float, float]:
@@ -56,12 +60,19 @@ def main() -> int:
     ap.add_argument("--fig", required=True)
     ap.add_argument("--bootstrap", type=int, default=10000)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--corrected", action="store_true",
+                    help="use eval_corrected/eval_corrected.json (held-out silence) per run")
     args = ap.parse_args()
     runs: dict[str, dict[int, dict]] = {}
     hw: dict[str, set] = {}
     for p in sorted(Path(args.records).rglob("record.json")):
         rec = read_record(p)
-        runs.setdefault(rec["name"], {})[rec["seed"]] = metrics(rec)
+        corr = None
+        if args.corrected:
+            import json
+
+            corr = json.loads((p.parent / "eval_corrected" / "eval_corrected.json").read_text())
+        runs.setdefault(rec["name"], {})[rec["seed"]] = metrics(rec, corr)
         device = rec["gpu"]["name"] or "cpu"
         hw.setdefault(rec["name"], set()).add(f"{rec['precision_used']}/{device}")
     if args.base not in runs:
@@ -122,8 +133,10 @@ def main() -> int:
         ax.set_ylabel(title)
         ax.grid(alpha=0.3)
     axes[0].legend(fontsize=7)
-    fig.suptitle(f"Ablation from {args.base}: each seed a point (stars: base), lines join the "
-                 "same seed; three seeds per variant", fontsize=10)
+    which = ("corrected test set (held-out silence)" if args.corrected
+             else "original test set")
+    fig.suptitle(f"Ablation from {args.base}, {which}: each seed a point (stars: base), lines "
+                 "join the same seed; three seeds per variant", fontsize=10)
     fig.tight_layout()
     Path(args.fig).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(args.fig)

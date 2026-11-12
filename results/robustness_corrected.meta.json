@@ -1,0 +1,33 @@
+{
+ "noise_files": [
+  "exercise_bike.wav",
+  "running_tap.wav"
+ ],
+ "noise_seed": 0,
+ "segments_per_file": {
+  "exercise_bike.wav": 2435,
+  "running_tap.wav": 2455
+ },
+ "silence_reference_rms": 0.06406623870134354,
+ "clips_using_reference": 408,
+ "snr_definition": "20*log10(rms_speech/rms_noise) = 10*log10 power ratio",
+ "cache": "data/cache_corrected",
+ "quant_subdir": "quant_corrected",
+ "realized": {
+  "10": {
+   "clips_with_clipping": 294,
+   "median_realized_snr_db_nonsilence": 10.0,
+   "min_realized_snr_db_nonsilence": 9.999998092651367
+  },
+  "5": {
+   "clips_with_clipping": 403,
+   "median_realized_snr_db_nonsilence": 5.0,
+   "min_realized_snr_db_nonsilence": 4.999997615814209
+  },
+  "0": {
+   "clips_with_clipping": 826,
+   "median_realized_snr_db_nonsilence": 0.0,
+   "min_realized_snr_db_nonsilence": -2.070877599180676e-06
+  }
+ }
+}
