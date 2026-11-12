@@ -415,3 +415,29 @@ pink_noise, white_noise. Held-out noise: exercise_bike, running_tap.
 - Regenerated figures carry `corrected` in the file name:
   `figures/sweep_corrected.pdf`, `figures/ablation_corrected.pdf`,
   `figures/robustness_corrected.pdf`. The original figures remain.
+
+## History rewrite (2026-11-11, before any push of these commits)
+
+The nine commits after 1c8cc9b were rewritten to remove the account name from
+file paths in four generated files (`results/data/disk_usage.txt`,
+`results/demo_replay_log.txt`, and two `quant_record.json` files); every other
+change, every commit message, and the final tree (8c30753) are identical. Run,
+quantization, and evaluation records written before the rewrite quote the old
+hashes in `git_commit` and are left unchanged; this map resolves them:
+
+| old | new | commit |
+| --- | --- | --- |
+| 916b88c | 96f2a5d | Phase 1 results |
+| e3aad8d | 2e08859 | Worker: items wait for required files |
+| 6666b6b | 5c7e9e0 | Int8 quantization |
+| aeb90fe | 27b6700 | Sweep figure (quoted as aeb90fe...-dirty by 28 records) |
+| ac86913 | ffd1a69 | CPU workers, end-time fix, reports |
+| cc09d3b | 64ebdca | Ablation from tcn_w48 |
+| adedb8e | 1645495 | Microphone demo |
+| 1e98357 | 082e925 | Demo figure line wrap (quoted as 1e98357...-dirty by 3 records) |
+| 105fc70 | 189412b | Silence leak closed |
+
+The pushed commit 95ae65f still contains the account name in `BRIEF.md`
+(removed from the tree by 8270305); removing it would require rewriting
+published history and a force push, which has not been done. Git author and
+committer fields carry the account owner's address (decision D0.4).
