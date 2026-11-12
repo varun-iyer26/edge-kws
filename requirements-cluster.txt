@@ -1,0 +1,13 @@
+# Cluster environment (Linux x86_64, CUDA). Same versions as pyproject.toml;
+# torch resolves to its CUDA build from the default index on Linux. The exact
+# freeze of the installed environment is appended to results/cluster_inventory.md.
+torch==2.15.0
+numpy==2.5.4
+scipy==1.18.1
+soundfile==0.14.0
+onnx==1.23.2
+onnxruntime==1.31.1
+jsonschema==4.26.0
+matplotlib==3.11.2
+pytest==9.2.0
+ruff==0.17.4
