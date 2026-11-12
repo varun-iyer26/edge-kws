@@ -66,3 +66,14 @@ def test_item_waits_for_required_files(tmp_path):
     assert worker.claim(q, "1") is None
     gate.write_text("{}")
     assert worker.claim(q, "1").name == "1__100_gated.json"
+
+
+def test_gpu_item_is_left_for_gpu_workers(tmp_path, monkeypatch):
+    q = tmp_path / "queue"
+    for sub in worker.SUBDIRS:
+        (q / sub).mkdir(parents=True)
+    (q / "pending" / "000_probe.json").write_text(json.dumps({"needs_gpu": True}))
+    monkeypatch.delenv("CUDA_VISIBLE_DEVICES", raising=False)
+    assert worker.claim(q, "cpu1") is None
+    monkeypatch.setenv("CUDA_VISIBLE_DEVICES", "0")
+    assert worker.claim(q, "gpu1").name == "gpu1__000_probe.json"

@@ -28,7 +28,7 @@ from torch import nn
 
 from kws.augment import AugmentConfig, NoisePool, augment_batch
 from kws.budget import measure
-from kws.data import CLASSES, load_noise_files
+from kws.data import CLASSES, HELDOUT_NOISE, load_noise_files
 from kws.features import FeatureConfig, FrontEnd, pcm16_to_float
 from kws.models import ModelConfig, build_model
 from kws.records import gpu_info, write_record
@@ -151,6 +151,9 @@ class Trainer:
         self.front = FrontEnd(self.feature_cfg).to(self.device)
         self.noise_pool = None
         if self.augment_cfg.enabled and self.augment_cfg.noise_prob > 0:
+            leaked = set(self.train_noise) & set(HELDOUT_NOISE)
+            if leaked:
+                raise ValueError(f"held-out noise {sorted(leaked)} in the training noise list")
             files = load_noise_files(self.data_root, self.train_noise)
             files = {k: torch.from_numpy(v) for k, v in files.items()}
             self.noise_pool = NoisePool(files, self.feature_cfg.clip_samples, self.device)

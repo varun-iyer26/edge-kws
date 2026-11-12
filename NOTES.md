@@ -341,3 +341,29 @@ those rows cite the direct reads.
 Split sizes (seed 0, `results/data/splits_summary.json`): train 36,923,
 validation 4,445, test 4,890. Training noise: doing_the_dishes, dude_miaowing,
 pink_noise, white_noise. Held-out noise: exercise_bike, running_tap.
+
+## Silence leakage and the robustness review (2026-11-11, about 21:25)
+
+- Worker H (Haiku, code review of the mixing and noise handling; 7 tool calls,
+  all sources loaded). SNR: both `mix_noise` and `mix_at_snr` compute the gain
+  from an RMS ratio, so the SNR is a power ratio; the worker measured realized
+  SNR equal to the target on unclipped mixes. The final clip to [-1, 1] lowers
+  the noise actually added on loud clips (a 0.9-amplitude sine at 0 dB came out
+  at about 2 dB). Held-out noise: never reaches training, validation, or the
+  silence renderings, and no training noise enters the robustness noise.
+- Leak found by the worker and confirmed by the orchestrator on the full
+  splits: silence items in every split are rendered from the four training
+  noise recordings at offsets drawn independently per split. All 408 test and
+  all 371 validation silence items overlap a training silence segment from the
+  same file, with a median overlap of 97 percent of the clip (each recording is
+  about a minute long and carries about 760 training segments). Test-set
+  silence accuracy, clean or noisy, therefore measures near-duplicates of
+  training audio. Keyword and unknown clips are unaffected. Fix (not yet
+  applied): split each training noise recording into disjoint time ranges per
+  split, re-render the silence rows of the three waveform caches, retrain.
+- Applied: `Trainer.setup_data` refuses a training noise list that contains a
+  held-out file; `scripts/robustness.py` records clipped-clip counts and the
+  realized SNR per level, and its docstring states the silence base audio.
+- Provenance note: run records read the commit marker that `sync.sh` leaves on
+  the mirror when the record is written, so a sync during a run stamps that run
+  with the later marker.

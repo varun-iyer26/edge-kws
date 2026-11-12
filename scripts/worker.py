@@ -35,6 +35,8 @@ Item format (JSON)::
 
 Any item may carry ``"requires": [paths]`` (environment variables expanded);
 it stays in ``pending/`` until every path exists, and later items may run first.
+An item with ``"needs_gpu": true`` is claimed only by a worker that SLURM gave a
+GPU (``CUDA_VISIBLE_DEVICES`` set).
 
 Run records go to ``$KWS_RUNS_DIR/<group>/...``; ``scripts/pull_results.sh``
 copies them into ``results/runs/`` on the laptop.
@@ -66,10 +68,12 @@ def owner_id() -> str:
 
 
 def job_end_time() -> float | None:
-    """Unix time at which SLURM will kill this job, or None off the cluster."""
-    end = os.environ.get("SLURM_JOB_END_TIME")
-    if end and end.isdigit():
-        return float(end)
+    """Unix time at which SLURM will end this job, or None off the cluster.
+
+    ``squeue``'s end time comes first. On klone, ``SLURM_JOB_END_TIME`` was
+    measured at start time plus 60 seconds for a 30-minute job (2026-11-11), so
+    the variable is used only when ``squeue`` gives no answer.
+    """
     job = os.environ.get("SLURM_JOB_ID")
     if not job:
         return None
@@ -79,7 +83,9 @@ def job_end_time() -> float | None:
         ).stdout.strip()
         return dt.datetime.fromisoformat(out).timestamp()
     except (OSError, ValueError, subprocess.SubprocessError):
-        return None
+        pass
+    end = os.environ.get("SLURM_JOB_END_TIME")
+    return float(end) if end and end.isdigit() else None
 
 
 def live_jobs() -> set[str] | None:
@@ -110,8 +116,11 @@ def ready(path: Path) -> bool:
         item = json.loads(path.read_text())
     except (OSError, ValueError):
         return True
-    reqs = item.get("requires", []) if isinstance(item, dict) else []
-    return all(Path(os.path.expandvars(r)).exists() for r in reqs)
+    if not isinstance(item, dict):
+        return True
+    if item.get("needs_gpu") and not os.environ.get("CUDA_VISIBLE_DEVICES"):
+        return False  # left for a GPU worker
+    return all(Path(os.path.expandvars(r)).exists() for r in item.get("requires", []))
 
 
 def claim(queue: Path, me: str) -> Path | None:
@@ -188,6 +197,7 @@ class Worker:
         self.log_dir.mkdir(parents=True, exist_ok=True)
         self.me = owner_id()
         self.end = job_end_time()
+        self.end_checked = time.time()
         self.terminated = False
         self.child: subprocess.Popen | None = None
         signal.signal(signal.SIGTERM, self._on_term)
@@ -206,6 +216,9 @@ class Worker:
                 self.child.kill()
 
     def time_left(self) -> float:
+        if time.time() - self.end_checked > 300:  # the end time can move (requeue, extension)
+            self.end = job_end_time() or self.end
+            self.end_checked = time.time()
         return float("inf") if self.end is None else self.end - time.time()
 
     def near_walltime(self) -> bool:
