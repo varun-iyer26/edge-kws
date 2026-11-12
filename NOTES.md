@@ -453,8 +453,8 @@ committer fields carry the account owner's address (decision D0.4).
   a second candidate configuration; the onnxruntime latency benchmark (50
   warmup, 200 timed); the median confusion matrix of the best QAT model;
   robustness of the no-augmentation model; any on-device measurement.
-- Open: the account name in `BRIEF.md` of pushed commit 95ae65f; the CLAUDE.md
-  line on references conflicts with the dataset citation.
+- Resolved after close-out: `BRIEF.md` dropped from the whole history and the
+  CLAUDE.md references rule narrowed (see the third history rewrite below).
 
 ## Second history rewrite (2026-11-11, before the push)
 
@@ -465,3 +465,39 @@ identical (a2a6e44). The map above now gives the final hashes: 1645495 became
 9049759, 082e925 became b272dfb, 189412b became cdc2a3d, 4cc1e43 became
 d607c71, and a44ac10 became c1c97c9. Commits before the microphone demo kept
 their hashes.
+
+## Third history rewrite (2026-11-11, whole history)
+
+`BRIEF.md` was dropped from every commit (it held the account name; it had
+already been deleted from the tree, so the head tree is unchanged, 62930b9),
+and file contents and messages were scrubbed for the account name, which
+matched nothing else. Every message, author, and date is unchanged; the only
+content difference is `BRIEF.md` in the first commit. A backup bundle of the
+pre-rewrite history was kept outside the repository until the push was
+verified. Every commit hash changed; this table maps every hash quoted
+anywhere in this repository (this file, `report/AUDIT.md`, and the
+`git_commit` fields of run records) to its final hash:
+
+| final | earlier hashes, oldest first | commit |
+| --- | --- | --- |
+| ac140fb | 95ae65f | Phase 0: prompting protocol, scaffold, and cluster access |
+| d726f44 | 8270305 | Remove the one-shot brief; the project continues phase by phase |
+| 02e1736 | ee277eb | Standing rules: three-seed minimum and a three-hour time box with a wo |
+| 77bbc1d | 050cb2c | Provenance: commit marker for the cluster mirror and remote environmen |
+| 7e0db4c | a9e222a | Phase 1: dataset splits, log-mel and MFCC front end, augmentation, cac |
+| fdff75f | ed5d785 | Phase 2: model families, budget accounting, and the resumable training |
+| ae2a19d | 400d244 | Work queue: long-lived GPU workers on ckpt-all and a CUDA probe item |
+| c45181d | 1c8cc9b | Notes: worker-queue decision and the restart code review |
+| e25cfb8 | 916b88c, 96f2a5d | Phase 1 results: manifests, split summary, cache metadata, data figure |
+| 3b3b46d | e3aad8d, 2e08859 | Worker: items wait for required files; quant item kind |
+| 10fa63d | 6666b6b, 5c7e9e0 | Int8 quantization: PTQ, QAT, ONNX export, flash and liveness RAM accou |
+| 5a4bf82 | aeb90fe, 27b6700 | Sweep figure: accuracy against parameters and MACs with the Pareto fro |
+| 1d435b0 | ac86913, ffd1a69 | CPU workers, worker end-time fix, robustness and quantization reports, |
+| a4a2847 | cc09d3b, 64ebdca | Ablation from tcn_w48: 0.5 s input and no augmentation, three paired s |
+| 2c60123 | adedb8e, 1645495, 9049759 | Microphone demo: ring buffer, training front end, int8 ONNX every 100  |
+| 84cfde0 | 1e98357, 082e925, b272dfb | Wrap a long line in the demo figure script |
+| c0367d7 | 105fc70, 189412b, cdc2a3d | Close the silence leak for evaluation; re-score all checkpoints; live  |
+| acfd60e | 4cc1e43, d607c71 | Notes: hash map for the history rewrite |
+| 655afe5 | a44ac10, c1c97c9 | Report, audit, and close-out |
+| 7abf280 | 6b7af7c | Notes: final hash map after replacing the old demo image in history |
+| 05ec976 | 49f4572 | CLAUDE.md: the stand-alone rule allows the required dataset citation |

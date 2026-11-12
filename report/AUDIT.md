@@ -87,7 +87,7 @@ figures rewrote `results/ablation.csv` byte-identically.
 - Resolved before the push: the earlier, unredacted `figures/demo.png` was
   replaced in every unpushed commit that held it (see NOTES.md, second history
   rewrite).
-- `BRIEF.md` in the pushed commit 95ae65f contains the account name.
-- `CLAUDE.md` still says the project "references no other research project,
-  lab, paper, or repository", while the report now cites the dataset paper as
-  its license requires.
+- Resolved: `BRIEF.md`, which contained the account name, was dropped from the
+  whole history (see NOTES.md, third history rewrite).
+- Resolved: `CLAUDE.md` now allows the dataset citation that the license
+  requires.
