@@ -84,9 +84,9 @@ figures rewrote `results/ablation.csv` byte-identically.
 
 ## Not resolved by this audit
 
-- The earlier, unredacted `figures/demo.png` remains in unpushed commits from
-  1645495 onward; the account name is in its pixels, which a text search of the
-  history does not find.
+- Resolved before the push: the earlier, unredacted `figures/demo.png` was
+  replaced in every unpushed commit that held it (see NOTES.md, second history
+  rewrite).
 - `BRIEF.md` in the pushed commit 95ae65f contains the account name.
 - `CLAUDE.md` still says the project "references no other research project,
   lab, paper, or repository", while the report now cites the dataset paper as

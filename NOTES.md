@@ -433,9 +433,9 @@ hashes in `git_commit` and are left unchanged; this map resolves them:
 | aeb90fe | 27b6700 | Sweep figure (quoted as aeb90fe...-dirty by 28 records) |
 | ac86913 | ffd1a69 | CPU workers, end-time fix, reports |
 | cc09d3b | 64ebdca | Ablation from tcn_w48 |
-| adedb8e | 1645495 | Microphone demo |
-| 1e98357 | 082e925 | Demo figure line wrap (quoted as 1e98357...-dirty by 3 records) |
-| 105fc70 | 189412b | Silence leak closed |
+| adedb8e | 9049759 | Microphone demo |
+| 1e98357 | b272dfb | Demo figure line wrap (quoted as 1e98357...-dirty by 3 records) |
+| 105fc70 | cdc2a3d | Silence leak closed |
 
 The pushed commit 95ae65f still contains the account name in `BRIEF.md`
 (removed from the tree by 8270305); removing it would require rewriting
@@ -453,6 +453,15 @@ committer fields carry the account owner's address (decision D0.4).
   a second candidate configuration; the onnxruntime latency benchmark (50
   warmup, 200 timed); the median confusion matrix of the best QAT model;
   robustness of the no-augmentation model; any on-device measurement.
-- Open: the account name in the pixels of the earlier `figures/demo.png` in
-  unpushed history and in `BRIEF.md` of pushed commit 95ae65f; the CLAUDE.md
+- Open: the account name in `BRIEF.md` of pushed commit 95ae65f; the CLAUDE.md
   line on references conflicts with the dataset citation.
+
+## Second history rewrite (2026-11-11, before the push)
+
+The earlier `figures/demo.png` showed the account name as rendered text, which
+a text search cannot find. Its blob was replaced by the re-rendered image in
+every unpushed commit that held it; nothing else changed, and the final tree is
+identical (a2a6e44). The map above now gives the final hashes: 1645495 became
+9049759, 082e925 became b272dfb, 189412b became cdc2a3d, 4cc1e43 became
+d607c71, and a44ac10 became c1c97c9. Commits before the microphone demo kept
+their hashes.
