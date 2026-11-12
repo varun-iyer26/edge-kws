@@ -28,6 +28,9 @@ slurm/logs/
 *.out
 *.err
 
+# Commit marker written by scripts/sync.sh for the cluster mirror.
+.git_commit
+
 # OS and editor files.
 .DS_Store
 .vscode/

@@ -63,11 +63,21 @@ def sha256_file(path: str | Path, chunk_size: int = 1 << 20) -> str:
 
 
 def git_commit(repo_root: str | Path | None = None) -> str | None:
-    """Current commit hash, or None when the code is not inside a git checkout."""
+    """Current commit hash, with a ``-dirty`` suffix when the tree had uncommitted changes.
+
+    Inside a git checkout the hash is always read from git, even when a stale
+    ``.git_commit`` from an earlier sync is present. On the cluster mirror,
+    which has no ``.git``, ``scripts/sync.sh`` leaves the hash in a
+    ``.git_commit`` file at the repository root, and that file is read instead.
+    """
+    root = Path(repo_root or Path(__file__).resolve().parents[2])
+    marker = root / ".git_commit"
+    if not (root / ".git").exists():
+        return (marker.read_text().strip() or None) if marker.is_file() else None
     try:
         out = subprocess.run(
             ["git", "rev-parse", "HEAD"],
-            cwd=repo_root,
+            cwd=root,
             capture_output=True,
             text=True,
             check=True,
@@ -75,7 +85,23 @@ def git_commit(repo_root: str | Path | None = None) -> str | None:
         )
     except (subprocess.SubprocessError, FileNotFoundError, OSError):
         return None
-    return out.stdout.strip() or None
+    commit = out.stdout.strip()
+    if not commit:
+        return None
+    try:
+        status = subprocess.run(
+            ["git", "status", "--porcelain"],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            check=True,
+            timeout=10,
+        )
+        if status.stdout.strip():
+            commit += "-dirty"
+    except (subprocess.SubprocessError, FileNotFoundError, OSError):
+        pass
+    return commit
 
 
 def slurm_context() -> dict[str, str | None]:

@@ -145,3 +145,72 @@ checkpoint partition is heterogeneous.
 - No conda on the login node; the project installs `uv` and a standalone
   CPython 3.11 under its own tools directory instead (no changes to the home
   directory or shell startup files).
+
+## Remote Python environment (`scripts/setup_remote.sh`, 2026-11-11)
+
+CPython 3.12.16 (standalone build managed by `uv` 0.13.7) in a virtual
+environment under the project tree; 8.2 GB on disk, almost all of it the CUDA
+runtime libraries that the torch wheel depends on. `uv pip freeze`:
+
+```
+attrs==26.1.0
+cffi==2.1.1
+contourpy==1.4.0
+cuda-bindings==13.5.0
+cuda-pathfinder==1.8.6
+cuda-toolkit==13.2.2
+cycler==0.12.1
+filelock==4.2.10
+flatbuffers==25.12.19
+fonttools==4.68.0
+fsspec==2026.9.0
+iniconfig==2.3.1
+jinja2==3.1.6
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+kiwisolver==1.5.1
+markupsafe==3.0.4
+matplotlib==3.11.2
+ml-dtypes==0.6.0
+mpmath==1.3.0
+networkx==3.7
+numpy==2.5.4
+nvidia-cublas==13.4.1.3
+nvidia-cuda-cccl==13.3.5.0.6
+nvidia-cuda-cupti==13.2.86
+nvidia-cuda-nvrtc==13.2.86
+nvidia-cuda-runtime==13.2.86
+nvidia-cudnn-cu13==9.26.0.51
+nvidia-cufft==12.2.0.57
+nvidia-cufile==1.17.1.22
+nvidia-cusolver==12.2.0.11
+nvidia-cusparse==12.7.10.12
+nvidia-cusparselt-cu13==0.8.1
+nvidia-nccl-cu13==2.30.7
+nvidia-nvjitlink==13.5.37
+nvidia-nvshmem-cu13==3.7.2
+nvidia-nvtx==13.2.86
+onnx==1.23.2
+onnxruntime==1.31.1
+packaging==26.3
+pillow==13.0.0
+pluggy==1.7.0
+protobuf==7.36.2
+pycparser==3.12
+pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.2.0
+python-dateutil==4.0.0
+referencing==0.37.0
+rpds-py==2026.9.1
+ruff==0.17.4
+scipy==1.18.1
+setuptools==84.2.1
+soundfile==0.14.0
+sympy==1.14.0
+torch==2.15.0
+triton==3.9.0
+typing-extensions==4.16.0
+tzdata==2026.6
+torch.version.cuda 13.2 cudnn 92600
+```

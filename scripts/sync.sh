@@ -6,6 +6,10 @@ set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # shellcheck source=scripts/remote_env.sh
 source "$HERE/scripts/remote_env.sh"
+# Leave the commit hash for run records; the mirror has no .git directory.
+COMMIT="$(git -C "$HERE" rev-parse HEAD 2>/dev/null || echo unknown)"
+if [ -n "$(git -C "$HERE" status --porcelain 2>/dev/null)" ]; then COMMIT="$COMMIT-dirty"; fi
+echo "$COMMIT" > "$HERE/.git_commit"
 rsync -az --delete \
   --exclude '.git/' --exclude '.venv/' --exclude 'data/' --exclude 'cache/' \
   --exclude 'checkpoints/' --exclude '__pycache__/' --exclude '.pytest_cache/' \
