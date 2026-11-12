@@ -1,0 +1,232 @@
+[
+ {
+  "id": 126,
+  "report_line": 29,
+  "value": "0.449",
+  "context": " loss is silence: the 0.5 s models classify only 0.417 (0.417, 0.373, 0.449) of held-out-noise silence clips correc",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 127,
+  "report_line": 29,
+  "value": "0.990",
+  "context": "417, 0.373, 0.449) of held-out-noise silence clips correctly, against 0.990 (0.990, 0.993, 0.985) on the leaked set",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 128,
+  "report_line": 29,
+  "value": "0.990",
+  "context": "373, 0.449) of held-out-noise silence clips correctly, against 0.990 (0.990, 0.993, 0.985) on the leaked set (resul",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 129,
+  "report_line": 29,
+  "value": "0.993",
+  "context": "449) of held-out-noise silence clips correctly, against 0.990 (0.990, 0.993, 0.985) on the leaked set (results/eval",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 130,
+  "report_line": 29,
+  "value": "0.985",
+  "context": " held-out-noise silence clips correctly, against 0.990 (0.990, 0.993, 0.985) on the leaked set (results/eval_correc",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 131,
+  "report_line": 29,
+  "value": "0.5",
+  "context": "On keyword clips alone the 0.5 s input costs −9.41, −9.62, and −10.13 ",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 132,
+  "report_line": 29,
+  "value": "−9.41",
+  "context": "On keyword clips alone the 0.5 s input costs −9.41, −9.62, and −10.13 points (results/abla",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 133,
+  "report_line": 29,
+  "value": "−9.62",
+  "context": "On keyword clips alone the 0.5 s input costs −9.41, −9.62, and −10.13 points (results/ablation_co",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 134,
+  "report_line": 29,
+  "value": "−10.13",
+  "context": "On keyword clips alone the 0.5 s input costs −9.41, −9.62, and −10.13 points (results/ablation_corrected.csv)",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 135,
+  "report_line": 31,
+  "value": "0.931",
+  "context": "On the corrected test set the float models score 0.931 (0.931, 0.934, 0.929), post-training qu",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 136,
+  "report_line": 31,
+  "value": "0.931",
+  "context": "On the corrected test set the float models score 0.931 (0.931, 0.934, 0.929), post-training quantizat",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 137,
+  "report_line": 31,
+  "value": "0.934",
+  "context": "On the corrected test set the float models score 0.931 (0.931, 0.934, 0.929), post-training quantization 0.9",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 138,
+  "report_line": 31,
+  "value": "0.929",
+  "context": "On the corrected test set the float models score 0.931 (0.931, 0.934, 0.929), post-training quantization 0.930 (0.9",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 139,
+  "report_line": 31,
+  "value": "0.930",
+  "context": " models score 0.931 (0.931, 0.934, 0.929), post-training quantization 0.930 (0.930, 0.934, 0.929), and three epochs",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 140,
+  "report_line": 31,
+  "value": "0.930",
+  "context": " score 0.931 (0.931, 0.934, 0.929), post-training quantization 0.930 (0.930, 0.934, 0.929), and three epochs of qua",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 141,
+  "report_line": 31,
+  "value": "0.934",
+  "context": "0.931 (0.931, 0.934, 0.929), post-training quantization 0.930 (0.930, 0.934, 0.929), and three epochs of quantizati",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 142,
+  "report_line": 31,
+  "value": "0.929",
+  "context": "0.931, 0.934, 0.929), post-training quantization 0.930 (0.930, 0.934, 0.929), and three epochs of quantization-awar",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 143,
+  "report_line": 31,
+  "value": "0.932",
+  "context": "0.930, 0.934, 0.929), and three epochs of quantization-aware training 0.932 (0.935, 0.932, 0.932) (results/runs/swe",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 144,
+  "report_line": 31,
+  "value": "0.935",
+  "context": "0.934, 0.929), and three epochs of quantization-aware training 0.932 (0.935, 0.932, 0.932) (results/runs/sweep/tcn_",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 145,
+  "report_line": 31,
+  "value": "0.932",
+  "context": "0.929), and three epochs of quantization-aware training 0.932 (0.935, 0.932, 0.932) (results/runs/sweep/tcn_w48_s{0",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 146,
+  "report_line": 31,
+  "value": "0.932",
+  "context": " and three epochs of quantization-aware training 0.932 (0.935, 0.932, 0.932) (results/runs/sweep/tcn_w48_s{0,1,2}/q",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 147,
+  "report_line": 31,
+  "value": "0",
+  "context": "re training 0.932 (0.935, 0.932, 0.932) (results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json)",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 148,
+  "report_line": 31,
+  "value": "1",
+  "context": " training 0.932 (0.935, 0.932, 0.932) (results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json).",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 149,
+  "report_line": 31,
+  "value": "2",
+  "context": "raining 0.932 (0.935, 0.932, 0.932) (results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json).",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 150,
+  "report_line": 31,
+  "value": "36,292",
+  "context": "The exported int8 graph needs 36,292 bytes of flash and 6,272 bytes of peak ",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json"
+  ]
+ }
+]

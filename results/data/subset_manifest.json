@@ -1,6 +1,6 @@
 {
  "subset": true,
- "purpose": "local unit tests only; not used for any reported number",
+ "purpose": "local unit tests and the live demo replay check (ten test-split clips, results/demo_replay_log.txt); not used for any other reported number",
  "n_clips": 2000,
  "seed": 0,
  "per_word_per_split": {

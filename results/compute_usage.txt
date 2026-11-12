@@ -1,0 +1,23 @@
+# Compute allocated to this project's SLURM jobs, 2026-11-11 19:00 to the end of the study (sacct -X; allocation, not utilization)
+jobid|name|partition|state|elapsed|gpus|cpus
+43161462|kws-probe|ckpt|COMPLETED|00:00:01|1|1
+43162824|kws-data|ckpt|COMPLETED|00:58:47|0|4
+43162853|kws-cuda-probe|ckpt-all|COMPLETED|00:00:55|1|2
+43164636|kws-worker|ckpt-all|COMPLETED|00:00:01|1|4
+43164637|kws-worker|ckpt-all|CANCELLED|00:19:50|1|4
+43166861|kws-worker-cpu|ckpt|COMPLETED|00:00:02|0|16
+43166862|kws-worker-cpu|ckpt|COMPLETED|00:00:02|0|16
+43166863|kws-worker-cpu|ckpt|COMPLETED|00:00:02|0|16
+43166864|kws-worker-cpu|ckpt|COMPLETED|00:00:02|0|16
+43166865|kws-worker-cpu|ckpt|COMPLETED|00:00:02|0|16
+43166866|kws-worker-cpu|ckpt|COMPLETED|00:00:02|0|16
+43166894|wrap|ckpt|COMPLETED|00:00:00|0|1
+43166968|kws-worker-cpu|ckpt|COMPLETED|00:54:52|0|16
+43166969|kws-worker-cpu|ckpt|COMPLETED|00:54:52|0|16
+43166970|kws-worker-cpu|ckpt|COMPLETED|00:54:48|0|16
+43166971|kws-worker-cpu|ckpt|COMPLETED|00:54:48|0|16
+43166972|kws-worker-cpu|ckpt|COMPLETED|00:54:52|0|16
+43166973|kws-worker-cpu|ckpt|COMPLETED|00:54:52|0|16
+43167000|kws-worker|ckpt-all|CANCELLED|00:15:43|1|4
+total GPU-hours allocated: 0.61
+total CPU core-hours allocated: 94.1

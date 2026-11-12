@@ -56,11 +56,15 @@ def main() -> int:
         ax.set_xticks(x, [s if s == "clean" else f"{s} dB" for s in snrs])
         ax.set_xlabel("SNR, held-out noise (exercise bike, running tap)")
         ax.set_title(title)
+        if col == "acc_silence":
+            ax.text(0.03, 0.04, "base clips and added noise share the\ntwo held-out recordings; "
+                    "the rise\nwith noise is an artifact of that", transform=ax.transAxes,
+                    fontsize=7, va="bottom")
         ax.grid(alpha=0.3)
     axes[0].set_ylabel("int8 test accuracy (fraction)")
     axes[0].legend(fontsize=7, loc="lower left")
-    fig.suptitle("Robustness to unseen background noise; faint lines are individual seeds, "
-                 "bold lines the median; dotted line at 0.90", fontsize=10)
+    fig.suptitle("int8 accuracy under held-out background noise, corrected test set; faint lines "
+                 "are individual seeds, bold lines the median; dotted line at 0.90", fontsize=10)
     fig.tight_layout()
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(args.out)

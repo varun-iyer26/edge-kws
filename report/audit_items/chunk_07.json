@@ -1,0 +1,246 @@
+[
+ {
+  "id": 151,
+  "report_line": 31,
+  "value": "6,272",
+  "context": "The exported int8 graph needs 36,292 bytes of flash and 6,272 bytes of peak activation memory, agains",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 152,
+  "report_line": 31,
+  "value": "65,536",
+  "context": "f flash and 6,272 bytes of peak activation memory, against budgets of 65,536 and 32,768 (results/runs/sweep/tcn_w48_",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 153,
+  "report_line": 31,
+  "value": "32,768",
+  "context": " 6,272 bytes of peak activation memory, against budgets of 65,536 and 32,768 (results/runs/sweep/tcn_w48_s0/quant_co",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 154,
+  "report_line": 31,
+  "value": "4,890",
+  "context": "e project's PyTorch integer path produce identical int8 logits on all 4,890 test clips for every seed and both vari",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s*/quant_corrected/quant_record.json"
+  ]
+ },
+ {
+  "id": 155,
+  "report_line": 31,
+  "value": "27,368",
+  "context": "The over-budget reference needs 27,368 bytes of flash but 78,720 bytes of peak",
+  "cited": [
+   "results/runs/baseline/baseline_s0/quant/quant_record.json"
+  ]
+ },
+ {
+  "id": 156,
+  "report_line": 31,
+  "value": "78,720",
+  "context": "The over-budget reference needs 27,368 bytes of flash but 78,720 bytes of peak activation memory, more t",
+  "cited": [
+   "results/runs/baseline/baseline_s0/quant/quant_record.json"
+  ]
+ },
+ {
+  "id": 157,
+  "report_line": 33,
+  "value": "0.930",
+  "context": "After post-training quantization its accuracy is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.9",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 158,
+  "report_line": 33,
+  "value": "0.930",
+  "context": "After post-training quantization its accuracy is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.9",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 159,
+  "report_line": 33,
+  "value": "0.934",
+  "context": "After post-training quantization its accuracy is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.8",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 160,
+  "report_line": 33,
+  "value": "0.929",
+  "context": "After post-training quantization its accuracy is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at ",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 161,
+  "report_line": 33,
+  "value": "0.904",
+  "context": "ining quantization its accuracy is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 162,
+  "report_line": 33,
+  "value": "0.904",
+  "context": "uantization its accuracy is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, ",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 163,
+  "report_line": 33,
+  "value": "0.909",
+  "context": "tion its accuracy is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, ",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 164,
+  "report_line": 33,
+  "value": "0.893",
+  "context": "s accuracy is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) ",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 165,
+  "report_line": 33,
+  "value": "10",
+  "context": " is 0.930 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 166,
+  "report_line": 33,
+  "value": "0.884",
+  "context": "30 (0.930, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.84",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 167,
+  "report_line": 33,
+  "value": "0.884",
+  "context": "30, 0.934, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.84",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 168,
+  "report_line": 33,
+  "value": "0.888",
+  "context": "34, 0.929) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.843, 0.84",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 169,
+  "report_line": 33,
+  "value": "0.876",
+  "context": "29) clean, 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.843, 0.840, 0.83",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 170,
+  "report_line": 33,
+  "value": "5",
+  "context": " 0.904 (0.904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.843, 0.840, 0.838) at ",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 171,
+  "report_line": 33,
+  "value": "0.840",
+  "context": "904, 0.909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.843, 0.840, 0.838) at 0 dB, so the m",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 172,
+  "report_line": 33,
+  "value": "0.843",
+  "context": "909, 0.893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.843, 0.840, 0.838) at 0 dB, so the median f",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 173,
+  "report_line": 33,
+  "value": "0.840",
+  "context": "893) at 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.843, 0.840, 0.838) at 0 dB, so the median falls be",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 174,
+  "report_line": 33,
+  "value": "0.838",
+  "context": " 10 dB, 0.884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.843, 0.840, 0.838) at 0 dB, so the median falls below 90 ",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 175,
+  "report_line": 33,
+  "value": "0",
+  "context": "884 (0.884, 0.888, 0.876) at 5 dB, and 0.840 (0.843, 0.840, 0.838) at 0 dB, so the median falls below 90 percen",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ }
+]

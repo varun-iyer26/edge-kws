@@ -1,0 +1,235 @@
+[
+ {
+  "id": 201,
+  "report_line": 33,
+  "value": "0.973",
+  "context": "Silence moves the other way, from 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1.000, 0.998, 0",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 202,
+  "report_line": 33,
+  "value": "0.863",
+  "context": "Silence moves the other way, from 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1.000, 0.998, 0.993) a",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 203,
+  "report_line": 33,
+  "value": "0.998",
+  "context": "ilence moves the other way, from 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1.000, 0.998, 0.993) at 0 dB (results/",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 204,
+  "report_line": 33,
+  "value": "1.000",
+  "context": "moves the other way, from 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1.000, 0.998, 0.993) at 0 dB (results/robustn",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 205,
+  "report_line": 33,
+  "value": "0.998",
+  "context": "he other way, from 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1.000, 0.998, 0.993) at 0 dB (results/robustness_cor",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 206,
+  "report_line": 33,
+  "value": "0.993",
+  "context": "r way, from 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1.000, 0.998, 0.993) at 0 dB (results/robustness_corrected.",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 207,
+  "report_line": 33,
+  "value": "0",
+  "context": "m 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1.000, 0.998, 0.993) at 0 dB (results/robustness_corrected.csv).",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 208,
+  "report_line": 33,
+  "value": "0",
+  "context": "At 0 dB, 826 of the 4,890 mixed clips clip a",
+  "cited": [
+   "results/robustness_corrected.meta.json"
+  ]
+ },
+ {
+  "id": 209,
+  "report_line": 33,
+  "value": "826",
+  "context": "At 0 dB, 826 of the 4,890 mixed clips clip at full s",
+  "cited": [
+   "results/robustness_corrected.meta.json"
+  ]
+ },
+ {
+  "id": 210,
+  "report_line": 33,
+  "value": "4,890",
+  "context": "At 0 dB, 826 of the 4,890 mixed clips clip at full scale, which r",
+  "cited": [
+   "results/robustness_corrected.meta.json"
+  ]
+ },
+ {
+  "id": 211,
+  "report_line": 35,
+  "value": "1",
+  "context": "The live demo runs the int8 tcn_w48 seed 1 model on the laptop microphone every 10",
+  "cited": [
+   "scripts/demo_mic.py"
+  ]
+ },
+ {
+  "id": 212,
+  "report_line": 35,
+  "value": "100",
+  "context": "emo runs the int8 tcn_w48 seed 1 model on the laptop microphone every 100 ms with posterior smoothing over 500 ms",
+  "cited": [
+   "scripts/demo_mic.py"
+  ]
+ },
+ {
+  "id": 213,
+  "report_line": 35,
+  "value": "500",
+  "context": "l on the laptop microphone every 100 ms with posterior smoothing over 500 ms and a 0.7 threshold (scripts/demo_mi",
+  "cited": [
+   "scripts/demo_mic.py"
+  ]
+ },
+ {
+  "id": 214,
+  "report_line": 35,
+  "value": "0.7",
+  "context": "op microphone every 100 ms with posterior smoothing over 500 ms and a 0.7 threshold (scripts/demo_mic.py).",
+  "cited": [
+   "scripts/demo_mic.py"
+  ]
+ },
+ {
+  "id": 215,
+  "report_line": 35,
+  "value": "20",
+  "context": "On a 20-second run with only room sound it made",
+  "cited": [
+   "figures/demo.png",
+   "results/demo_log.txt"
+  ]
+ },
+ {
+  "id": 216,
+  "report_line": 35,
+  "value": "0.665",
+  "context": " path detected nine in order with no false alarms; the miss peaked at 0.665 (results/demo_replay_log.txt, results/d",
+  "cited": [
+   "results/demo_replay_log.txt",
+   "results/demo_replay_trace.csv"
+  ]
+ },
+ {
+  "id": 217,
+  "report_line": 35,
+  "value": "60",
+  "context": "In a 60-second run while the ten keywords were ",
+  "cited": [
+   "figures/demo_2.png",
+   "results/demo_log_2.txt",
+   "results/demo_trace_2.csv"
+  ]
+ },
+ {
+  "id": 218,
+  "report_line": 35,
+  "value": "24",
+  "context": "ght five of them, yes, on, up, left, and no, and nothing in the first 24 seconds even though speech-level input ",
+  "cited": [
+   "figures/demo_2.png",
+   "results/demo_log_2.txt",
+   "results/demo_trace_2.csv"
+  ]
+ },
+ {
+  "id": 219,
+  "report_line": 35,
+  "value": "0.9",
+  "context": "thing in the first 24 seconds even though speech-level input began at 0.9 seconds (results/demo_log_2.txt, result",
+  "cited": [
+   "figures/demo_2.png",
+   "results/demo_log_2.txt",
+   "results/demo_trace_2.csv"
+  ]
+ },
+ {
+  "id": 220,
+  "report_line": 35,
+  "value": "190",
+  "context": "Unknown was the top class in 190 of the 600 hops, and the five missed wo",
+  "cited": [
+   "results/demo_trace_2.csv"
+  ]
+ },
+ {
+  "id": 221,
+  "report_line": 35,
+  "value": "600",
+  "context": "Unknown was the top class in 190 of the 600 hops, and the five missed words never p",
+  "cited": [
+   "results/demo_trace_2.csv"
+  ]
+ },
+ {
+  "id": 222,
+  "report_line": 35,
+  "value": "1.67",
+  "context": "Front-end and inference time per hop on the laptop was 1.67 ms at the median (results/demo_log_2.tx",
+  "cited": [
+   "results/demo_log_2.txt"
+  ]
+ },
+ {
+  "id": 223,
+  "report_line": 39,
+  "value": "12",
+  "context": "Every model trained for only 12 epochs (results/runs/sweep/tcn_w48_s0/r",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/record.json"
+  ]
+ },
+ {
+  "id": 224,
+  "report_line": 43,
+  "value": "12",
+  "context": "Training longer than 12 epochs (results/runs/sweep/tcn_w48_s0/r",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/record.json"
+  ]
+ },
+ {
+  "id": 225,
+  "report_line": 43,
+  "value": "36,292",
+  "context": "Finally, deploying the 36,292-byte int8 graph (results/runs/sweep/tcn",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json"
+  ]
+ }
+]

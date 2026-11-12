@@ -1,0 +1,227 @@
+[
+ {
+  "id": 51,
+  "report_line": 19,
+  "value_in_report": "2,785,536",
+  "value_in_source": "2,785,536 (model_budgets.csv tcn_w64 macs)",
+  "source_path": "results/model_budgets.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 52,
+  "report_line": 19,
+  "value_in_report": "64",
+  "value_in_source": "64 (model_budgets.csv baseline (dscnn) width)",
+  "source_path": "results/model_budgets.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 53,
+  "report_line": 19,
+  "value_in_report": "7,181,568",
+  "value_in_source": "7,181,568 (model_budgets.csv baseline macs)",
+  "source_path": "results/model_budgets.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 54,
+  "report_line": 19,
+  "value_in_report": "0.61",
+  "value_in_source": "0.61 (compute_usage.txt total GPU-hours allocated)",
+  "source_path": "results/compute_usage.txt",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 55,
+  "report_line": 19,
+  "value_in_report": "60.6",
+  "value_in_source": "60.6 (compute_usage.txt total CPU core-hours allocated)",
+  "source_path": "results/compute_usage.txt",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 56,
+  "report_line": 21,
+  "value_in_report": "1,000",
+  "value_in_source": "1,000 (quant_record.json calibration.clips (split train))",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 57,
+  "report_line": 21,
+  "value_in_report": "0.0001",
+  "value_in_source": "0.0001 (quantize.py --qat-lr default; quant_record qat.lr is 0.0001)",
+  "source_path": "scripts/quantize.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 58,
+  "report_line": 21,
+  "value_in_report": "10",
+  "value_in_source": "10 (robustness_corrected.meta.json realized key '10' (dB))",
+  "source_path": "results/robustness_corrected.meta.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 59,
+  "report_line": 21,
+  "value_in_report": "5",
+  "value_in_source": "5 (robustness_corrected.meta.json realized key '5' (dB))",
+  "source_path": "results/robustness_corrected.meta.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 60,
+  "report_line": 21,
+  "value_in_report": "0",
+  "value_in_source": "0 (robustness_corrected.meta.json realized key '0' (dB))",
+  "source_path": "results/robustness_corrected.meta.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 61,
+  "report_line": 25,
+  "value_in_report": "0.931",
+  "value_in_source": "0.931288 (median of corrected test accuracy, seeds 0,1,2, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 62,
+  "report_line": 25,
+  "value_in_report": "0.931",
+  "value_in_source": "0.931288 (seed 0, corrected test accuracy, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 63,
+  "report_line": 25,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933538 (seed 1, corrected test accuracy, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 64,
+  "report_line": 25,
+  "value_in_report": "0.929",
+  "value_in_source": "0.929243 (seed 2, corrected test accuracy, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 65,
+  "report_line": 25,
+  "value_in_report": "0.917",
+  "value_in_source": "0.917382 (median of corrected test accuracy, seeds 0,1,2, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 66,
+  "report_line": 25,
+  "value_in_report": "0.917",
+  "value_in_source": "0.917382 (seed 0, corrected test accuracy, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 67,
+  "report_line": 25,
+  "value_in_report": "0.917",
+  "value_in_source": "0.916564 (seed 1, corrected test accuracy, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 68,
+  "report_line": 25,
+  "value_in_report": "0.928",
+  "value_in_source": "0.928016 (seed 2, corrected test accuracy, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 69,
+  "report_line": 25,
+  "value_in_report": "0.860",
+  "value_in_source": "0.859918 (median of corrected test accuracy, seeds 0,1,2, sweep/dscnn_w24)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 70,
+  "report_line": 25,
+  "value_in_report": "0.864",
+  "value_in_source": "0.864213 (seed 0, corrected test accuracy, sweep/dscnn_w24)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 71,
+  "report_line": 25,
+  "value_in_report": "0.860",
+  "value_in_source": "0.859918 (seed 1, corrected test accuracy, sweep/dscnn_w24)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 72,
+  "report_line": 25,
+  "value_in_report": "0.852",
+  "value_in_source": "0.851738 (seed 2, corrected test accuracy, sweep/dscnn_w24)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 73,
+  "report_line": 25,
+  "value_in_report": "0.788",
+  "value_in_source": "0.787935 (median of corrected test accuracy, seeds 0,1,2, sweep/dscnn_w16)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 74,
+  "report_line": 25,
+  "value_in_report": "0.771",
+  "value_in_source": "0.770552 (seed 0, corrected test accuracy, sweep/dscnn_w16)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 75,
+  "report_line": 25,
+  "value_in_report": "0.788",
+  "value_in_source": "0.787935 (seed 1, corrected test accuracy, sweep/dscnn_w16)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ }
+]

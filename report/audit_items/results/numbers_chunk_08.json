@@ -1,0 +1,227 @@
+[
+ {
+  "id": 176,
+  "report_line": 33,
+  "value_in_report": "90",
+  "value_in_source": "PTQ median 0.904090 at 10 dB and 0.884458 at 5 dB, straddling 0.90 (threshold claim, 90 percent between 10 and 5 dB)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": "threshold claim: 0.904 is above 90 percent and 0.884 below, so the crossing lies between 10 and 5 dB"
+ },
+ {
+  "id": 177,
+  "report_line": 33,
+  "value_in_report": "10",
+  "value_in_source": "10 (robustness_corrected.csv snr_db '10')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 178,
+  "report_line": 33,
+  "value_in_report": "5",
+  "value_in_source": "5 (robustness_corrected.csv snr_db '5')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 179,
+  "report_line": 33,
+  "value_in_report": "90",
+  "value_in_source": "QAT median 0.890798 at 10 dB, below 0.90 (threshold claim, 90 percent at 10 dB for QAT)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": "threshold claim holds: QAT median at 10 dB is below 90 percent"
+ },
+ {
+  "id": 180,
+  "report_line": 33,
+  "value_in_report": "10",
+  "value_in_source": "10 (robustness_corrected.csv snr_db '10')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 181,
+  "report_line": 33,
+  "value_in_report": "0.891",
+  "value_in_source": "0.890798 (median of accuracy at 10 dB (qat, dB 10), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 182,
+  "report_line": 33,
+  "value_in_report": "0.902",
+  "value_in_source": "0.901636 (seed 0, accuracy at 10 dB (qat, dB 10))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 183,
+  "report_line": 33,
+  "value_in_report": "0.891",
+  "value_in_source": "0.890798 (seed 1, accuracy at 10 dB (qat, dB 10))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 184,
+  "report_line": 33,
+  "value_in_report": "0.880",
+  "value_in_source": "0.879959 (seed 2, accuracy at 10 dB (qat, dB 10))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 185,
+  "report_line": 33,
+  "value_in_report": "0.814",
+  "value_in_source": "0.813701 (median of accuracy at 0 dB (qat, dB 0), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 186,
+  "report_line": 33,
+  "value_in_report": "0.826",
+  "value_in_source": "0.825767 (seed 0, accuracy at 0 dB (qat, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 187,
+  "report_line": 33,
+  "value_in_report": "0.814",
+  "value_in_source": "0.813701 (seed 1, accuracy at 0 dB (qat, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 188,
+  "report_line": 33,
+  "value_in_report": "0.812",
+  "value_in_source": "0.812065 (seed 2, accuracy at 0 dB (qat, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 189,
+  "report_line": 33,
+  "value_in_report": "0",
+  "value_in_source": "0 (robustness_corrected.csv snr_db '0')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 190,
+  "report_line": 33,
+  "value_in_report": "0.838",
+  "value_in_source": "0.838235 (median of unknown-class accuracy, clean (ptq, dB clean), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 191,
+  "report_line": 33,
+  "value_in_report": "0.838",
+  "value_in_source": "0.838235 (seed 0, unknown-class accuracy, clean (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 192,
+  "report_line": 33,
+  "value_in_report": "0.853",
+  "value_in_source": "0.852941 (seed 1, unknown-class accuracy, clean (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 193,
+  "report_line": 33,
+  "value_in_report": "0.828",
+  "value_in_source": "0.828431 (seed 2, unknown-class accuracy, clean (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 194,
+  "report_line": 33,
+  "value_in_report": "0.657",
+  "value_in_source": "0.656863 (median of unknown-class accuracy, 0 dB (ptq, dB 0), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 195,
+  "report_line": 33,
+  "value_in_report": "0.654",
+  "value_in_source": "0.654412 (seed 0, unknown-class accuracy, 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 196,
+  "report_line": 33,
+  "value_in_report": "0.657",
+  "value_in_source": "0.656863 (seed 1, unknown-class accuracy, 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 197,
+  "report_line": 33,
+  "value_in_report": "0.686",
+  "value_in_source": "0.686275 (seed 2, unknown-class accuracy, 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 198,
+  "report_line": 33,
+  "value_in_report": "0",
+  "value_in_source": "0 (robustness_corrected.csv snr_db '0')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 199,
+  "report_line": 33,
+  "value_in_report": "0.973",
+  "value_in_source": "0.973039 (median of silence accuracy, clean (ptq, dB clean), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 200,
+  "report_line": 33,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 0, silence accuracy, clean (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ }
+]

@@ -1,0 +1,11 @@
+# Disk used under /gscratch/scrubbed/$USER/edge-kws at the end of the study (du -sh); hyakstorage does not report the scrubbed file system
+27G	/gscratch/scrubbed/$USER/edge-kws
+2.0G	/gscratch/scrubbed/$USER/edge-kws/cache
+16G	/gscratch/scrubbed/$USER/edge-kws/data
+128K	/gscratch/scrubbed/$USER/edge-kws/env.sh
+5.0M	/gscratch/scrubbed/$USER/edge-kws/logs
+2.4M	/gscratch/scrubbed/$USER/edge-kws/queue
+27M	/gscratch/scrubbed/$USER/edge-kws/repo
+32M	/gscratch/scrubbed/$USER/edge-kws/runs
+8.6G	/gscratch/scrubbed/$USER/edge-kws/tools
+251M	/gscratch/scrubbed/$USER/edge-kws/venv

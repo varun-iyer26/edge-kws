@@ -441,3 +441,18 @@ The pushed commit 95ae65f still contains the account name in `BRIEF.md`
 (removed from the tree by 8270305); removing it would require rewriting
 published history and a force push, which has not been done. Git author and
 committer fields carry the account owner's address (decision D0.4).
+
+## Study closed (2026-11-11, about 22:15)
+
+- Report: `report/README.md`; audit: `report/AUDIT.md` (323 numbers, 11
+  citation fixes, no value errors; 9 figures, 8 relabeled or re-laid-out).
+- Workers stopped with `queue/STOP`; no jobs remain. Compute: 0.61 GPU-hours,
+  94.1 CPU core-hours (`results/compute_usage.txt`). Disk: 27 GB on scrubbed,
+  over the 20 GB budget (`results/disk_usage_final.txt`).
+- Skipped or not done: the per-seed baseline validation-curve figure; PTQ on
+  a second candidate configuration; the onnxruntime latency benchmark (50
+  warmup, 200 timed); the median confusion matrix of the best QAT model;
+  robustness of the no-augmentation model; any on-device measurement.
+- Open: the account name in the pixels of the earlier `figures/demo.png` in
+  unpushed history and in `BRIEF.md` of pushed commit 95ae65f; the CLAUDE.md
+  line on references conflicts with the dataset citation.

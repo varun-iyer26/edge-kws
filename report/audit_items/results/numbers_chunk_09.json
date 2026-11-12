@@ -1,0 +1,227 @@
+[
+ {
+  "id": 201,
+  "report_line": 33,
+  "value_in_report": "0.973",
+  "value_in_source": "0.973039 (seed 1, silence accuracy, clean (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 202,
+  "report_line": 33,
+  "value_in_report": "0.863",
+  "value_in_source": "0.862745 (seed 2, silence accuracy, clean (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 203,
+  "report_line": 33,
+  "value_in_report": "0.998",
+  "value_in_source": "0.997549 (median of silence accuracy, 0 dB (ptq, dB 0), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 204,
+  "report_line": 33,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 0, silence accuracy, 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 205,
+  "report_line": 33,
+  "value_in_report": "0.998",
+  "value_in_source": "0.997549 (seed 1, silence accuracy, 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 206,
+  "report_line": 33,
+  "value_in_report": "0.993",
+  "value_in_source": "0.992647 (seed 2, silence accuracy, 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 207,
+  "report_line": 33,
+  "value_in_report": "0",
+  "value_in_source": "0 (robustness_corrected.csv snr_db '0')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 208,
+  "report_line": 33,
+  "value_in_report": "0",
+  "value_in_source": "0 (robustness_corrected.meta.json realized key '0' (dB))",
+  "source_path": "results/robustness_corrected.meta.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 209,
+  "report_line": 33,
+  "value_in_report": "826",
+  "value_in_source": "826 (robustness_corrected.meta.json realized['0'].clips_with_clipping)",
+  "source_path": "results/robustness_corrected.meta.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 210,
+  "report_line": 33,
+  "value_in_report": "4,890",
+  "value_in_source": "not found in cited file: 4,890 mixed test clips",
+  "source_path": "results/robustness_corrected.meta.json",
+  "match": "not_found",
+  "note": "results/robustness_corrected.meta.json does not contain 4,890; that is the n column of results/robustness_corrected.csv"
+ },
+ {
+  "id": 211,
+  "report_line": 35,
+  "value_in_report": "1",
+  "value_in_source": "not found in cited file: seed 1 for the live-demo model",
+  "source_path": "scripts/demo_mic.py",
+  "match": "not_found",
+  "note": "scripts/demo_mic.py has no seed or model default (--onnx and --record are required); seed 1 appears only in results/demo_log.txt"
+ },
+ {
+  "id": 212,
+  "report_line": 35,
+  "value_in_report": "100",
+  "value_in_source": "100 (demo_mic.py HOP = RATE // 10, i.e. 100 ms)",
+  "source_path": "scripts/demo_mic.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 213,
+  "report_line": 35,
+  "value_in_report": "500",
+  "value_in_source": "500 (demo_mic.py --smooth default 5 hops x 100 ms)",
+  "source_path": "scripts/demo_mic.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 214,
+  "report_line": 35,
+  "value_in_report": "0.7",
+  "value_in_source": "0.7 (demo_mic.py --threshold default)",
+  "source_path": "scripts/demo_mic.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 215,
+  "report_line": 35,
+  "value_in_report": "20",
+  "value_in_source": "20 (demo_log.txt 'ran 200 hops over 20.0 s', 0 detections)",
+  "source_path": "results/demo_log.txt",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 216,
+  "report_line": 35,
+  "value_in_report": "0.665",
+  "value_in_source": "0.6648 (demo_replay_trace.csv max p_right (the one missed word; nine of ten detected))",
+  "source_path": "results/demo_replay_trace.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 217,
+  "report_line": 35,
+  "value_in_report": "60",
+  "value_in_source": "60 (demo_log_2.txt 'ran 600 hops over 60.0 s')",
+  "source_path": "results/demo_log_2.txt",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 218,
+  "report_line": 35,
+  "value_in_report": "24",
+  "value_in_source": "first DETECTED at 25.2 s, so nothing before 24 s (derivation from first detection time)",
+  "source_path": "results/demo_log_2.txt",
+  "match": "exact",
+  "note": "derivation is correct: the first detection at 25.2 s is after 24 s"
+ },
+ {
+  "id": 219,
+  "report_line": 35,
+  "value_in_report": "0.9",
+  "value_in_source": "0.9 (demo_trace_2.csv first hop with rms above 0.01 (t_s))",
+  "source_path": "results/demo_trace_2.csv",
+  "match": "exact",
+  "note": "onset depends on an unstated speech-level threshold; 0.01 RMS is used here"
+ },
+ {
+  "id": 220,
+  "report_line": 35,
+  "value_in_report": "190",
+  "value_in_source": "190 (demo_trace_2.csv hops with top = unknown)",
+  "source_path": "results/demo_trace_2.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 221,
+  "report_line": 35,
+  "value_in_report": "600",
+  "value_in_source": "600 (demo_trace_2.csv hop rows)",
+  "source_path": "results/demo_trace_2.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 222,
+  "report_line": 35,
+  "value_in_report": "1.67",
+  "value_in_source": "1.67 (demo_log_2.txt per-hop p50)",
+  "source_path": "results/demo_log_2.txt",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 223,
+  "report_line": 39,
+  "value_in_report": "12",
+  "value_in_source": "12 (tcn_w48_s0 record.json train.epochs_target)",
+  "source_path": "results/runs/sweep/tcn_w48_s0/record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 224,
+  "report_line": 43,
+  "value_in_report": "12",
+  "value_in_source": "12 (tcn_w48_s0 record.json train.epochs_completed)",
+  "source_path": "results/runs/sweep/tcn_w48_s0/record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 225,
+  "report_line": 43,
+  "value_in_report": "36,292",
+  "value_in_source": "36,292 (quant_record flash_bytes.total, seed 0)",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "exact",
+  "note": ""
+ }
+]

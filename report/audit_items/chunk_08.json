@@ -1,0 +1,230 @@
+[
+ {
+  "id": 176,
+  "report_line": 33,
+  "value": "90",
+  "context": "B, and 0.840 (0.843, 0.840, 0.838) at 0 dB, so the median falls below 90 percent between 10 and 5 dB (results/ro",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 177,
+  "report_line": 33,
+  "value": "10",
+  "context": ", 0.840, 0.838) at 0 dB, so the median falls below 90 percent between 10 and 5 dB (results/robustness_corrected.",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 178,
+  "report_line": 33,
+  "value": "5",
+  "context": ", 0.838) at 0 dB, so the median falls below 90 percent between 10 and 5 dB (results/robustness_corrected.csv, f",
+  "cited": [
+   "figures/robustness_corrected.pdf",
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 179,
+  "report_line": 33,
+  "value": "90",
+  "context": "The QAT model drops below 90 percent already at 10 dB, 0.891 (0.902,",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 180,
+  "report_line": 33,
+  "value": "10",
+  "context": "The QAT model drops below 90 percent already at 10 dB, 0.891 (0.902, 0.891, 0.880), and re",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 181,
+  "report_line": 33,
+  "value": "0.891",
+  "context": "The QAT model drops below 90 percent already at 10 dB, 0.891 (0.902, 0.891, 0.880), and reaches 0.81",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 182,
+  "report_line": 33,
+  "value": "0.902",
+  "context": "The QAT model drops below 90 percent already at 10 dB, 0.891 (0.902, 0.891, 0.880), and reaches 0.814 (0.82",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 183,
+  "report_line": 33,
+  "value": "0.891",
+  "context": "The QAT model drops below 90 percent already at 10 dB, 0.891 (0.902, 0.891, 0.880), and reaches 0.814 (0.826, 0.81",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 184,
+  "report_line": 33,
+  "value": "0.880",
+  "context": "T model drops below 90 percent already at 10 dB, 0.891 (0.902, 0.891, 0.880), and reaches 0.814 (0.826, 0.814, 0.81",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 185,
+  "report_line": 33,
+  "value": "0.814",
+  "context": "90 percent already at 10 dB, 0.891 (0.902, 0.891, 0.880), and reaches 0.814 (0.826, 0.814, 0.812) at 0 dB (results/",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 186,
+  "report_line": 33,
+  "value": "0.826",
+  "context": "ent already at 10 dB, 0.891 (0.902, 0.891, 0.880), and reaches 0.814 (0.826, 0.814, 0.812) at 0 dB (results/robustn",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 187,
+  "report_line": 33,
+  "value": "0.814",
+  "context": "eady at 10 dB, 0.891 (0.902, 0.891, 0.880), and reaches 0.814 (0.826, 0.814, 0.812) at 0 dB (results/robustness_cor",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 188,
+  "report_line": 33,
+  "value": "0.812",
+  "context": " 10 dB, 0.891 (0.902, 0.891, 0.880), and reaches 0.814 (0.826, 0.814, 0.812) at 0 dB (results/robustness_corrected.",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 189,
+  "report_line": 33,
+  "value": "0",
+  "context": "891 (0.902, 0.891, 0.880), and reaches 0.814 (0.826, 0.814, 0.812) at 0 dB (results/robustness_corrected.csv).",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 190,
+  "report_line": 33,
+  "value": "0.838",
+  "context": "Unknown is the class that suffers most, falling from 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 191,
+  "report_line": 33,
+  "value": "0.838",
+  "context": "Unknown is the class that suffers most, falling from 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0.654, 0",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 192,
+  "report_line": 33,
+  "value": "0.853",
+  "context": "Unknown is the class that suffers most, falling from 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0.654, 0.657, 0",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 193,
+  "report_line": 33,
+  "value": "0.828",
+  "context": "own is the class that suffers most, falling from 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0.654, 0.657, 0.686) a",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 194,
+  "report_line": 33,
+  "value": "0.657",
+  "context": " that suffers most, falling from 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0.654, 0.657, 0.686) at 0 dB after pos",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 195,
+  "report_line": 33,
+  "value": "0.654",
+  "context": "uffers most, falling from 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0.654, 0.657, 0.686) at 0 dB after post-train",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 196,
+  "report_line": 33,
+  "value": "0.657",
+  "context": "most, falling from 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0.654, 0.657, 0.686) at 0 dB after post-training qua",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 197,
+  "report_line": 33,
+  "value": "0.686",
+  "context": "alling from 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0.654, 0.657, 0.686) at 0 dB after post-training quantizati",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 198,
+  "report_line": 33,
+  "value": "0",
+  "context": "m 0.838 (0.838, 0.853, 0.828) clean to 0.657 (0.654, 0.657, 0.686) at 0 dB after post-training quantization (re",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 199,
+  "report_line": 33,
+  "value": "0.973",
+  "context": "Silence moves the other way, from 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ },
+ {
+  "id": 200,
+  "report_line": 33,
+  "value": "1.000",
+  "context": "Silence moves the other way, from 0.973 (1.000, 0.973, 0.863) clean to 0.998 (1.000, 0",
+  "cited": [
+   "results/robustness_corrected.csv"
+  ]
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "kind": "cuda_probe",
+ "created_at": "2026-11-12T05:15:58+00:00",
+ "host": "g3033",
+ "slurm_job_id": "43164637",
+ "torch_version": "2.15.0+cu132",
+ "torch_cuda_version": "13.2",
+ "cuda_available": true,
+ "device_count": 1,
+ "device_name": "Quadro RTX 6000",
+ "capability": [
+  7,
+  5
+ ],
+ "bf16_supported": true,
+ "bf16_matmul": {
+  "ok": true,
+  "shape": [
+   1024,
+   1024
+  ],
+  "rel_error_vs_fp32": 0.00287416554056108,
+  "time_ms": 1070.5499110044912
+ }
+}

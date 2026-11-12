@@ -1,0 +1,231 @@
+[
+ {
+  "id": 1,
+  "report_line": 7,
+  "value": "64",
+  "context": "Cortex-M4F-class microcontroller, which this project fixes as at most 64 kB of int8 flash and 32 kB of peak acti",
+  "cited": [
+   "docs/BUDGET.md",
+   "src/kws/budget.py"
+  ]
+ },
+ {
+  "id": 2,
+  "report_line": 7,
+  "value": "32",
+  "context": "ntroller, which this project fixes as at most 64 kB of int8 flash and 32 kB of peak activation memory, together ",
+  "cited": [
+   "docs/BUDGET.md",
+   "src/kws/budget.py"
+  ]
+ },
+ {
+  "id": 3,
+  "report_line": 7,
+  "value": "2.0",
+  "context": " flash and 32 kB of peak activation memory, together with a budget of 2.0 million multiply-accumulates per infere",
+  "cited": [
+   "docs/BUDGET.md",
+   "src/kws/budget.py"
+  ]
+ },
+ {
+  "id": 4,
+  "report_line": 7,
+  "value": "20",
+  "context": "ion multiply-accumulates per inference derived as an estimate for sub-20 ms inference (docs/BUDGET.md, src/kws/b",
+  "cited": [
+   "docs/BUDGET.md",
+   "src/kws/budget.py"
+  ]
+ },
+ {
+  "id": 5,
+  "report_line": 11,
+  "value": "0.02",
+  "context": "The data is version 0.02 of the Speech Commands dataset (Pete Wa",
+  "cited": [
+   "results/data/data_manifest.json"
+  ]
+ },
+ {
+  "id": 6,
+  "report_line": 11,
+  "value": "2018",
+  "context": "Dataset for Limited-Vocabulary Speech Recognition,\" arXiv:1804.03209, 2018), 105,829 clips of 35 words in a 2,428,",
+  "cited": [
+   "results/data/data_manifest.json"
+  ]
+ },
+ {
+  "id": 7,
+  "report_line": 11,
+  "value": "105,829",
+  "context": " for Limited-Vocabulary Speech Recognition,\" arXiv:1804.03209, 2018), 105,829 clips of 35 words in a 2,428,923,189-by",
+  "cited": [
+   "results/data/data_manifest.json"
+  ]
+ },
+ {
+  "id": 8,
+  "report_line": 11,
+  "value": "35",
+  "context": "bulary Speech Recognition,\" arXiv:1804.03209, 2018), 105,829 clips of 35 words in a 2,428,923,189-byte archive w",
+  "cited": [
+   "results/data/data_manifest.json"
+  ]
+ },
+ {
+  "id": 9,
+  "report_line": 11,
+  "value": "2,428,923,189",
+  "context": "Recognition,\" arXiv:1804.03209, 2018), 105,829 clips of 35 words in a 2,428,923,189-byte archive with SHA-256 af14739e…ff58",
+  "cited": [
+   "results/data/data_manifest.json"
+  ]
+ },
+ {
+  "id": 10,
+  "report_line": 11,
+  "value": "256",
+  "context": "), 105,829 clips of 35 words in a 2,428,923,189-byte archive with SHA-256 af14739e…ff58, downloaded from http://d",
+  "cited": [
+   "results/data/data_manifest.json"
+  ]
+ },
+ {
+  "id": 11,
+  "report_line": 11,
+  "value": "4.0",
+  "context": "commands_v0.02.tar.gz and used under the Creative Commons Attribution 4.0 license (results/data/data_manifest.jso",
+  "cited": [
+   "results/data/data_manifest.json"
+  ]
+ },
+ {
+  "id": 12,
+  "report_line": 11,
+  "value": "36,923",
+  "context": " make up ten percent of the keyword count in every split, which gives 36,923 training, 4,445 validation, and 4,890 t",
+  "cited": [
+   "results/data/splits_summary.json"
+  ]
+ },
+ {
+  "id": 13,
+  "report_line": 11,
+  "value": "4,445",
+  "context": "ent of the keyword count in every split, which gives 36,923 training, 4,445 validation, and 4,890 test items, with ",
+  "cited": [
+   "results/data/splits_summary.json"
+  ]
+ },
+ {
+  "id": 14,
+  "report_line": 11,
+  "value": "4,890",
+  "context": "nt in every split, which gives 36,923 training, 4,445 validation, and 4,890 test items, with 408 unknown and 408 si",
+  "cited": [
+   "results/data/splits_summary.json"
+  ]
+ },
+ {
+  "id": 15,
+  "report_line": 11,
+  "value": "408",
+  "context": "h gives 36,923 training, 4,445 validation, and 4,890 test items, with 408 unknown and 408 silence items in the te",
+  "cited": [
+   "results/data/splits_summary.json"
+  ]
+ },
+ {
+  "id": 16,
+  "report_line": 11,
+  "value": "408",
+  "context": "raining, 4,445 validation, and 4,890 test items, with 408 unknown and 408 silence items in the test set (results/",
+  "cited": [
+   "results/data/splits_summary.json"
+  ]
+ },
+ {
+  "id": 17,
+  "report_line": 13,
+  "value": "408",
+  "context": "Every one of the 408 test silence items and every one of the",
+  "cited": [
+   "results/data/silence_overlap.json"
+  ]
+ },
+ {
+  "id": 18,
+  "report_line": 13,
+  "value": "371",
+  "context": "Every one of the 408 test silence items and every one of the 371 validation silence items overlapped a t",
+  "cited": [
+   "results/data/silence_overlap.json"
+  ]
+ },
+ {
+  "id": 19,
+  "report_line": 13,
+  "value": "97",
+  "context": "ng silence item cut from the same recording, with a median overlap of 97 percent of the clip (results/data/silen",
+  "cited": [
+   "results/data/silence_overlap.json"
+  ]
+ },
+ {
+  "id": 20,
+  "report_line": 13,
+  "value": "371",
+  "context": " sets keep every item, label, gain, and clip length but re-render the 371 validation and 408 test silence items f",
+  "cited": [
+   "results/data/silence_heldout.json"
+  ]
+ },
+ {
+  "id": 21,
+  "report_line": 13,
+  "value": "408",
+  "context": "em, label, gain, and clip length but re-render the 371 validation and 408 test silence items from the two held-ou",
+  "cited": [
+   "results/data/silence_heldout.json"
+  ]
+ },
+ {
+  "id": 22,
+  "report_line": 13,
+  "value": "11",
+  "context": "As a check, 11-class accuracy with silence excluded is",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 23,
+  "report_line": 13,
+  "value": "24",
+  "context": "excluded is identical on the original and corrected test sets for all 24 checkpoints, for example 0.930 (0.925, ",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 24,
+  "report_line": 13,
+  "value": "0.930",
+  "context": " original and corrected test sets for all 24 checkpoints, for example 0.930 (0.925, 0.930, 0.935) for tcn_w48 on bo",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 25,
+  "report_line": 13,
+  "value": "0.925",
+  "context": "al and corrected test sets for all 24 checkpoints, for example 0.930 (0.925, 0.930, 0.935) for tcn_w48 on both (res",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ }
+]

@@ -1,0 +1,227 @@
+[
+ {
+  "id": 101,
+  "report_line": 27,
+  "value_in_report": "0.818",
+  "value_in_source": "0.817548 (seed 2, corrected validation accuracy, sweep/dscnn_w16)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 102,
+  "report_line": 29,
+  "value_in_report": "0.929",
+  "value_in_source": "0.9292 (ablation_corrected.csv base (tcn_w48) median test accuracy)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 103,
+  "report_line": 29,
+  "value_in_report": "0.930",
+  "value_in_source": "0.93047 (ablation base seed 0 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 104,
+  "report_line": 29,
+  "value_in_report": "0.925",
+  "value_in_source": "0.925358 (ablation base seed 1 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 105,
+  "report_line": 29,
+  "value_in_report": "0.929",
+  "value_in_source": "0.929243 (ablation base seed 2 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 106,
+  "report_line": 29,
+  "value_in_report": "0.949",
+  "value_in_source": "0.9487 (ablation_corrected.csv no-augmentation median test accuracy)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 107,
+  "report_line": 29,
+  "value_in_report": "0.950",
+  "value_in_source": "0.949693 (no-augmentation seed 0 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 108,
+  "report_line": 29,
+  "value_in_report": "0.948",
+  "value_in_source": "0.948262 (no-augmentation seed 1 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 109,
+  "report_line": 29,
+  "value_in_report": "0.949",
+  "value_in_source": "0.948671 (no-augmentation seed 2 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 110,
+  "report_line": 29,
+  "value_in_report": "+1.92",
+  "value_in_source": "1.92 (ablation_corrected.csv no-augmentation per-seed delta, seed 0)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 111,
+  "report_line": 29,
+  "value_in_report": "+2.29",
+  "value_in_source": "2.29 (ablation_corrected.csv no-augmentation per-seed delta, seed 1)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 112,
+  "report_line": 29,
+  "value_in_report": "+1.94",
+  "value_in_source": "1.94 (ablation_corrected.csv no-augmentation per-seed delta, seed 2)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 113,
+  "report_line": 29,
+  "value_in_report": "12",
+  "value_in_source": "not found in cited file: 12 epochs",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "not_found",
+  "note": "results/ablation_corrected.csv does not state the epoch count; it is the only cited file for this sentence"
+ },
+ {
+  "id": 114,
+  "report_line": 29,
+  "value_in_report": "0.5",
+  "value_in_source": "0.5 (ablation_corrected.csv row label '0.5 s input')",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 115,
+  "report_line": 29,
+  "value_in_report": "0.795",
+  "value_in_source": "0.7953 (ablation_corrected.csv 0.5 s input median test accuracy)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 116,
+  "report_line": 29,
+  "value_in_report": "0.796",
+  "value_in_source": "0.795501 (0.5 s input seed 0 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 117,
+  "report_line": 29,
+  "value_in_report": "0.791",
+  "value_in_source": "0.790798 (0.5 s input seed 1 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 118,
+  "report_line": 29,
+  "value_in_report": "0.795",
+  "value_in_source": "0.795297 (0.5 s input seed 2 corrected test accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 119,
+  "report_line": 29,
+  "value_in_report": "−13.50",
+  "value_in_source": "-13.5 (ablation_corrected.csv 0.5 s per-seed delta, seed 0)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 120,
+  "report_line": 29,
+  "value_in_report": "−13.46",
+  "value_in_source": "-13.46 (ablation_corrected.csv 0.5 s per-seed delta, seed 1)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 121,
+  "report_line": 29,
+  "value_in_report": "−13.39",
+  "value_in_source": "-13.39 (ablation_corrected.csv 0.5 s per-seed delta, seed 2)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 122,
+  "report_line": 29,
+  "value_in_report": "0.5",
+  "value_in_source": "0.5 (ablation_corrected.csv row label '0.5 s input')",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 123,
+  "report_line": 29,
+  "value_in_report": "0.417",
+  "value_in_source": "0.416667 (median of corrected silence accuracy, 0.5 s input, seeds 0,1,2, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 124,
+  "report_line": 29,
+  "value_in_report": "0.417",
+  "value_in_source": "0.416667 (seed 0, corrected silence accuracy, 0.5 s input, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 125,
+  "report_line": 29,
+  "value_in_report": "0.373",
+  "value_in_source": "0.372549 (seed 1, corrected silence accuracy, 0.5 s input, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ }
+]

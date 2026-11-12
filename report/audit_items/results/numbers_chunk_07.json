@@ -1,0 +1,227 @@
+[
+ {
+  "id": 151,
+  "report_line": 31,
+  "value_in_report": "6,272",
+  "value_in_source": "6,272 (quant_record peak_activation.peak_bytes, seed 0)",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 152,
+  "report_line": 31,
+  "value_in_report": "65,536",
+  "value_in_source": "not found in cited file: 65,536-byte flash budget",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "not_found",
+  "note": "quant_record.json has no budget field; 65,536 is stated in docs/BUDGET.md and budget.py, not in the cited file"
+ },
+ {
+  "id": 153,
+  "report_line": 31,
+  "value_in_report": "32,768",
+  "value_in_source": "not found in cited file: 32,768-byte RAM budget",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "not_found",
+  "note": "quant_record.json has no budget field; 32,768 is stated in docs/BUDGET.md and budget.py, not in the cited file"
+ },
+ {
+  "id": 154,
+  "report_line": 31,
+  "value_in_report": "4,890",
+  "value_in_source": "4,890 (quant_record ptq.test.n; all seeds n=4890, logit_exact_fraction 1.0, max diff 0)",
+  "source_path": "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 155,
+  "report_line": 31,
+  "value_in_report": "27,368",
+  "value_in_source": "27,368 (baseline_s0 quant_record flash_bytes.total)",
+  "source_path": "results/runs/baseline/baseline_s0/quant/quant_record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 156,
+  "report_line": 31,
+  "value_in_report": "78,720",
+  "value_in_source": "78,720 (baseline_s0 quant_record peak_activation.peak_bytes)",
+  "source_path": "results/runs/baseline/baseline_s0/quant/quant_record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 157,
+  "report_line": 33,
+  "value_in_report": "0.930",
+  "value_in_source": "0.930266 (median of clean accuracy (ptq, dB clean), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 158,
+  "report_line": 33,
+  "value_in_report": "0.930",
+  "value_in_source": "0.930266 (seed 0, clean accuracy (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 159,
+  "report_line": 33,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933947 (seed 1, clean accuracy (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 160,
+  "report_line": 33,
+  "value_in_report": "0.929",
+  "value_in_source": "0.92863 (seed 2, clean accuracy (ptq, dB clean))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 161,
+  "report_line": 33,
+  "value_in_report": "0.904",
+  "value_in_source": "0.90409 (median of accuracy at 10 dB (ptq, dB 10), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 162,
+  "report_line": 33,
+  "value_in_report": "0.904",
+  "value_in_source": "0.90409 (seed 0, accuracy at 10 dB (ptq, dB 10))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 163,
+  "report_line": 33,
+  "value_in_report": "0.909",
+  "value_in_source": "0.908793 (seed 1, accuracy at 10 dB (ptq, dB 10))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 164,
+  "report_line": 33,
+  "value_in_report": "0.893",
+  "value_in_source": "0.893047 (seed 2, accuracy at 10 dB (ptq, dB 10))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 165,
+  "report_line": 33,
+  "value_in_report": "10",
+  "value_in_source": "10 (robustness_corrected.csv snr_db '10')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 166,
+  "report_line": 33,
+  "value_in_report": "0.884",
+  "value_in_source": "0.884458 (median of accuracy at 5 dB (ptq, dB 5), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 167,
+  "report_line": 33,
+  "value_in_report": "0.884",
+  "value_in_source": "0.884458 (seed 0, accuracy at 5 dB (ptq, dB 5))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 168,
+  "report_line": 33,
+  "value_in_report": "0.888",
+  "value_in_source": "0.887935 (seed 1, accuracy at 5 dB (ptq, dB 5))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 169,
+  "report_line": 33,
+  "value_in_report": "0.876",
+  "value_in_source": "0.876074 (seed 2, accuracy at 5 dB (ptq, dB 5))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 170,
+  "report_line": 33,
+  "value_in_report": "5",
+  "value_in_source": "5 (robustness_corrected.csv snr_db '5')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 171,
+  "report_line": 33,
+  "value_in_report": "0.840",
+  "value_in_source": "0.840491 (median of accuracy at 0 dB (ptq, dB 0), seeds 0,1,2)",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 172,
+  "report_line": 33,
+  "value_in_report": "0.843",
+  "value_in_source": "0.843149 (seed 0, accuracy at 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 173,
+  "report_line": 33,
+  "value_in_report": "0.840",
+  "value_in_source": "0.840491 (seed 1, accuracy at 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 174,
+  "report_line": 33,
+  "value_in_report": "0.838",
+  "value_in_source": "0.838446 (seed 2, accuracy at 0 dB (ptq, dB 0))",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 175,
+  "report_line": 33,
+  "value_in_report": "0",
+  "value_in_source": "0 (robustness_corrected.csv snr_db '0')",
+  "source_path": "results/robustness_corrected.csv",
+  "match": "exact",
+  "note": ""
+ }
+]

@@ -1,0 +1,239 @@
+[
+ {
+  "id": 101,
+  "report_line": 27,
+  "value": "0.818",
+  "context": "at 0.863 (0.865, 0.863, 0.862), and dscnn_w16 at 0.797 (0.782, 0.797, 0.818), and tcn_w48's worst seed is above tcn",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 102,
+  "report_line": 29,
+  "value": "0.929",
+  "context": "ith the base rerun in fp32 alongside the variants, scores the base at 0.929 (0.930, 0.925, 0.929) on the corrected ",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 103,
+  "report_line": 29,
+  "value": "0.930",
+  "context": " base rerun in fp32 alongside the variants, scores the base at 0.929 (0.930, 0.925, 0.929) on the corrected test se",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 104,
+  "report_line": 29,
+  "value": "0.925",
+  "context": "erun in fp32 alongside the variants, scores the base at 0.929 (0.930, 0.925, 0.929) on the corrected test set (resu",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 105,
+  "report_line": 29,
+  "value": "0.929",
+  "context": " fp32 alongside the variants, scores the base at 0.929 (0.930, 0.925, 0.929) on the corrected test set (results/abl",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 106,
+  "report_line": 29,
+  "value": "0.949",
+  "context": "Turning augmentation off raises clean accuracy to 0.949 (0.950, 0.948, 0.949), with per-seed ch",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 107,
+  "report_line": 29,
+  "value": "0.950",
+  "context": "Turning augmentation off raises clean accuracy to 0.949 (0.950, 0.948, 0.949), with per-seed changes o",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 108,
+  "report_line": 29,
+  "value": "0.948",
+  "context": "Turning augmentation off raises clean accuracy to 0.949 (0.950, 0.948, 0.949), with per-seed changes of +1.92",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 109,
+  "report_line": 29,
+  "value": "0.949",
+  "context": "urning augmentation off raises clean accuracy to 0.949 (0.950, 0.948, 0.949), with per-seed changes of +1.92, +2.29",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 110,
+  "report_line": 29,
+  "value": "+1.92",
+  "context": "ean accuracy to 0.949 (0.950, 0.948, 0.949), with per-seed changes of +1.92, +2.29, and +1.94 points, so at 12 epoc",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 111,
+  "report_line": 29,
+  "value": "+2.29",
+  "context": "uracy to 0.949 (0.950, 0.948, 0.949), with per-seed changes of +1.92, +2.29, and +1.94 points, so at 12 epochs augm",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 112,
+  "report_line": 29,
+  "value": "+1.94",
+  "context": "949 (0.950, 0.948, 0.949), with per-seed changes of +1.92, +2.29, and +1.94 points, so at 12 epochs augmentation co",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 113,
+  "report_line": 29,
+  "value": "12",
+  "context": ".949), with per-seed changes of +1.92, +2.29, and +1.94 points, so at 12 epochs augmentation costs about two poi",
+  "cited": [
+   "results/ablation_corrected.csv"
+  ]
+ },
+ {
+  "id": 114,
+  "report_line": 29,
+  "value": "0.5",
+  "context": "Shortening the input to 0.5 s drops accuracy to 0.795 (0.796, 0.791",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 115,
+  "report_line": 29,
+  "value": "0.795",
+  "context": "Shortening the input to 0.5 s drops accuracy to 0.795 (0.796, 0.791, 0.795), per-seed changes",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 116,
+  "report_line": 29,
+  "value": "0.796",
+  "context": "Shortening the input to 0.5 s drops accuracy to 0.795 (0.796, 0.791, 0.795), per-seed changes of −13",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 117,
+  "report_line": 29,
+  "value": "0.791",
+  "context": "Shortening the input to 0.5 s drops accuracy to 0.795 (0.796, 0.791, 0.795), per-seed changes of −13.50, −1",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 118,
+  "report_line": 29,
+  "value": "0.795",
+  "context": "Shortening the input to 0.5 s drops accuracy to 0.795 (0.796, 0.791, 0.795), per-seed changes of −13.50, −13.46, a",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 119,
+  "report_line": 29,
+  "value": "−13.50",
+  "context": " s drops accuracy to 0.795 (0.796, 0.791, 0.795), per-seed changes of −13.50, −13.46, and −13.39 points (results/abl",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 120,
+  "report_line": 29,
+  "value": "−13.46",
+  "context": " accuracy to 0.795 (0.796, 0.791, 0.795), per-seed changes of −13.50, −13.46, and −13.39 points (results/ablation_co",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 121,
+  "report_line": 29,
+  "value": "−13.39",
+  "context": " 0.795 (0.796, 0.791, 0.795), per-seed changes of −13.50, −13.46, and −13.39 points (results/ablation_corrected.csv)",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 122,
+  "report_line": 29,
+  "value": "0.5",
+  "context": "esults/ablation_corrected.csv), and much of that loss is silence: the 0.5 s models classify only 0.417 (0.417, 0.",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 123,
+  "report_line": 29,
+  "value": "0.417",
+  "context": "sv), and much of that loss is silence: the 0.5 s models classify only 0.417 (0.417, 0.373, 0.449) of held-out-noise",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 124,
+  "report_line": 29,
+  "value": "0.417",
+  "context": "d much of that loss is silence: the 0.5 s models classify only 0.417 (0.417, 0.373, 0.449) of held-out-noise silenc",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 125,
+  "report_line": 29,
+  "value": "0.373",
+  "context": "of that loss is silence: the 0.5 s models classify only 0.417 (0.417, 0.373, 0.449) of held-out-noise silence clips",
+  "cited": [
+   "results/ablation_corrected.csv",
+   "results/eval_corrected.csv"
+  ]
+ }
+]

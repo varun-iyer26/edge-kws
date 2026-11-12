@@ -117,8 +117,9 @@ def main() -> int:
     seeds_all = sorted({s for r in runs.values() for s in r})
     colors = plt.rcParams["axes.prop_cycle"].by_key()["color"]
     x = np.arange(len(names))
-    for ax, metric, title in ((axes[0], "test_acc", "test accuracy, 12 classes"),
-                              (axes[1], "keyword_acc", "mean per-keyword accuracy, 10 words")):
+    for ax, metric, title in ((axes[0], "test_acc", "test accuracy, 12 classes (fraction)"),
+                              (axes[1], "keyword_acc",
+                               "per-keyword accuracy averaged over 10 words (fraction)")):
         for si, s in enumerate(seeds_all):
             ys = [runs[n].get(s, {}).get(metric, np.nan) for n in names]
             ax.plot(x, ys, color=colors[si % len(colors)], lw=0.8, alpha=0.5)

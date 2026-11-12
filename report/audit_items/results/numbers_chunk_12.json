@@ -1,0 +1,227 @@
+[
+ {
+  "id": 276,
+  "report_line": 55,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933538 (seed 0, test accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 277,
+  "report_line": 55,
+  "value_in_report": "0.935",
+  "value_in_source": "0.93456 (seed 1, test accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 278,
+  "report_line": 55,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933742 (seed 2, test accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 279,
+  "report_line": 55,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (median of seeds 0,1,2, silence accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 280,
+  "report_line": 55,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 0, silence accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 281,
+  "report_line": 55,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 1, silence accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 282,
+  "report_line": 55,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 2, silence accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 283,
+  "report_line": 55,
+  "value_in_report": "0.937",
+  "value_in_source": "0.936558 (median of seeds 0,1,2, validation accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 284,
+  "report_line": 55,
+  "value_in_report": "0.937",
+  "value_in_source": "0.936558 (seed 0, validation accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 285,
+  "report_line": 55,
+  "value_in_report": "0.939",
+  "value_in_source": "0.939033 (seed 1, validation accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 286,
+  "report_line": 55,
+  "value_in_report": "0.935",
+  "value_in_source": "0.934758 (seed 2, validation accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 287,
+  "report_line": 56,
+  "value_in_report": "0.937",
+  "value_in_source": "0.93681 (median of seeds 0,1,2, test accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 288,
+  "report_line": 56,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933947 (seed 0, test accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 289,
+  "report_line": 56,
+  "value_in_report": "0.937",
+  "value_in_source": "0.93681 (seed 1, test accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 290,
+  "report_line": 56,
+  "value_in_report": "0.940",
+  "value_in_source": "0.940286 (seed 2, test accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 291,
+  "report_line": 56,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (median of seeds 0,1,2, silence accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 292,
+  "report_line": 56,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 0, silence accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 293,
+  "report_line": 56,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 1, silence accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 294,
+  "report_line": 56,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 2, silence accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 295,
+  "report_line": 56,
+  "value_in_report": "0.939",
+  "value_in_source": "0.938583 (median of seeds 0,1,2, validation accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 296,
+  "report_line": 56,
+  "value_in_report": "0.940",
+  "value_in_source": "0.940382 (seed 0, validation accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 297,
+  "report_line": 56,
+  "value_in_report": "0.938",
+  "value_in_source": "0.937683 (seed 1, validation accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 298,
+  "report_line": 56,
+  "value_in_report": "0.939",
+  "value_in_source": "0.938583 (seed 2, validation accuracy, original set, ablation/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 299,
+  "report_line": 57,
+  "value_in_report": "0.950",
+  "value_in_source": "0.949693 (median of seeds 0,1,2, test accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 300,
+  "report_line": 57,
+  "value_in_report": "0.950",
+  "value_in_source": "0.949693 (seed 0, test accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ }
+]

@@ -1,0 +1,227 @@
+[
+ {
+  "id": 26,
+  "report_line": 13,
+  "value_in_report": "0.930",
+  "value_in_source": "0.929719 (tcn_w48 seed 1 11-class accuracy without silence)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 27,
+  "report_line": 13,
+  "value_in_report": "0.935",
+  "value_in_source": "0.934851 (tcn_w48 seed 2 11-class accuracy without silence)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 28,
+  "report_line": 17,
+  "value_in_report": "40",
+  "value_in_source": "40 (features.py FeatureConfig n_mels)",
+  "source_path": "src/kws/features.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 29,
+  "report_line": 17,
+  "value_in_report": "30",
+  "value_in_source": "30 (features.py window_ms)",
+  "source_path": "src/kws/features.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 30,
+  "report_line": 17,
+  "value_in_report": "10",
+  "value_in_source": "10 (features.py hop_ms)",
+  "source_path": "src/kws/features.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 31,
+  "report_line": 17,
+  "value_in_report": "98",
+  "value_in_source": "98 (features.py docstring and n_frames: 1 + (16000 + 32 - 512)//160)",
+  "source_path": "src/kws/features.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 32,
+  "report_line": 17,
+  "value_in_report": "100",
+  "value_in_source": "100 (augment.py time_shift_ms)",
+  "source_path": "src/kws/augment.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 33,
+  "report_line": 17,
+  "value_in_report": "80",
+  "value_in_source": "80 (augment.py noise_prob 0.8, as percent)",
+  "source_path": "src/kws/augment.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 34,
+  "report_line": 17,
+  "value_in_report": "0",
+  "value_in_source": "0 (augment.py snr_db_min)",
+  "source_path": "src/kws/augment.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 35,
+  "report_line": 17,
+  "value_in_report": "20",
+  "value_in_source": "20 (augment.py snr_db_max)",
+  "source_path": "src/kws/augment.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 36,
+  "report_line": 17,
+  "value_in_report": "12",
+  "value_in_source": "30 (configs.py TRAIN_DEFAULTS epochs; 12 appears in neither configs.py nor scripts/worker.py)",
+  "source_path": "src/kws/configs.py",
+  "match": "mismatch",
+  "note": "configs.py sets epochs to 30 by default and the cited code never sets 12; the claim is not supported by the cited code"
+ },
+ {
+  "id": 37,
+  "report_line": 17,
+  "value_in_report": "0.003",
+  "value_in_source": "0.003 (configs.py TRAIN_DEFAULTS lr)",
+  "source_path": "src/kws/configs.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 38,
+  "report_line": 17,
+  "value_in_report": "0.01",
+  "value_in_source": "0.01 (configs.py weight_decay)",
+  "source_path": "src/kws/configs.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 39,
+  "report_line": 17,
+  "value_in_report": "0.1",
+  "value_in_source": "0.1 (configs.py label_smoothing)",
+  "source_path": "src/kws/configs.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 40,
+  "report_line": 17,
+  "value_in_report": "256",
+  "value_in_source": "256 (configs.py batch_size)",
+  "source_path": "src/kws/configs.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 41,
+  "report_line": 17,
+  "value_in_report": "5",
+  "value_in_source": "5 (configs.py grad_clip)",
+  "source_path": "src/kws/configs.py",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 42,
+  "report_line": 19,
+  "value_in_report": "16",
+  "value_in_source": "16 (model_budgets.csv dscnn_w16 width)",
+  "source_path": "results/model_budgets.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 43,
+  "report_line": 19,
+  "value_in_report": "24",
+  "value_in_source": "24 (model_budgets.csv dscnn_w24 width)",
+  "source_path": "results/model_budgets.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 44,
+  "report_line": 19,
+  "value_in_report": "1",
+  "value_in_source": "not found in cited file: dilation values are not in model_budgets.csv (columns: width, depth only)",
+  "source_path": "results/model_budgets.csv",
+  "match": "not_found",
+  "note": "dilations 1, 2, 4, 8 cannot be verified from the cited file; only depth 4 is recorded there"
+ },
+ {
+  "id": 45,
+  "report_line": 19,
+  "value_in_report": "2",
+  "value_in_source": "not found in cited file: dilation values are not in model_budgets.csv (columns: width, depth only)",
+  "source_path": "results/model_budgets.csv",
+  "match": "not_found",
+  "note": "dilations 1, 2, 4, 8 cannot be verified from the cited file; only depth 4 is recorded there"
+ },
+ {
+  "id": 46,
+  "report_line": 19,
+  "value_in_report": "4",
+  "value_in_source": "not found in cited file: dilation values are not in model_budgets.csv (columns: width, depth only)",
+  "source_path": "results/model_budgets.csv",
+  "match": "not_found",
+  "note": "dilations 1, 2, 4, 8 cannot be verified from the cited file; only depth 4 is recorded there"
+ },
+ {
+  "id": 47,
+  "report_line": 19,
+  "value_in_report": "8",
+  "value_in_source": "not found in cited file: dilation values are not in model_budgets.csv (columns: width, depth only)",
+  "source_path": "results/model_budgets.csv",
+  "match": "not_found",
+  "note": "dilations 1, 2, 4, 8 cannot be verified from the cited file; only depth 4 is recorded there"
+ },
+ {
+  "id": 48,
+  "report_line": 19,
+  "value_in_report": "32",
+  "value_in_source": "32 (model_budgets.csv tcn_w32 width)",
+  "source_path": "results/model_budgets.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 49,
+  "report_line": 19,
+  "value_in_report": "48",
+  "value_in_source": "48 (model_budgets.csv tcn_w48 width)",
+  "source_path": "results/model_budgets.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 50,
+  "report_line": 19,
+  "value_in_report": "2,566,784",
+  "value_in_source": "2,566,784 (model_budgets.csv dscnn_w32 macs)",
+  "source_path": "results/model_budgets.csv",
+  "match": "exact",
+  "note": ""
+ }
+]

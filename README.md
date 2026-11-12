@@ -1,63 +1,70 @@
 # edge-kws
 
-Noise-robust keyword spotting that fits a microcontroller.
+Keyword spotting at a microcontroller budget under held-out noise.
+
+The written report is [report/README.md](report/README.md); its audit is
+[report/AUDIT.md](report/AUDIT.md). Every number in the report cites the file in
+`results/` it came from.
 
 ## The problem
 
-A battery-powered device listens through a single MEMS microphone at 16 kHz and
-has to notice ten spoken commands (yes, no, up, down, left, right, on, off, stop,
-go) while rejecting everything else as either other speech ("unknown") or no
-speech at all ("silence"). This is the twelve-class protocol of the Google
-Speech Commands v2 dataset. The processor is a Cortex-M4F-class core, which sets
-three hard limits: int8 weights must occupy less than 64 kB of flash, the
-largest set of simultaneously live activations must fit in 32 kB of RAM, and
-the multiply-accumulate count per inference must be low enough for a decision
-in under about 20 ms, so the device can re-evaluate every 100 ms and still
-sleep most of the time.
+A device listens through one microphone at 16 kHz and has to recognize ten
+spoken commands (yes, no, up, down, left, right, on, off, stop, go) while
+rejecting other speech ("unknown") and the absence of speech ("silence"): the
+twelve-class protocol of the Speech Commands v0.02 dataset. The target is a
+Cortex-M4F-class core, which this project sets as at most 64 kB of int8 flash,
+32 kB of peak activation memory, and 2.0 million multiply-accumulates per
+inference (`docs/BUDGET.md`).
 
-The repository answers four engineering questions in order.
+## What was done
 
-1. Which small architecture family (depthwise-separable 2-D convolution, plain
-   2-D convolution, or dilated 1-D temporal convolution) gives the best accuracy
-   per parameter and per multiply-accumulate, measured over three widths and
-   five seeds each.
-2. What int8 quantization costs, comparing post-training static quantization
-   with quantization-aware fine-tuning, again over five seeds.
-3. How accuracy falls as additive background noise rises, evaluated at clean,
-   20, 10, 5, and 0 dB signal-to-noise ratio using background recordings that
-   the training set never saw.
-4. Which design choices matter, established by changing one factor at a time
-   from the best configuration and reporting paired per-seed differences with
-   bootstrap confidence intervals.
+Within a three-hour time box, the project trained two architecture families
+(a depthwise-separable CNN and a dilated 1-D temporal convolution) at the two
+widths of each that fit the budget, with three seeds and 12 epochs per run; ran
+a two-factor ablation (no augmentation, 0.5 s input) from the best
+configuration; quantized it to int8 with post-training quantization and
+quantization-aware fine-tuning and exported it to ONNX; measured accuracy under
+two background recordings held out from training at 10, 5, and 0 dB; and ran it
+live on a laptop microphone. A silence leak between training and evaluation was
+found and corrected for evaluation; the report gives corrected numbers and keeps
+the original ones in an appendix.
 
-Training runs on a SLURM cluster; quantization, latency measurement, the live
-microphone demo, and the report are produced on a laptop.
+## Figures
+
+| Figure | Shows |
+| --- | --- |
+| [figures/sweep_corrected.pdf](figures/sweep_corrected.pdf) | Test accuracy against parameters and MACs, every seed a point, budget lines, Pareto frontier of medians (corrected test set). |
+| [figures/ablation_corrected.pdf](figures/ablation_corrected.pdf) | No augmentation and 0.5 s input against the base, paired by seed (corrected test set). |
+| [figures/robustness_corrected.pdf](figures/robustness_corrected.pdf) | int8 accuracy against held-out-noise SNR, one line per seed and the median, with silence and unknown shown separately. |
+| [figures/demo_2.png](figures/demo_2.png) | Live microphone run with spoken keywords: smoothed posteriors and detections. |
+| [figures/demo.png](figures/demo.png) | Live microphone run on room sound, and a file replay of ten test clips through the same code. |
+| [figures/data_class_histogram.pdf](figures/data_class_histogram.pdf) | Class counts per split. |
+| [figures/data_keyword_examples.pdf](figures/data_keyword_examples.pdf) | Waveform and log-mel features for one clip per keyword. |
+| [figures/sweep.pdf](figures/sweep.pdf), [figures/ablation.pdf](figures/ablation.pdf) | The same plots on the original, leaked test set, kept for the record. |
 
 ## Layout
 
 | Path | Contents |
 | --- | --- |
-| `src/kws/` | The Python package: features, data, models, training, quantization, budget accounting, statistics. |
-| `scripts/` | Command-line entry points, cluster sync, figure generation, the microphone demo. |
-| `slurm/` | Batch scripts for the baseline, the sweep, quantization, robustness, and ablation jobs. |
-| `tests/` | Unit tests that run on a 2,000-clip local subset of the data. |
-| `results/` | Machine-readable outputs: one JSON record per run, aggregated CSV tables, manifests, schemas. |
+| `src/kws/` | The Python package: features, data, models, training, quantization, budget accounting. |
+| `scripts/` | Entry points: the queue worker, training, quantization and re-scoring, robustness, figures, the microphone demo, cluster sync. |
+| `slurm/` | Batch scripts for the data job and the GPU and CPU queue workers. |
+| `tests/` | Unit tests, some of which run on a 2,000-clip local subset of the data. |
+| `results/` | Machine-readable outputs: run records, aggregated tables, manifests, schemas. |
 | `figures/` | Figures generated from `results/` by scripts in `scripts/`. |
-| `report/` | The written report. Every number in it cites the file in `results/` it came from. |
-| `docs/` | Working documents, including the delegation protocol for subagents. |
-| `NOTES.md` | Running log of the current phase, decisions, and open problems. |
+| `models/` | The int8 ONNX model used by the live demo. |
+| `report/` | The report, its audit, and the audit's extracted number list. |
+| `docs/` | The budget derivation and the delegation protocol for subagents. |
+| `NOTES.md` | Running log of decisions, findings, and open problems. |
 
 ## Conventions
 
 Every number, log, figure, and screenshot in this repository is real output of
-code in this repository. Every configuration is trained with at least five
-seeds, tables report minimum, median, and maximum, and figures show every seed.
-Synthetic or augmented inputs are labeled as such wherever they appear.
+code in this repository. Every configuration has three seeds; accuracies are
+reported as the median with all three per-seed values, and figures show every
+seed. Synthetic inputs (the silence class, mixed noise) are labeled as such.
 
 ## Reproduction
-
-The local environment is a plain virtual environment pinned in
-`pyproject.toml`:
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
@@ -65,7 +72,8 @@ python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
 .venv/bin/ruff check src scripts tests
 ```
 
-Cluster steps are driven from the laptop through `scripts/sync.sh` (copies the
-repository to the cluster) and `scripts/remote.sh <command>` (runs a command in
-the remote project directory). Both assume an SSH alias `klone` that the user
-has already authenticated.
+Cluster steps are driven from the laptop through `scripts/sync.sh` and
+`scripts/remote.sh <command>`, which assume an SSH alias `klone` that the user
+has already authenticated. Training runs go through the queue in
+`$KWS_ROOT/queue` drained by `slurm/worker.sbatch` (GPU) and
+`slurm/worker_cpu.sbatch` (CPU).

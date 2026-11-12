@@ -1,0 +1,209 @@
+[
+ {
+  "id": 301,
+  "report_line": 57,
+  "value": "0.952",
+  "context": "| no augmentation | 0.950 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 302,
+  "report_line": 57,
+  "value": "0.949",
+  "context": "| no augmentation | 0.950 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 ",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 303,
+  "report_line": 57,
+  "value": "1.000",
+  "context": "| no augmentation | 0.950 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 (0.951, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 304,
+  "report_line": 57,
+  "value": "1.000",
+  "context": "| no augmentation | 0.950 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 (0.951, 0.951, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 305,
+  "report_line": 57,
+  "value": "1.000",
+  "context": "| no augmentation | 0.950 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 (0.951, 0.951, 0.952) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 306,
+  "report_line": 57,
+  "value": "1.000",
+  "context": " no augmentation | 0.950 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 (0.951, 0.951, 0.952) | result",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 307,
+  "report_line": 57,
+  "value": "0.951",
+  "context": "ntation | 0.950 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 (0.951, 0.951, 0.952) | results/eval_co",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 308,
+  "report_line": 57,
+  "value": "0.951",
+  "context": " | 0.950 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 (0.951, 0.951, 0.952) | results/eval_corrected",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 309,
+  "report_line": 57,
+  "value": "0.951",
+  "context": "0 (0.950, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 (0.951, 0.951, 0.952) | results/eval_corrected.csv |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 310,
+  "report_line": 57,
+  "value": "0.952",
+  "context": "0, 0.952, 0.949) | 1.000 (1.000, 1.000, 1.000) | 0.951 (0.951, 0.951, 0.952) | results/eval_corrected.csv |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 311,
+  "report_line": 58,
+  "value": "0.5",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 312,
+  "report_line": 58,
+  "value": "0.843",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 313,
+  "report_line": 58,
+  "value": "0.843",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 314,
+  "report_line": 58,
+  "value": "0.843",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 315,
+  "report_line": 58,
+  "value": "0.840",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 ",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 316,
+  "report_line": 58,
+  "value": "0.990",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 (0.859, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 317,
+  "report_line": 58,
+  "value": "0.990",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 (0.859, 0.858, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 318,
+  "report_line": 58,
+  "value": "0.993",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 (0.859, 0.858, 0.856) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 319,
+  "report_line": 58,
+  "value": "0.985",
+  "context": "| 0.5 s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 (0.859, 0.858, 0.856) | result",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 320,
+  "report_line": 58,
+  "value": "0.858",
+  "context": "s input | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 (0.859, 0.858, 0.856) | results/eval_co",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 321,
+  "report_line": 58,
+  "value": "0.859",
+  "context": " | 0.843 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 (0.859, 0.858, 0.856) | results/eval_corrected",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 322,
+  "report_line": 58,
+  "value": "0.858",
+  "context": "3 (0.843, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 (0.859, 0.858, 0.856) | results/eval_corrected.csv |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 323,
+  "report_line": 58,
+  "value": "0.856",
+  "context": "3, 0.843, 0.840) | 0.990 (0.990, 0.993, 0.985) | 0.858 (0.859, 0.858, 0.856) | results/eval_corrected.csv |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ }
+]

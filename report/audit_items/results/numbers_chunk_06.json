@@ -1,0 +1,227 @@
+[
+ {
+  "id": 126,
+  "report_line": 29,
+  "value_in_report": "0.449",
+  "value_in_source": "0.448529 (0.5 s input seed 2 corrected silence accuracy)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 127,
+  "report_line": 29,
+  "value_in_report": "0.990",
+  "value_in_source": "0.990196 (median of original silence accuracy, 0.5 s input, seeds 0,1,2, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 128,
+  "report_line": 29,
+  "value_in_report": "0.990",
+  "value_in_source": "0.990196 (seed 0, original silence accuracy, 0.5 s input, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 129,
+  "report_line": 29,
+  "value_in_report": "0.993",
+  "value_in_source": "0.992647 (seed 1, original silence accuracy, 0.5 s input, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 130,
+  "report_line": 29,
+  "value_in_report": "0.985",
+  "value_in_source": "0.985294 (seed 2, original silence accuracy, 0.5 s input, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 131,
+  "report_line": 29,
+  "value_in_report": "0.5",
+  "value_in_source": "0.5 (ablation_corrected.csv row label '0.5 s input')",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 132,
+  "report_line": 29,
+  "value_in_report": "−9.41",
+  "value_in_source": "-9.41 (ablation_corrected.csv 0.5 s keyword-clip per-seed delta, seed 0)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 133,
+  "report_line": 29,
+  "value_in_report": "−9.62",
+  "value_in_source": "-9.62 (ablation_corrected.csv 0.5 s keyword-clip per-seed delta, seed 1)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 134,
+  "report_line": 29,
+  "value_in_report": "−10.13",
+  "value_in_source": "-10.13 (ablation_corrected.csv 0.5 s keyword-clip per-seed delta, seed 2)",
+  "source_path": "results/ablation_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 135,
+  "report_line": 31,
+  "value_in_report": "0.931",
+  "value_in_source": "0.931288 (median float test accuracy, seeds 0,1,2 (ptq.test.acc_float))",
+  "source_path": "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": "record_test_acc_float in seeds 1 and 2 holds original-set values (0.935583, 0.940286); the corrected float values are in ptq.test.acc_float"
+ },
+ {
+  "id": 136,
+  "report_line": 31,
+  "value_in_report": "0.931",
+  "value_in_source": "0.931288 (float test accuracy seed 0 (ptq.test.acc_float))",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 137,
+  "report_line": 31,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933538 (float test accuracy seed 1 (ptq.test.acc_float))",
+  "source_path": "results/runs/sweep/tcn_w48_s1/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 138,
+  "report_line": 31,
+  "value_in_report": "0.929",
+  "value_in_source": "0.929243 (float test accuracy seed 2 (ptq.test.acc_float))",
+  "source_path": "results/runs/sweep/tcn_w48_s2/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 139,
+  "report_line": 31,
+  "value_in_report": "0.930",
+  "value_in_source": "0.930061 (median PTQ int8 test accuracy (ptq.test.acc_int8_onnx))",
+  "source_path": "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 140,
+  "report_line": 31,
+  "value_in_report": "0.930",
+  "value_in_source": "0.930061 (PTQ int8 test accuracy seed 0)",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 141,
+  "report_line": 31,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933947 (PTQ int8 test accuracy seed 1)",
+  "source_path": "results/runs/sweep/tcn_w48_s1/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 142,
+  "report_line": 31,
+  "value_in_report": "0.929",
+  "value_in_source": "0.92863 (PTQ int8 test accuracy seed 2)",
+  "source_path": "results/runs/sweep/tcn_w48_s2/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 143,
+  "report_line": 31,
+  "value_in_report": "0.932",
+  "value_in_source": "0.931697 (median QAT int8 test accuracy (qat.test.acc_int8_onnx))",
+  "source_path": "results/runs/sweep/tcn_w48_s{0,1,2}/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 144,
+  "report_line": 31,
+  "value_in_report": "0.935",
+  "value_in_source": "0.934765 (QAT int8 test accuracy seed 0)",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 145,
+  "report_line": 31,
+  "value_in_report": "0.932",
+  "value_in_source": "0.931697 (QAT int8 test accuracy seed 1)",
+  "source_path": "results/runs/sweep/tcn_w48_s1/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 146,
+  "report_line": 31,
+  "value_in_report": "0.932",
+  "value_in_source": "0.931697 (QAT int8 test accuracy seed 2)",
+  "source_path": "results/runs/sweep/tcn_w48_s2/quant_corrected/quant_record.json",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 147,
+  "report_line": 31,
+  "value_in_report": "0",
+  "value_in_source": "0 (seed index in path tcn_w48_s0)",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 148,
+  "report_line": 31,
+  "value_in_report": "1",
+  "value_in_source": "1 (seed index in path tcn_w48_s1)",
+  "source_path": "results/runs/sweep/tcn_w48_s1/quant_corrected/quant_record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 149,
+  "report_line": 31,
+  "value_in_report": "2",
+  "value_in_source": "2 (seed index in path tcn_w48_s2)",
+  "source_path": "results/runs/sweep/tcn_w48_s2/quant_corrected/quant_record.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 150,
+  "report_line": 31,
+  "value_in_report": "36,292",
+  "value_in_source": "36,292 (quant_record flash_bytes.total, seed 0)",
+  "source_path": "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+  "match": "exact",
+  "note": ""
+ }
+]

@@ -23,6 +23,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+import matplotlib.ticker  # noqa: E402
 import numpy as np  # noqa: E402
 
 from kws.budget import FLASH_BUDGET_BYTES, MAC_BUDGET  # noqa: E402
@@ -52,6 +53,8 @@ def main() -> int:
     ap.add_argument("--csv", required=True)
     ap.add_argument("--reference", default=None, help="CSV of a reference group (drawn in gray)")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--test-set", default="original test set",
+                    help="which test set the accuracies come from, for the title")
     args = ap.parse_args()
     rows = load(Path(args.csv))
     ref = load(Path(args.reference)) if args.reference else []
@@ -76,7 +79,8 @@ def main() -> int:
                 medians.append((x, y, name))
                 ax.scatter([x], [y], marker=MARKERS[fam], facecolors="none",
                            edgecolors=COLORS[fam], s=110, linewidths=1.4)
-                ax.annotate(name, (x, y), textcoords="offset points", xytext=(6, -12), fontsize=7)
+                ax.annotate(name, (x, y), textcoords="offset points", xytext=(-4, 9), fontsize=7,
+                            ha="right")
         front = pareto(medians)
         fronts[xkey] = [p[2] for p in front]
         ax.plot([p[0] for p in front], [p[1] for p in front], color="black", lw=1.2, ls="--",
@@ -94,16 +98,18 @@ def main() -> int:
             ax.text(FLASH_BUDGET_BYTES, 0.98, "flash budget at 1 byte/parameter ", rotation=90,
                     va="top", ha="right", fontsize=8, transform=ax.get_xaxis_transform())
         ax.set_xscale("log")
+        ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
         ax.set_xlabel(xlabel)
         ax.grid(alpha=0.3, which="both")
     axes[0].set_ylabel("test accuracy (fraction, 12 classes)")
-    axes[1].legend(fontsize=7, loc="lower left")
+    fig.legend(*axes[1].get_legend_handles_labels(), fontsize=7, loc="lower center", ncol=4,
+               bbox_to_anchor=(0.5, -0.01))
     fig.suptitle(
-        f"Architecture sweep: {len(rows)} runs, seeds {seeds} per configuration "
+        f"Architecture sweep, {args.test_set}\n{len(rows)} runs, seeds {seeds} per configuration "
         "(hollow markers: median over seeds; three seeds give wide intervals)",
         fontsize=10,
     )
-    fig.tight_layout()
+    fig.tight_layout(rect=(0, 0.07, 1, 1))
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(args.out)
     print(f"wrote {args.out}: {len(rows)} runs; frontier by parameters "

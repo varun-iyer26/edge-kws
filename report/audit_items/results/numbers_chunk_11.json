@@ -1,0 +1,227 @@
+[
+ {
+  "id": 251,
+  "report_line": 53,
+  "value_in_report": "0.920",
+  "value_in_source": "0.920041 (seed 0, test accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 252,
+  "report_line": 53,
+  "value_in_report": "0.921",
+  "value_in_source": "0.920859 (seed 1, test accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 253,
+  "report_line": 53,
+  "value_in_report": "0.928",
+  "value_in_source": "0.928016 (seed 2, test accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 254,
+  "report_line": 53,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (median of seeds 0,1,2, silence accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 255,
+  "report_line": 53,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 0, silence accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 256,
+  "report_line": 53,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 1, silence accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 257,
+  "report_line": 53,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 2, silence accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 258,
+  "report_line": 53,
+  "value_in_report": "0.927",
+  "value_in_source": "0.927109 (median of seeds 0,1,2, validation accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 259,
+  "report_line": 53,
+  "value_in_report": "0.924",
+  "value_in_source": "0.923735 (seed 0, validation accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 260,
+  "report_line": 53,
+  "value_in_report": "0.927",
+  "value_in_source": "0.927109 (seed 1, validation accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 261,
+  "report_line": 53,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933633 (seed 2, validation accuracy, original set, sweep/tcn_w32)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 262,
+  "report_line": 54,
+  "value_in_report": "0.936",
+  "value_in_source": "0.935583 (median of seeds 0,1,2, test accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 263,
+  "report_line": 54,
+  "value_in_report": "0.931",
+  "value_in_source": "0.931288 (seed 0, test accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 264,
+  "report_line": 54,
+  "value_in_report": "0.936",
+  "value_in_source": "0.935583 (seed 1, test accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 265,
+  "report_line": 54,
+  "value_in_report": "0.940",
+  "value_in_source": "0.940286 (seed 2, test accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 266,
+  "report_line": 54,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (median of seeds 0,1,2, silence accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 267,
+  "report_line": 54,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 0, silence accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 268,
+  "report_line": 54,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 1, silence accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 269,
+  "report_line": 54,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 2, silence accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 270,
+  "report_line": 54,
+  "value_in_report": "0.939",
+  "value_in_source": "0.938583 (median of seeds 0,1,2, validation accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 271,
+  "report_line": 54,
+  "value_in_report": "0.935",
+  "value_in_source": "0.935208 (seed 0, validation accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 272,
+  "report_line": 54,
+  "value_in_report": "0.941",
+  "value_in_source": "0.940607 (seed 1, validation accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 273,
+  "report_line": 54,
+  "value_in_report": "0.939",
+  "value_in_source": "0.938583 (seed 2, validation accuracy, original set, sweep/tcn_w48)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 274,
+  "report_line": 55,
+  "value_in_report": "64",
+  "value_in_source": "not found in cited file: 64-channel width label",
+  "source_path": "results/eval_corrected.csv",
+  "match": "not_found",
+  "note": "the number 64 is not in results/eval_corrected.csv (row name is baseline); width 64 is in results/model_budgets.csv"
+ },
+ {
+  "id": 275,
+  "report_line": 55,
+  "value_in_report": "0.934",
+  "value_in_source": "0.933742 (median of seeds 0,1,2, test accuracy, original set, baseline/baseline)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ }
+]

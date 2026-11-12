@@ -1,0 +1,262 @@
+[
+ {
+  "id": 51,
+  "report_line": 19,
+  "value": "2,785,536",
+  "context": "The next widths up, dscnn_w32 at 2,566,784 MACs and tcn_w64 at 2,785,536 MACs, exceed the MAC budget (results/mo",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 52,
+  "report_line": 19,
+  "value": "64",
+  "context": "A 64-channel depthwise-separable CNN serves ",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 53,
+  "report_line": 19,
+  "value": "7,181,568",
+  "context": "channel depthwise-separable CNN serves as an over-budget reference at 7,181,568 MACs (results/model_budgets.csv).",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 54,
+  "report_line": 19,
+  "value": "0.61",
+  "context": "The whole project allocated 0.61 GPU-hours and 60.6 CPU core-hours at th",
+  "cited": [
+   "results/compute_usage.txt"
+  ]
+ },
+ {
+  "id": 55,
+  "report_line": 19,
+  "value": "60.6",
+  "context": "The whole project allocated 0.61 GPU-hours and 60.6 CPU core-hours at the time of writing (",
+  "cited": [
+   "results/compute_usage.txt"
+  ]
+ },
+ {
+  "id": 56,
+  "report_line": 21,
+  "value": "1,000",
+  "context": "ivations per tensor with an affine scale and zero point calibrated on 1,000 training clips, and stores biases as in",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+   "src/kws/quant.py"
+  ]
+ },
+ {
+  "id": 57,
+  "report_line": 21,
+  "value": "0.0001",
+  "context": "quantization and the straight-through estimator at a learning rate of 0.0001 on clean training clips (scripts/quanti",
+  "cited": [
+   "results/runs/sweep/tcn_w48_s0/quant_corrected/quant_record.json",
+   "scripts/quantize.py"
+  ]
+ },
+ {
+  "id": 58,
+  "report_line": 21,
+  "value": "10",
+  "context": " by mixing the two held-out recordings into the corrected test set at 10, 5, and 0 dB, with silence clips receiv",
+  "cited": [
+   "results/robustness_corrected.meta.json",
+   "scripts/robustness.py"
+  ]
+ },
+ {
+  "id": 59,
+  "report_line": 21,
+  "value": "5",
+  "context": "mixing the two held-out recordings into the corrected test set at 10, 5, and 0 dB, with silence clips receiving",
+  "cited": [
+   "results/robustness_corrected.meta.json",
+   "scripts/robustness.py"
+  ]
+ },
+ {
+  "id": 60,
+  "report_line": 21,
+  "value": "0",
+  "context": "the two held-out recordings into the corrected test set at 10, 5, and 0 dB, with silence clips receiving noise ",
+  "cited": [
+   "results/robustness_corrected.meta.json",
+   "scripts/robustness.py"
+  ]
+ },
+ {
+  "id": 61,
+  "report_line": 25,
+  "value": "0.931",
+  "context": "ats the depthwise-separable CNN at every width tried. tcn_w48 reaches 0.931 (0.931, 0.934, 0.929) and tcn_w32 0.917",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 62,
+  "report_line": 25,
+  "value": "0.931",
+  "context": " depthwise-separable CNN at every width tried. tcn_w48 reaches 0.931 (0.931, 0.934, 0.929) and tcn_w32 0.917 (0.917",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 63,
+  "report_line": 25,
+  "value": "0.934",
+  "context": "ise-separable CNN at every width tried. tcn_w48 reaches 0.931 (0.931, 0.934, 0.929) and tcn_w32 0.917 (0.917, 0.917",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 64,
+  "report_line": 25,
+  "value": "0.929",
+  "context": "arable CNN at every width tried. tcn_w48 reaches 0.931 (0.931, 0.934, 0.929) and tcn_w32 0.917 (0.917, 0.917, 0.928",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 65,
+  "report_line": 25,
+  "value": "0.917",
+  "context": " width tried. tcn_w48 reaches 0.931 (0.931, 0.934, 0.929) and tcn_w32 0.917 (0.917, 0.917, 0.928), against 0.860 (0",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 66,
+  "report_line": 25,
+  "value": "0.917",
+  "context": "tried. tcn_w48 reaches 0.931 (0.931, 0.934, 0.929) and tcn_w32 0.917 (0.917, 0.917, 0.928), against 0.860 (0.864, 0",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 67,
+  "report_line": 25,
+  "value": "0.917",
+  "context": "tcn_w48 reaches 0.931 (0.931, 0.934, 0.929) and tcn_w32 0.917 (0.917, 0.917, 0.928), against 0.860 (0.864, 0.860, 0",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 68,
+  "report_line": 25,
+  "value": "0.928",
+  "context": " reaches 0.931 (0.931, 0.934, 0.929) and tcn_w32 0.917 (0.917, 0.917, 0.928), against 0.860 (0.864, 0.860, 0.852) f",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 69,
+  "report_line": 25,
+  "value": "0.860",
+  "context": "0.931, 0.934, 0.929) and tcn_w32 0.917 (0.917, 0.917, 0.928), against 0.860 (0.864, 0.860, 0.852) for dscnn_w24 and",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 70,
+  "report_line": 25,
+  "value": "0.864",
+  "context": "0.934, 0.929) and tcn_w32 0.917 (0.917, 0.917, 0.928), against 0.860 (0.864, 0.860, 0.852) for dscnn_w24 and 0.788 ",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 71,
+  "report_line": 25,
+  "value": "0.860",
+  "context": "0.929) and tcn_w32 0.917 (0.917, 0.917, 0.928), against 0.860 (0.864, 0.860, 0.852) for dscnn_w24 and 0.788 (0.771,",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 72,
+  "report_line": 25,
+  "value": "0.852",
+  "context": "and tcn_w32 0.917 (0.917, 0.917, 0.928), against 0.860 (0.864, 0.860, 0.852) for dscnn_w24 and 0.788 (0.771, 0.788,",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 73,
+  "report_line": 25,
+  "value": "0.788",
+  "context": " 0.917, 0.928), against 0.860 (0.864, 0.860, 0.852) for dscnn_w24 and 0.788 (0.771, 0.788, 0.794) for dscnn_w16 (re",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 74,
+  "report_line": 25,
+  "value": "0.771",
+  "context": " 0.928), against 0.860 (0.864, 0.860, 0.852) for dscnn_w24 and 0.788 (0.771, 0.788, 0.794) for dscnn_w16 (results/e",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 75,
+  "report_line": 25,
+  "value": "0.788",
+  "context": ", against 0.860 (0.864, 0.860, 0.852) for dscnn_w24 and 0.788 (0.771, 0.788, 0.794) for dscnn_w16 (results/eval_cor",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ }
+]

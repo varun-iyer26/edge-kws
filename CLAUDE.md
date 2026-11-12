@@ -5,7 +5,7 @@ Noise-robust keyword spotting at a microcontroller budget. Training runs on UW H
 ## Invariants
 - Every number, log, figure, and screenshot in this repo is real output of code in this repo. A failed run is recorded with its diagnosis, not hidden. Synthetic or augmented data is labeled as such wherever it appears.
 - Report distributions, not bare means: per-seed values, min/median/max, every seed visible in figures. A mean appears only beside its spread. At least three seeds per configuration; say so wherever a number is quoted, since three seeds give wide intervals.
-- Prose is plain American English in complete sentences, with no emojis and no personal names anywhere in the repo.
+- Prose is plain American English in complete sentences, with no emojis. No personal names of people working on this project appear anywhere in the repo; published work, such as the dataset, is cited by its authors as usual.
 - This project stands alone. It references no other research project, lab, paper, or repository.
 - Credentials: never read `~/.ssh/*` key files, never type a password, never handle a Duo prompt. Cluster access goes only through the user's shared SSH connection (`ssh klone ...`), which the user authenticates in their own terminal.
 

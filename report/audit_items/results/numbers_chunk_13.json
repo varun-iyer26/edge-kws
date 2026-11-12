@@ -1,0 +1,209 @@
+[
+ {
+  "id": 301,
+  "report_line": 57,
+  "value_in_report": "0.952",
+  "value_in_source": "0.952147 (seed 1, test accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 302,
+  "report_line": 57,
+  "value_in_report": "0.949",
+  "value_in_source": "0.948875 (seed 2, test accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 303,
+  "report_line": 57,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (median of seeds 0,1,2, silence accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 304,
+  "report_line": 57,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 0, silence accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 305,
+  "report_line": 57,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 1, silence accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 306,
+  "report_line": 57,
+  "value_in_report": "1.000",
+  "value_in_source": "1 (seed 2, silence accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 307,
+  "report_line": 57,
+  "value_in_report": "0.951",
+  "value_in_source": "0.951181 (median of seeds 0,1,2, validation accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 308,
+  "report_line": 57,
+  "value_in_report": "0.951",
+  "value_in_source": "0.951181 (seed 0, validation accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 309,
+  "report_line": 57,
+  "value_in_report": "0.951",
+  "value_in_source": "0.950956 (seed 1, validation accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 310,
+  "report_line": 57,
+  "value_in_report": "0.952",
+  "value_in_source": "0.951631 (seed 2, validation accuracy, original set, ablation/abl_no_augment)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 311,
+  "report_line": 58,
+  "value_in_report": "0.5",
+  "value_in_source": "0.5 (0.5 s input row label; eval row name abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": "0.5 s is encoded as half_second in the row name; the label itself is in results/ablation_corrected.csv"
+ },
+ {
+  "id": 312,
+  "report_line": 58,
+  "value_in_report": "0.843",
+  "value_in_source": "0.842536 (median of seeds 0,1,2, test accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 313,
+  "report_line": 58,
+  "value_in_report": "0.843",
+  "value_in_source": "0.843354 (seed 0, test accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 314,
+  "report_line": 58,
+  "value_in_report": "0.843",
+  "value_in_source": "0.842536 (seed 1, test accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 315,
+  "report_line": 58,
+  "value_in_report": "0.840",
+  "value_in_source": "0.840082 (seed 2, test accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 316,
+  "report_line": 58,
+  "value_in_report": "0.990",
+  "value_in_source": "0.990196 (median of seeds 0,1,2, silence accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 317,
+  "report_line": 58,
+  "value_in_report": "0.990",
+  "value_in_source": "0.990196 (seed 0, silence accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 318,
+  "report_line": 58,
+  "value_in_report": "0.993",
+  "value_in_source": "0.992647 (seed 1, silence accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 319,
+  "report_line": 58,
+  "value_in_report": "0.985",
+  "value_in_source": "0.985294 (seed 2, silence accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 320,
+  "report_line": 58,
+  "value_in_report": "0.858",
+  "value_in_source": "0.857818 (median of seeds 0,1,2, validation accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 321,
+  "report_line": 58,
+  "value_in_report": "0.859",
+  "value_in_source": "0.858943 (seed 0, validation accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 322,
+  "report_line": 58,
+  "value_in_report": "0.858",
+  "value_in_source": "0.857818 (seed 1, validation accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ },
+ {
+  "id": 323,
+  "report_line": 58,
+  "value_in_report": "0.856",
+  "value_in_source": "0.856468 (seed 2, validation accuracy, original set, ablation/abl_half_second)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ }
+]

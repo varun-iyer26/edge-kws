@@ -1,0 +1,227 @@
+[
+ {
+  "id": 1,
+  "report_line": 7,
+  "value_in_report": "64",
+  "value_in_source": "64 (BUDGET.md flash row: 64 kB (65,536 bytes))",
+  "source_path": "docs/BUDGET.md",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 2,
+  "report_line": 7,
+  "value_in_report": "32",
+  "value_in_source": "32 (BUDGET.md RAM row: 32 kB (32,768 bytes))",
+  "source_path": "docs/BUDGET.md",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 3,
+  "report_line": 7,
+  "value_in_report": "2.0",
+  "value_in_source": "2 (BUDGET.md MAC row: 2.0 million; budget.py MAC_BUDGET = 2_000_000)",
+  "source_path": "docs/BUDGET.md",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 4,
+  "report_line": 7,
+  "value_in_report": "20",
+  "value_in_source": "20 (BUDGET.md derivation: 0.58 MACs per cycle for 20 ms)",
+  "source_path": "docs/BUDGET.md",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 5,
+  "report_line": 11,
+  "value_in_report": "0.02",
+  "value_in_source": "0.02 (data_manifest.json version)",
+  "source_path": "results/data/data_manifest.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 6,
+  "report_line": 11,
+  "value_in_report": "2018",
+  "value_in_source": "2,018 (data_manifest.json license_source 'Warden 2018')",
+  "source_path": "results/data/data_manifest.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 7,
+  "report_line": 11,
+  "value_in_report": "105,829",
+  "value_in_source": "105,829 (data_manifest.json n_clips)",
+  "source_path": "results/data/data_manifest.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 8,
+  "report_line": 11,
+  "value_in_report": "35",
+  "value_in_source": "35 (data_manifest.json n_words)",
+  "source_path": "results/data/data_manifest.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 9,
+  "report_line": 11,
+  "value_in_report": "2,428,923,189",
+  "value_in_source": "2,428,923,189 (data_manifest.json archive_bytes)",
+  "source_path": "results/data/data_manifest.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 10,
+  "report_line": 11,
+  "value_in_report": "256",
+  "value_in_source": "256 (data_manifest.json archive_sha256 key; 256 is the SHA-256 name; hash begins af14739e, ends ff58)",
+  "source_path": "results/data/data_manifest.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 11,
+  "report_line": 11,
+  "value_in_report": "4.0",
+  "value_in_source": "4 (data_manifest.json license CC BY 4.0)",
+  "source_path": "results/data/data_manifest.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 12,
+  "report_line": 11,
+  "value_in_report": "36,923",
+  "value_in_source": "36,923 (splits_summary.json items_per_split.train)",
+  "source_path": "results/data/splits_summary.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 13,
+  "report_line": 11,
+  "value_in_report": "4,445",
+  "value_in_source": "4,445 (splits_summary.json items_per_split.validation)",
+  "source_path": "results/data/splits_summary.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 14,
+  "report_line": 11,
+  "value_in_report": "4,890",
+  "value_in_source": "4,890 (splits_summary.json items_per_split.test)",
+  "source_path": "results/data/splits_summary.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 15,
+  "report_line": 11,
+  "value_in_report": "408",
+  "value_in_source": "408 (splits_summary.json counts.test.unknown)",
+  "source_path": "results/data/splits_summary.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 16,
+  "report_line": 11,
+  "value_in_report": "408",
+  "value_in_source": "408 (splits_summary.json counts.test.silence)",
+  "source_path": "results/data/splits_summary.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 17,
+  "report_line": 13,
+  "value_in_report": "408",
+  "value_in_source": "408 (silence_overlap.json test: silence items overlapping training)",
+  "source_path": "results/data/silence_overlap.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 18,
+  "report_line": 13,
+  "value_in_report": "371",
+  "value_in_source": "371 (silence_overlap.json validation: silence items overlapping training)",
+  "source_path": "results/data/silence_overlap.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 19,
+  "report_line": 13,
+  "value_in_report": "97",
+  "value_in_source": "96.8875 (silence_overlap.json median overlap, validation 0.968875 (test 0.9665), in percent)",
+  "source_path": "results/data/silence_overlap.json",
+  "match": "rounded",
+  "note": "validation 96.9 percent, test 96.65 percent; both round to 97"
+ },
+ {
+  "id": 20,
+  "report_line": 13,
+  "value_in_report": "371",
+  "value_in_source": "371 (silence_heldout.json validation silence_items_rerendered)",
+  "source_path": "results/data/silence_heldout.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 21,
+  "report_line": 13,
+  "value_in_report": "408",
+  "value_in_source": "408 (silence_heldout.json test silence_items_rerendered)",
+  "source_path": "results/data/silence_heldout.json",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 22,
+  "report_line": 13,
+  "value_in_report": "11",
+  "value_in_source": "11 (eval_corrected.csv column test_acc_11class_no_silence)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 23,
+  "report_line": 13,
+  "value_in_report": "24",
+  "value_in_source": "24 (eval_corrected.csv run rows: 12 sweep, 3 baseline, 9 ablation)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "exact",
+  "note": ""
+ },
+ {
+  "id": 24,
+  "report_line": 13,
+  "value_in_report": "0.930",
+  "value_in_source": "0.929719 (median of tcn_w48 11-class accuracy without silence, seeds 0,1,2)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": "the file has one 11-class column, so it cannot show the value is identical on the original and corrected sets"
+ },
+ {
+  "id": 25,
+  "report_line": 13,
+  "value_in_report": "0.925",
+  "value_in_source": "0.925033 (tcn_w48 seed 0 11-class accuracy without silence)",
+  "source_path": "results/eval_corrected.csv",
+  "match": "rounded",
+  "note": ""
+ }
+]

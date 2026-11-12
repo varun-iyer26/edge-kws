@@ -25,7 +25,7 @@ from kws.data import CLASSES, SPLITS, TARGET_WORDS, load_json, load_wav_int16  #
 from kws.features import FeatureConfig, FrontEnd, pcm16_to_float  # noqa: E402
 
 
-def class_histogram(summary: dict, out: Path) -> None:
+def class_histogram(summary: dict, out: Path, silence_note: str) -> None:
     fig, axes = plt.subplots(1, 3, figsize=(12, 3.6), sharey=False)
     for ax, split in zip(axes, SPLITS, strict=True):
         counts = [summary["counts"][split][c] for c in CLASSES]
@@ -38,7 +38,7 @@ def class_histogram(summary: dict, out: Path) -> None:
             ax.text(i, c, f"{c}", ha="center", va="bottom", fontsize=6)
     fig.suptitle(
         "Twelve-class split sizes (unknown and silence are 10% of the keyword count each; "
-        "silence clips are synthesized from training noise recordings)"
+        f"{silence_note})"
     )
     fig.tight_layout()
     fig.savefig(out)
@@ -48,7 +48,8 @@ def class_histogram(summary: dict, out: Path) -> None:
 def keyword_examples(subset: Path, out: Path) -> list[str]:
     cfg = FeatureConfig()
     fe = FrontEnd(cfg)
-    fig, axes = plt.subplots(2, len(TARGET_WORDS), figsize=(20, 4.8))
+    fig, axes = plt.subplots(2, len(TARGET_WORDS), figsize=(20, 5.6),
+                             gridspec_kw={"hspace": 0.55})
     used = []
     for j, word in enumerate(TARGET_WORDS):
         wav_path = sorted((subset / word).glob("*.wav"))[0]
@@ -90,12 +91,18 @@ def main() -> int:
     ap.add_argument("--summary", required=True)
     ap.add_argument("--subset", required=True)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--corrected", action="store_true",
+                    help="validation and test silence re-rendered from held-out recordings")
     args = ap.parse_args()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    class_histogram(load_json(args.summary), out / "data_class_histogram.pdf")
+    note = ("silence clips are synthesized: from training noise recordings for train, from the "
+            "held-out recordings for validation and test" if args.corrected else
+            "silence clips are synthesized from training noise recordings")
+    name = "data_class_histogram_corrected.pdf" if args.corrected else "data_class_histogram.pdf"
+    class_histogram(load_json(args.summary), out / name, note)
     used = keyword_examples(Path(args.subset), out / "data_keyword_examples.pdf")
-    print("wrote", out / "data_class_histogram.pdf")
+    print("wrote", out / name)
     print("wrote", out / "data_keyword_examples.pdf", "using", used)
     return 0
 

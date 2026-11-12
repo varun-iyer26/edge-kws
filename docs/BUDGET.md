@@ -33,7 +33,7 @@ A Cortex-M4F has the same SIMD multiply-accumulate instructions that CMSIS-NN
 uses but a simpler, single-issue pipeline than the Cortex-M7, so 0.58 MACs per
 cycle is an upper estimate for it. At the 168 MHz clock of the Cortex-M4F parts
 commonly paired with a MEMS microphone, 0.58 MACs per cycle for 20 ms gives
-0.58 x 168e6 x 0.020 = 1.95 million MACs, rounded to 2.0 million. The same
+0.58 x 168e6 x 0.020 = 1.9488 million MACs, which this project rounds up to a 2.0 million budget. The same
 derivation at 100 MHz gives 1.16 million, so configurations near the line are
 only marginal on a slower part; the report states this alongside the sweep.
 

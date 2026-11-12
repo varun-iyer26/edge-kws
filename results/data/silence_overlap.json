@@ -1,0 +1,20 @@
+{
+ "definition": "an evaluation silence item overlaps if it shares at least one sample of the same recording with any training silence item; overlap fraction is the largest shared length over 16000 samples",
+ "train_silence_items_per_recording": {
+  "doing_the_dishes.wav": 770,
+  "white_noise.wav": 753,
+  "dude_miaowing.wav": 794,
+  "pink_noise.wav": 760
+ },
+ "validation": {
+  "silence_items": 371,
+  "overlapping_a_training_item": 371,
+  "median_overlap_fraction": 0.968875
+ },
+ "test": {
+  "silence_items": 408,
+  "overlapping_a_training_item": 408,
+  "median_overlap_fraction": 0.9665
+ },
+ "corrected": "validation and test silence re-rendered from held-out recordings that no training item uses (results/data/silence_heldout.json), so the corrected overlap is zero by construction"
+}

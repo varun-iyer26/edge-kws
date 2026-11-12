@@ -1,0 +1,233 @@
+[
+ {
+  "id": 26,
+  "report_line": 13,
+  "value": "0.930",
+  "context": "corrected test sets for all 24 checkpoints, for example 0.930 (0.925, 0.930, 0.935) for tcn_w48 on both (results/ev",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 27,
+  "report_line": 13,
+  "value": "0.935",
+  "context": "ed test sets for all 24 checkpoints, for example 0.930 (0.925, 0.930, 0.935) for tcn_w48 on both (results/eval_corr",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 28,
+  "report_line": 17,
+  "value": "40",
+  "context": "Features are 40-bin log-mel energies over a 30 ms windo",
+  "cited": [
+   "src/kws/features.py"
+  ]
+ },
+ {
+  "id": 29,
+  "report_line": 17,
+  "value": "30",
+  "context": "Features are 40-bin log-mel energies over a 30 ms window with a 10 ms hop, 98 frames p",
+  "cited": [
+   "src/kws/features.py"
+  ]
+ },
+ {
+  "id": 30,
+  "report_line": 17,
+  "value": "10",
+  "context": "Features are 40-bin log-mel energies over a 30 ms window with a 10 ms hop, 98 frames per one-second clip, ",
+  "cited": [
+   "src/kws/features.py"
+  ]
+ },
+ {
+  "id": 31,
+  "report_line": 17,
+  "value": "98",
+  "context": "res are 40-bin log-mel energies over a 30 ms window with a 10 ms hop, 98 frames per one-second clip, computed by",
+  "cited": [
+   "src/kws/features.py"
+  ]
+ },
+ {
+  "id": 32,
+  "report_line": 17,
+  "value": "100",
+  "context": "Training augmentation shifts each clip by up to 100 ms and, on 80 percent of clips, adds tr",
+  "cited": [
+   "src/kws/augment.py"
+  ]
+ },
+ {
+  "id": 33,
+  "report_line": 17,
+  "value": "80",
+  "context": "Training augmentation shifts each clip by up to 100 ms and, on 80 percent of clips, adds training backgro",
+  "cited": [
+   "src/kws/augment.py"
+  ]
+ },
+ {
+  "id": 34,
+  "report_line": 17,
+  "value": "0",
+  "context": "ning background noise at a signal-to-noise ratio drawn uniformly from 0 to 20 dB, defined as a power ratio (src",
+  "cited": [
+   "src/kws/augment.py"
+  ]
+ },
+ {
+  "id": 35,
+  "report_line": 17,
+  "value": "20",
+  "context": "background noise at a signal-to-noise ratio drawn uniformly from 0 to 20 dB, defined as a power ratio (src/kws/a",
+  "cited": [
+   "src/kws/augment.py"
+  ]
+ },
+ {
+  "id": 36,
+  "report_line": 17,
+  "value": "12",
+  "context": "All models were trained for 12 epochs with AdamW at a peak learning ra",
+  "cited": [
+   "scripts/worker.py",
+   "src/kws/configs.py"
+  ]
+ },
+ {
+  "id": 37,
+  "report_line": 17,
+  "value": "0.003",
+  "context": "dels were trained for 12 epochs with AdamW at a peak learning rate of 0.003, weight decay 0.01, two warmup epochs f",
+  "cited": [
+   "scripts/worker.py",
+   "src/kws/configs.py"
+  ]
+ },
+ {
+  "id": 38,
+  "report_line": 17,
+  "value": "0.01",
+  "context": "r 12 epochs with AdamW at a peak learning rate of 0.003, weight decay 0.01, two warmup epochs followed by cosine d",
+  "cited": [
+   "scripts/worker.py",
+   "src/kws/configs.py"
+  ]
+ },
+ {
+  "id": 39,
+  "report_line": 17,
+  "value": "0.1",
+  "context": "cay 0.01, two warmup epochs followed by cosine decay, label smoothing 0.1, batch size 256, and gradient clipping ",
+  "cited": [
+   "scripts/worker.py",
+   "src/kws/configs.py"
+  ]
+ },
+ {
+  "id": 40,
+  "report_line": 17,
+  "value": "256",
+  "context": "rmup epochs followed by cosine decay, label smoothing 0.1, batch size 256, and gradient clipping at norm 5 (src/k",
+  "cited": [
+   "scripts/worker.py",
+   "src/kws/configs.py"
+  ]
+ },
+ {
+  "id": 41,
+  "report_line": 17,
+  "value": "5",
+  "context": "y, label smoothing 0.1, batch size 256, and gradient clipping at norm 5 (src/kws/configs.py, scripts/worker.py ",
+  "cited": [
+   "scripts/worker.py",
+   "src/kws/configs.py"
+  ]
+ },
+ {
+  "id": 42,
+  "report_line": 19,
+  "value": "16",
+  "context": " static budgets: a depthwise-separable CNN with four blocks at widths 16 and 24, and a one-dimensional temporal ",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 43,
+  "report_line": 19,
+  "value": "24",
+  "context": " budgets: a depthwise-separable CNN with four blocks at widths 16 and 24, and a one-dimensional temporal convolu",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 44,
+  "report_line": 19,
+  "value": "1",
+  "context": "-dimensional temporal convolution with four dilated layers (dilations 1, 2, 4, 8) at widths 32 and 48 (results/",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 45,
+  "report_line": 19,
+  "value": "2",
+  "context": "mensional temporal convolution with four dilated layers (dilations 1, 2, 4, 8) at widths 32 and 48 (results/mod",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 46,
+  "report_line": 19,
+  "value": "4",
+  "context": "sional temporal convolution with four dilated layers (dilations 1, 2, 4, 8) at widths 32 and 48 (results/model_",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 47,
+  "report_line": 19,
+  "value": "8",
+  "context": "nal temporal convolution with four dilated layers (dilations 1, 2, 4, 8) at widths 32 and 48 (results/model_bud",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 48,
+  "report_line": 19,
+  "value": "32",
+  "context": "convolution with four dilated layers (dilations 1, 2, 4, 8) at widths 32 and 48 (results/model_budgets.csv).",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 49,
+  "report_line": 19,
+  "value": "48",
+  "context": "tion with four dilated layers (dilations 1, 2, 4, 8) at widths 32 and 48 (results/model_budgets.csv).",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 50,
+  "report_line": 19,
+  "value": "2,566,784",
+  "context": "The next widths up, dscnn_w32 at 2,566,784 MACs and tcn_w64 at 2,785,536 MACs, exc",
+  "cited": [
+   "results/model_budgets.csv"
+  ]
+ }
+]

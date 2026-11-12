@@ -1,0 +1,241 @@
+[
+ {
+  "id": 76,
+  "report_line": 25,
+  "value": "0.794",
+  "context": "st 0.860 (0.864, 0.860, 0.852) for dscnn_w24 and 0.788 (0.771, 0.788, 0.794) for dscnn_w16 (results/eval_corrected.",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 77,
+  "report_line": 25,
+  "value": "1,637,568",
+  "context": "esults/eval_corrected.csv, figures/sweep_corrected.pdf). tcn_w48 uses 1,637,568 MACs and 34,476 parameters, inside the ",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 78,
+  "report_line": 25,
+  "value": "34,476",
+  "context": "ed.csv, figures/sweep_corrected.pdf). tcn_w48 uses 1,637,568 MACs and 34,476 parameters, inside the 2.0 million MAC ",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 79,
+  "report_line": 25,
+  "value": "2.0",
+  "context": "d.pdf). tcn_w48 uses 1,637,568 MACs and 34,476 parameters, inside the 2.0 million MAC budget (results/model_budge",
+  "cited": [
+   "figures/sweep_corrected.pdf",
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 80,
+  "report_line": 25,
+  "value": "64",
+  "context": "The over-budget 64-channel reference reaches 0.930 (0.932,",
+  "cited": [
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 81,
+  "report_line": 25,
+  "value": "0.930",
+  "context": "The over-budget 64-channel reference reaches 0.930 (0.932, 0.930, 0.930), no better than t",
+  "cited": [
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 82,
+  "report_line": 25,
+  "value": "0.932",
+  "context": "The over-budget 64-channel reference reaches 0.930 (0.932, 0.930, 0.930), no better than tcn_w48 ",
+  "cited": [
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 83,
+  "report_line": 25,
+  "value": "0.930",
+  "context": "The over-budget 64-channel reference reaches 0.930 (0.932, 0.930, 0.930), no better than tcn_w48 at 4.4 ",
+  "cited": [
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 84,
+  "report_line": 25,
+  "value": "0.930",
+  "context": "The over-budget 64-channel reference reaches 0.930 (0.932, 0.930, 0.930), no better than tcn_w48 at 4.4 times t",
+  "cited": [
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 85,
+  "report_line": 25,
+  "value": "4.4",
+  "context": "erence reaches 0.930 (0.932, 0.930, 0.930), no better than tcn_w48 at 4.4 times the MACs (results/eval_corrected.",
+  "cited": [
+   "results/eval_corrected.csv",
+   "results/model_budgets.csv"
+  ]
+ },
+ {
+  "id": 86,
+  "report_line": 27,
+  "value": "0.936",
+  "context": "n the corrected validation set, the choice holds: tcn_w48 is first at 0.936 (0.935, 0.938, 0.936), ahead of tcn_w32",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 87,
+  "report_line": 27,
+  "value": "0.935",
+  "context": "orrected validation set, the choice holds: tcn_w48 is first at 0.936 (0.935, 0.938, 0.936), ahead of tcn_w32 at 0.9",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 88,
+  "report_line": 27,
+  "value": "0.938",
+  "context": "d validation set, the choice holds: tcn_w48 is first at 0.936 (0.935, 0.938, 0.936), ahead of tcn_w32 at 0.926 (0.9",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 89,
+  "report_line": 27,
+  "value": "0.936",
+  "context": "ation set, the choice holds: tcn_w48 is first at 0.936 (0.935, 0.938, 0.936), ahead of tcn_w32 at 0.926 (0.919, 0.9",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 90,
+  "report_line": 27,
+  "value": "0.926",
+  "context": " tcn_w48 is first at 0.936 (0.935, 0.938, 0.936), ahead of tcn_w32 at 0.926 (0.919, 0.926, 0.929), dscnn_w24 at 0.8",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 91,
+  "report_line": 27,
+  "value": "0.919",
+  "context": "8 is first at 0.936 (0.935, 0.938, 0.936), ahead of tcn_w32 at 0.926 (0.919, 0.926, 0.929), dscnn_w24 at 0.863 (0.8",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 92,
+  "report_line": 27,
+  "value": "0.926",
+  "context": "rst at 0.936 (0.935, 0.938, 0.936), ahead of tcn_w32 at 0.926 (0.919, 0.926, 0.929), dscnn_w24 at 0.863 (0.865, 0.8",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 93,
+  "report_line": 27,
+  "value": "0.929",
+  "context": "0.936 (0.935, 0.938, 0.936), ahead of tcn_w32 at 0.926 (0.919, 0.926, 0.929), dscnn_w24 at 0.863 (0.865, 0.863, 0.8",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 94,
+  "report_line": 27,
+  "value": "0.863",
+  "context": "0.936), ahead of tcn_w32 at 0.926 (0.919, 0.926, 0.929), dscnn_w24 at 0.863 (0.865, 0.863, 0.862), and dscnn_w16 at",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 95,
+  "report_line": 27,
+  "value": "0.865",
+  "context": " ahead of tcn_w32 at 0.926 (0.919, 0.926, 0.929), dscnn_w24 at 0.863 (0.865, 0.863, 0.862), and dscnn_w16 at 0.797 ",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 96,
+  "report_line": 27,
+  "value": "0.863",
+  "context": "of tcn_w32 at 0.926 (0.919, 0.926, 0.929), dscnn_w24 at 0.863 (0.865, 0.863, 0.862), and dscnn_w16 at 0.797 (0.782,",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 97,
+  "report_line": 27,
+  "value": "0.862",
+  "context": "w32 at 0.926 (0.919, 0.926, 0.929), dscnn_w24 at 0.863 (0.865, 0.863, 0.862), and dscnn_w16 at 0.797 (0.782, 0.797,",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 98,
+  "report_line": 27,
+  "value": "0.797",
+  "context": "6, 0.929), dscnn_w24 at 0.863 (0.865, 0.863, 0.862), and dscnn_w16 at 0.797 (0.782, 0.797, 0.818), and tcn_w48's wo",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 99,
+  "report_line": 27,
+  "value": "0.782",
+  "context": "9), dscnn_w24 at 0.863 (0.865, 0.863, 0.862), and dscnn_w16 at 0.797 (0.782, 0.797, 0.818), and tcn_w48's worst see",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 100,
+  "report_line": 27,
+  "value": "0.797",
+  "context": "nn_w24 at 0.863 (0.865, 0.863, 0.862), and dscnn_w16 at 0.797 (0.782, 0.797, 0.818), and tcn_w48's worst seed is ab",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ }
+]

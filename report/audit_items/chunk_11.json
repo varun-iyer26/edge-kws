@@ -1,0 +1,227 @@
+[
+ {
+  "id": 251,
+  "report_line": 53,
+  "value": "0.920",
+  "context": "| tcn_w32 | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 252,
+  "report_line": 53,
+  "value": "0.921",
+  "context": "| tcn_w32 | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 253,
+  "report_line": 53,
+  "value": "0.928",
+  "context": "| tcn_w32 | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 ",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 254,
+  "report_line": 53,
+  "value": "1.000",
+  "context": "| tcn_w32 | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 (0.924, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 255,
+  "report_line": 53,
+  "value": "1.000",
+  "context": "| tcn_w32 | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 (0.924, 0.927, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 256,
+  "report_line": 53,
+  "value": "1.000",
+  "context": "| tcn_w32 | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 (0.924, 0.927, 0.934) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 257,
+  "report_line": 53,
+  "value": "1.000",
+  "context": "| tcn_w32 | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 (0.924, 0.927, 0.934) | result",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 258,
+  "report_line": 53,
+  "value": "0.927",
+  "context": "tcn_w32 | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 (0.924, 0.927, 0.934) | results/eval_co",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 259,
+  "report_line": 53,
+  "value": "0.924",
+  "context": " | 0.921 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 (0.924, 0.927, 0.934) | results/eval_corrected",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 260,
+  "report_line": 53,
+  "value": "0.927",
+  "context": "1 (0.920, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 (0.924, 0.927, 0.934) | results/eval_corrected.csv |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 261,
+  "report_line": 53,
+  "value": "0.934",
+  "context": "0, 0.921, 0.928) | 1.000 (1.000, 1.000, 1.000) | 0.927 (0.924, 0.927, 0.934) | results/eval_corrected.csv |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 262,
+  "report_line": 54,
+  "value": "0.936",
+  "context": "| tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 263,
+  "report_line": 54,
+  "value": "0.931",
+  "context": "| tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 264,
+  "report_line": 54,
+  "value": "0.936",
+  "context": "| tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 265,
+  "report_line": 54,
+  "value": "0.940",
+  "context": "| tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 ",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 266,
+  "report_line": 54,
+  "value": "1.000",
+  "context": "| tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 (0.935, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 267,
+  "report_line": 54,
+  "value": "1.000",
+  "context": "| tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 (0.935, 0.941, 0",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 268,
+  "report_line": 54,
+  "value": "1.000",
+  "context": "| tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 (0.935, 0.941, 0.939) |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 269,
+  "report_line": 54,
+  "value": "1.000",
+  "context": "| tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 (0.935, 0.941, 0.939) | result",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 270,
+  "report_line": 54,
+  "value": "0.939",
+  "context": "tcn_w48 | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 (0.935, 0.941, 0.939) | results/eval_co",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 271,
+  "report_line": 54,
+  "value": "0.935",
+  "context": " | 0.936 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 (0.935, 0.941, 0.939) | results/eval_corrected",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 272,
+  "report_line": 54,
+  "value": "0.941",
+  "context": "6 (0.931, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 (0.935, 0.941, 0.939) | results/eval_corrected.csv |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 273,
+  "report_line": 54,
+  "value": "0.939",
+  "context": "1, 0.936, 0.940) | 1.000 (1.000, 1.000, 1.000) | 0.939 (0.935, 0.941, 0.939) | results/eval_corrected.csv |",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 274,
+  "report_line": 55,
+  "value": "64",
+  "context": "| 64-channel reference | 0.934 (0.934, 0.935",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ },
+ {
+  "id": 275,
+  "report_line": 55,
+  "value": "0.934",
+  "context": "| 64-channel reference | 0.934 (0.934, 0.935, 0.934) | 1.000 (1.000, 1",
+  "cited": [
+   "results/eval_corrected.csv"
+  ]
+ }
+]
