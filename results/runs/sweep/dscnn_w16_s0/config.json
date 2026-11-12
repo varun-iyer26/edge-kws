@@ -1,0 +1,47 @@
+{
+ "name": "dscnn_w16",
+ "model": {
+  "family": "dscnn",
+  "width": 16,
+  "depth": 4,
+  "in_frames": 98,
+  "in_bins": 40,
+  "num_classes": 12,
+  "feature_mean": 0.0,
+  "feature_std": 1.0,
+  "crop_frames": null
+ },
+ "feature": {
+  "kind": "logmel",
+  "sample_rate": 16000,
+  "clip_seconds": 1.0,
+  "window_ms": 30.0,
+  "hop_ms": 10.0,
+  "n_fft": 512,
+  "n_mels": 40,
+  "n_mfcc": 10,
+  "fmin_hz": 20.0,
+  "fmax_hz": 4000.0,
+  "log_offset": 1e-06
+ },
+ "augment": {
+  "enabled": true,
+  "time_shift_ms": 100.0,
+  "noise_prob": 0.8,
+  "snr_db_min": 0.0,
+  "snr_db_max": 20.0,
+  "min_speech_rms": 0.0001
+ },
+ "train": {
+  "epochs": 12,
+  "batch_size": 256,
+  "lr": 0.003,
+  "weight_decay": 0.01,
+  "warmup_epochs": 2.0,
+  "label_smoothing": 0.1,
+  "grad_clip": 5.0,
+  "precision": "auto",
+  "eval_batch_size": 1024,
+  "stats_clips": null
+ }
+}

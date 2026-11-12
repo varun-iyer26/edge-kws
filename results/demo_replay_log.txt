@@ -1,0 +1,17 @@
+edge-kws microphone demo, 2026-11-11T21:29:37-08:00
+model tcn_w48 seed 1: models/tcn_w48_s1/model_ptq.onnx
+int8 ONNX, onnxruntime 1 thread; hop 100 ms; window 1.0 s; smoothing 5 hops; threshold 0.7; refractory 1.0 s
+source: FILE REPLAY of $TMPDIR/replay_keywords.wav (20.0 s), not a microphone
+[  0.9 s] DETECTED 'yes'  smoothed score 0.712  (raw 0.915)
+[  2.6 s] DETECTED 'no'  smoothed score 0.829  (raw 0.938)
+[  4.8 s] DETECTED 'up'  smoothed score 0.737  (raw 0.877)
+[  7.0 s] DETECTED 'down'  smoothed score 0.739  (raw 0.897)
+[  9.2 s] DETECTED 'left'  smoothed score 0.706  (raw 0.906)
+[ 13.0 s] DETECTED 'on'  smoothed score 0.851  (raw 0.944)
+[ 14.7 s] DETECTED 'off'  smoothed score 0.802  (raw 0.901)
+[ 16.7 s] DETECTED 'stop'  smoothed score 0.869  (raw 0.928)
+[ 18.9 s] DETECTED 'go'  smoothed score 0.824  (raw 0.917)
+ran 200 hops over 20.0 s; per-hop front end and inference, this host: p50 1.18 ms, max 31.73 ms
+peak input amplitude 0.8565; 9 detections
+replay file: ten real test-split clips from the local subset, each followed by 1 s of digital silence, in this order:
+yes/105a0eea_nohash_1.wav no/2796ac50_nohash_1.wav up/2aa787cf_nohash_1.wav down/42beb5eb_nohash_0.wav left/b49caed3_nohash_2.wav right/03401e93_nohash_1.wav on/1fe4c891_nohash_0.wav off/1b4c9b89_nohash_2.wav stop/0cb74144_nohash_1.wav go/1acc97de_nohash_0.wav

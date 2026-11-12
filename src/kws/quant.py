@@ -212,16 +212,39 @@ def post_training_quantize(
 
 
 @torch.no_grad()
-def quantize_input(qm: QModel, feats: Tensor) -> Tensor:
-    """(B, T, F) float features to the int8 image the graph takes; shared by both paths."""
+def quantize_features(
+    feats: Tensor, family: str, crop_frames: int | None, feature_mean: float,
+    feature_inv_std: float, in_scale: float, in_zp: int,
+) -> Tensor:
+    """(B, T, F) float features to the int8 graph input: crop, standardize, lay out, quantize."""
     x = feats.float()
-    if qm.crop_frames is not None and x.shape[1] != qm.crop_frames:
-        start = (x.shape[1] - qm.crop_frames) // 2
-        x = x[:, start : start + qm.crop_frames]
-    x = (x - np.float32(qm.feature_mean)) * np.float32(qm.feature_inv_std)
-    x = x.transpose(1, 2).unsqueeze(-1) if qm.family == "tcn" else x.unsqueeze(1)
-    q = torch.round(x / np.float32(qm.in_scale)) + qm.in_zp
+    if crop_frames is not None and x.shape[1] != crop_frames:
+        start = (x.shape[1] - crop_frames) // 2
+        x = x[:, start : start + crop_frames]
+    x = (x - np.float32(feature_mean)) * np.float32(feature_inv_std)
+    x = x.transpose(1, 2).unsqueeze(-1) if family == "tcn" else x.unsqueeze(1)
+    q = torch.round(x / np.float32(in_scale)) + in_zp
     return q.clamp(QMIN, QMAX).to(torch.int8)
+
+
+def quantize_input(qm: QModel, feats: Tensor) -> Tensor:
+    """The int8 graph input for ``qm``; shared by the PyTorch and ONNX paths."""
+    return quantize_features(feats, qm.family, qm.crop_frames, qm.feature_mean,
+                             qm.feature_inv_std, qm.in_scale, qm.in_zp)
+
+
+def input_spec_from_onnx(model) -> dict:
+    """The arguments of :func:`quantize_features` stored in an exported graph's metadata."""
+    props = {p.key: p.value for p in model.metadata_props}
+    crop = props["crop_frames"]
+    return {
+        "family": props["family"],
+        "crop_frames": None if crop == "None" else int(crop),
+        "feature_mean": float(props["feature_mean"]),
+        "feature_inv_std": float(props["feature_inv_std"]),
+        "in_scale": float(props["input_scale"]),
+        "in_zp": int(props["input_zero_point"]),
+    }
 
 
 def qconv_forward(c: QConv, xq: Tensor) -> Tensor:

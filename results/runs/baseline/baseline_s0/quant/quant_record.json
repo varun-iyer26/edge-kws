@@ -1,0 +1,183 @@
+{
+ "run": "$KWS_ROOT/runs/baseline/baseline_s0",
+ "record_test_acc_float": 0.9335378323108384,
+ "created_at": "2026-11-12T05:22:59+00:00",
+ "git_commit": "aeb90fe118a0133486a4735ed4eabcfbc6a2a8fa-dirty",
+ "host": {
+  "hostname": "n3109",
+  "python": "3.12.16",
+  "platform": "Linux-4.18.0-553.147.1.el8_10.x86_64-x86_64-with-glibc2.28"
+ },
+ "slurm": {
+  "job_id": "43166970",
+  "array_job_id": null,
+  "array_task_id": null,
+  "node": "n3109",
+  "partition": "ckpt",
+  "restart_count": null
+ },
+ "scheme": "int8; per-channel symmetric weights; per-tensor affine activations; BN folded; int32 bias; onnxruntime requantization",
+ "calibration": {
+  "split": "train",
+  "clips": 1000,
+  "seed": 1
+ },
+ "flash_bytes": {
+  "weights_int8": 22016,
+  "bias_int32": 2352,
+  "scales_float32": 2400,
+  "zero_points_int8": 600,
+  "total": 27368
+ },
+ "peak_activation": {
+  "peak_bytes": 78720,
+  "peak_node": "conv1",
+  "peak_live": [
+   "a0",
+   "a1"
+  ],
+  "per_node": [
+   {
+    "node": "conv0",
+    "op": "QLinearConv",
+    "bytes": 66640
+   },
+   {
+    "node": "conv1",
+    "op": "QLinearConv",
+    "bytes": 78720
+   },
+   {
+    "node": "conv2",
+    "op": "QLinearConv",
+    "bytes": 32000
+   },
+   {
+    "node": "conv3",
+    "op": "QLinearConv",
+    "bytes": 32000
+   },
+   {
+    "node": "conv4",
+    "op": "QLinearConv",
+    "bytes": 32000
+   },
+   {
+    "node": "conv5",
+    "op": "QLinearConv",
+    "bytes": 32000
+   },
+   {
+    "node": "conv6",
+    "op": "QLinearConv",
+    "bytes": 32000
+   },
+   {
+    "node": "conv7",
+    "op": "QLinearConv",
+    "bytes": 32000
+   },
+   {
+    "node": "conv8",
+    "op": "QLinearConv",
+    "bytes": 32000
+   },
+   {
+    "node": "pool",
+    "op": "QLinearGlobalAveragePool",
+    "bytes": 16064
+   },
+   {
+    "node": "fc",
+    "op": "QLinearConv",
+    "bytes": 76
+   },
+   {
+    "node": "flatten",
+    "op": "Flatten",
+    "bytes": 24
+   },
+   {
+    "node": "dequant",
+    "op": "DequantizeLinear",
+    "bytes": 60
+   }
+  ]
+ },
+ "ptq": {
+  "validation": {
+   "n": 4445,
+   "acc_float": 0.9365579302587177,
+   "acc_folded": 0.9365579302587177,
+   "acc_int8_torch": 0.9347581552305961,
+   "acc_int8_onnx": 0.9347581552305961,
+   "onnx_vs_torch_int8": {
+    "logit_exact_fraction": 1.0,
+    "logit_max_abs_diff": 0,
+    "argmax_agreement": 1.0
+   }
+  },
+  "test": {
+   "n": 4890,
+   "acc_float": 0.9335378323108384,
+   "acc_folded": 0.9335378323108384,
+   "acc_int8_torch": 0.9319018404907975,
+   "acc_int8_onnx": 0.9319018404907975,
+   "onnx_vs_torch_int8": {
+    "logit_exact_fraction": 1.0,
+    "logit_max_abs_diff": 0,
+    "argmax_agreement": 1.0
+   }
+  }
+ },
+ "qat": {
+  "epochs": 2,
+  "lr": 0.0001,
+  "data": "clean training clips, no augmentation",
+  "log": [
+   {
+    "epoch": 1,
+    "train_loss": 0.721936680063558,
+    "train_acc": 0.9467540557376162
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.7168161528690941,
+    "train_acc": 0.9486769764103675
+   }
+  ],
+  "time_s": 43.92801117897034,
+  "flash_bytes": {
+   "weights_int8": 22016,
+   "bias_int32": 2352,
+   "scales_float32": 2400,
+   "zero_points_int8": 600,
+   "total": 27368
+  },
+  "validation": {
+   "n": 4445,
+   "acc_float": 0.9365579302587177,
+   "acc_folded": 0.9365579302587177,
+   "acc_int8_torch": 0.9338582677165355,
+   "acc_int8_onnx": 0.9338582677165355,
+   "onnx_vs_torch_int8": {
+    "logit_exact_fraction": 1.0,
+    "logit_max_abs_diff": 0,
+    "argmax_agreement": 1.0
+   }
+  },
+  "test": {
+   "n": 4890,
+   "acc_float": 0.9335378323108384,
+   "acc_folded": 0.9335378323108384,
+   "acc_int8_torch": 0.9321063394683027,
+   "acc_int8_onnx": 0.9321063394683027,
+   "onnx_vs_torch_int8": {
+    "logit_exact_fraction": 1.0,
+    "logit_max_abs_diff": 0,
+    "argmax_agreement": 1.0
+   }
+  }
+ },
+ "wall_time_s": 216.41590070724487
+}

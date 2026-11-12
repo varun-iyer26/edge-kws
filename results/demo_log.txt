@@ -1,0 +1,6 @@
+edge-kws microphone demo, 2026-11-11T21:30:16-08:00
+model tcn_w48 seed 1: models/tcn_w48_s1/model_ptq.onnx
+int8 ONNX, onnxruntime 1 thread; hop 100 ms; window 1.0 s; smoothing 5 hops; threshold 0.7; refractory 1.0 s
+source: microphone 'MacBook Pro Microphone' at 16000 Hz
+ran 200 hops over 20.0 s; per-hop front end and inference, this host: p50 1.14 ms, max 54.52 ms
+peak input amplitude 0.0372; 0 detections

@@ -197,3 +197,12 @@ def test_qat_finetune_converts_and_exports_consistently(clips):
     assert float((fake.argmax(1) == real.argmax(1)).float().mean()) >= 0.95
     cos = torch.nn.functional.cosine_similarity(fake.flatten(), real.flatten(), dim=0)
     assert float(cos) > 0.99
+
+
+def test_onnx_metadata_reproduces_the_input_quantization(clips):
+    from kws.quant import input_spec_from_onnx, quantize_features
+
+    feats, _ = clips
+    qm, _ = ptq(make_model("tcn", 32, feats), feats)
+    spec = input_spec_from_onnx(export_onnx(qm))
+    assert torch.equal(quantize_features(feats[:20], **spec), quantize_input(qm, feats[:20]))
