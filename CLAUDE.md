@@ -4,7 +4,7 @@ Noise-robust keyword spotting at a microcontroller budget. Training runs on UW H
 
 ## Invariants
 - Every number, log, figure, and screenshot in this repo is real output of code in this repo. A failed run is recorded with its diagnosis, not hidden. Synthetic or augmented data is labeled as such wherever it appears.
-- Report distributions, not bare means: per-seed values, min/median/max, every seed visible in figures. A mean appears only beside its spread.
+- Report distributions, not bare means: per-seed values, min/median/max, every seed visible in figures. A mean appears only beside its spread. At least three seeds per configuration; say so wherever a number is quoted, since three seeds give wide intervals.
 - Prose is plain American English in complete sentences, with no emojis and no personal names anywhere in the repo.
 - This project stands alone. It references no other research project, lab, paper, or repository.
 - Credentials: never read `~/.ssh/*` key files, never type a password, never handle a Duo prompt. Cluster access goes only through the user's shared SSH connection (`ssh klone ...`), which the user authenticates in their own terminal.
@@ -12,7 +12,7 @@ Noise-robust keyword spotting at a microcontroller budget. Training runs on UW H
 ## Cluster (UW Hyak, klone)
 - Alias `klone` in `~/.ssh/config` with ControlMaster sharing. Liveness check: `ssh -o BatchMode=yes klone true`.
 - No heavy compute on login nodes; all training through SLURM. `hyakalloc` lists accounts and partitions, `hyakstorage` lists quotas. Data, environments, and feature caches live under gscratch.
-- Whole-project budget: about 15 GPU-hours and 20 GB.
+- Whole-project budget: about 15 GPU-hours and 20 GB, and a three-hour wall-clock time box for the whole study. Queue time is the enemy: keep long-lived worker jobs that pull training configs from a queue directory instead of submitting a job per run, and take any idle non-P100 GPU type on `ckpt-all` rather than waiting for a specific one.
 - Wait on jobs with the Monitor tool or a background command that exits on completion, never a foreground sleep loop.
 
 ## Commands
