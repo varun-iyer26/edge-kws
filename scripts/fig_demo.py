@@ -67,7 +67,8 @@ def main() -> int:
     fig, axes = plt.subplots(n, 2, figsize=(15, 3.8 * n), squeeze=False,
                              gridspec_kw={"width_ratios": [1.15, 1]})
     panel(axes[0, 0], axes[0, 1], Path(args.live[0]), Path(args.live[1]),
-          "Live microphone, 20 s (MacBook Pro microphone): no detections, peak input amplitude 0.037")
+          "Live microphone, 20 s (MacBook Pro microphone): no detections, "
+          "peak input amplitude 0.037")
     if args.replay:
         panel(axes[1, 0], axes[1, 1], Path(args.replay[0]), Path(args.replay[1]),
               "Pipeline check: file replay of ten real test clips through the same code")
