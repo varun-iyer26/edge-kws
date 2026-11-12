@@ -1,0 +1,11 @@
+name,family,width,depth,input_frames,input_bins,macs,params_trainable,weights_folded,flash_bytes_est,peak_activation_bytes_est,mac_budget,flash_budget_bytes,ram_budget_bytes,under_mac_budget,under_flash_budget,under_ram_budget
+baseline,dscnn,64,4,98,40,7181568,23180,22016,29072,78720,2000000,65536,32768,False,True,False
+dscnn_w16,dscnn,16,4,98,40,1027392,2732,2432,4304,19680,2000000,65536,32768,True,True,True
+dscnn_w24,dscnn,24,4,98,40,1733088,4860,4416,7152,29520,2000000,65536,32768,True,True,True
+dscnn_w32,dscnn,32,4,98,40,2566784,7500,6912,10512,39360,2000000,65536,32768,False,True,False
+cnn2d_w12,cnn2d,12,3,98,40,1077984,4248,4140,4860,15680,2000000,65536,32768,True,True,True
+cnn2d_w16,cnn2d,16,3,98,40,1869312,7388,7248,8160,19680,2000000,65536,32768,True,True,True
+cnn2d_w24,cnn2d,24,3,98,40,4099968,16260,16056,17352,29520,2000000,65536,32768,False,True,True
+tcn_w32,tcn,32,4,98,40,790656,16844,16512,18576,5488,2000000,65536,32768,True,True,True
+tcn_w48,tcn,48,4,98,40,1637568,34476,33984,37008,6272,2000000,65536,32768,True,True,True
+tcn_w64,tcn,64,4,98,40,2785536,58252,57600,61584,7056,2000000,65536,32768,False,True,True

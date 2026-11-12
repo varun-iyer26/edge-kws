@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "edge-kws training run record",
+  "type": "object",
+  "required": [
+    "name", "group", "seed", "status", "config", "config_hash", "git_commit",
+    "created_at", "finished_at", "host", "slurm", "gpu", "precision_used",
+    "budget", "feature_stats", "train", "test"
+  ],
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "group": {"type": "string", "minLength": 1},
+    "seed": {"type": "integer", "minimum": 0},
+    "status": {"type": "string", "enum": ["complete"]},
+    "config": {"type": "object"},
+    "config_hash": {"type": "string", "pattern": "^[0-9a-f]{12}$"},
+    "git_commit": {"type": ["string", "null"]},
+    "created_at": {"type": "string"},
+    "finished_at": {"type": "string"},
+    "host": {
+      "type": "object",
+      "required": ["hostname", "python", "platform"],
+      "properties": {
+        "hostname": {"type": "string"},
+        "python": {"type": "string"},
+        "platform": {"type": "string"}
+      }
+    },
+    "slurm": {
+      "type": "object",
+      "required": ["job_id", "node", "partition", "restart_count"],
+      "properties": {
+        "job_id": {"type": ["string", "null"]},
+        "array_job_id": {"type": ["string", "null"]},
+        "array_task_id": {"type": ["string", "null"]},
+        "node": {"type": ["string", "null"]},
+        "partition": {"type": ["string", "null"]},
+        "restart_count": {"type": ["string", "null"]}
+      }
+    },
+    "gpu": {
+      "type": "object",
+      "required": ["torch_version", "cuda_runtime", "name", "compute_capability", "driver_version"],
+      "properties": {
+        "torch_version": {"type": "string"},
+        "cuda_runtime": {"type": ["string", "null"]},
+        "cudnn": {"type": ["integer", "null"]},
+        "name": {"type": ["string", "null"]},
+        "compute_capability": {"type": ["string", "null"]},
+        "driver_version": {"type": ["string", "null"]}
+      }
+    },
+    "precision_used": {"type": "string", "enum": ["bf16", "fp16", "fp32"]},
+    "budget": {
+      "type": "object",
+      "required": ["macs", "params_trainable", "weights_folded", "flash_bytes_est",
+                   "peak_activation_bytes_est", "under_mac_budget", "under_flash_budget",
+                   "under_ram_budget"],
+      "properties": {
+        "macs": {"type": "integer", "minimum": 1},
+        "params_trainable": {"type": "integer", "minimum": 1},
+        "weights_folded": {"type": "integer", "minimum": 1},
+        "flash_bytes_est": {"type": "integer", "minimum": 1},
+        "peak_activation_bytes_est": {"type": "integer", "minimum": 1},
+        "under_mac_budget": {"type": "boolean"},
+        "under_flash_budget": {"type": "boolean"},
+        "under_ram_budget": {"type": "boolean"}
+      }
+    },
+    "feature_stats": {
+      "type": "object",
+      "required": ["mean", "std", "clips_used"],
+      "properties": {
+        "mean": {"type": "number"},
+        "std": {"type": "number", "exclusiveMinimum": 0},
+        "clips_used": {"type": "integer", "minimum": 1}
+      }
+    },
+    "train": {
+      "type": "object",
+      "required": ["epochs_target", "epochs_completed", "steps", "best_val_acc", "best_epoch",
+                   "final_train_loss", "wall_time_s", "sessions", "train_clips",
+                   "validation_clips"],
+      "properties": {
+        "epochs_target": {"type": "integer", "minimum": 1},
+        "epochs_completed": {"type": "integer", "minimum": 1},
+        "steps": {"type": "integer", "minimum": 1},
+        "best_val_acc": {"type": "number", "minimum": 0, "maximum": 1},
+        "best_epoch": {"type": "integer", "minimum": 1},
+        "final_train_loss": {"type": "number"},
+        "wall_time_s": {"type": "number", "minimum": 0},
+        "sessions": {"type": "integer", "minimum": 1},
+        "train_clips": {"type": "integer", "minimum": 1},
+        "validation_clips": {"type": "integer", "minimum": 1}
+      }
+    },
+    "test": {
+      "type": "object",
+      "required": ["acc", "loss", "n", "per_class_acc", "confusion"],
+      "properties": {
+        "acc": {"type": "number", "minimum": 0, "maximum": 1},
+        "loss": {"type": "number"},
+        "n": {"type": "integer", "minimum": 1},
+        "per_class_acc": {
+          "type": "object",
+          "additionalProperties": {"type": "number", "minimum": 0, "maximum": 1}
+        },
+        "confusion": {
+          "type": "array",
+          "minItems": 12,
+          "maxItems": 12,
+          "items": {"type": "array", "minItems": 12, "maxItems": 12, "items": {"type": "integer"}}
+        }
+      }
+    }
+  }
+}
