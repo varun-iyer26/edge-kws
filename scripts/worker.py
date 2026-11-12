@@ -30,6 +30,11 @@ Item format (JSON)::
      "config_json": {...},           # an inline config dict
      "epochs": 3, "max_train_clips": 512}   # optional overrides
     {"kind": "probe", "group": "probe"}      # scripts/cuda_probe.py
+    {"kind": "quant", "run": "baseline/baseline_s0",
+     "args": ["--qat-epochs", "2"]}          # scripts/quantize.py on a finished run
+
+Any item may carry ``"requires": [paths]`` (environment variables expanded);
+it stays in ``pending/`` until every path exists, and later items may run first.
 
 Run records go to ``$KWS_RUNS_DIR/<group>/...``; ``scripts/pull_results.sh``
 copies them into ``results/runs/`` on the laptop.
@@ -96,6 +101,19 @@ def split_owner(path: Path) -> tuple[str, str]:
     return owner, name
 
 
+def ready(path: Path) -> bool:
+    """False while any file in the item's ``requires`` list is missing.
+
+    An unreadable item counts as ready so that it is claimed and moved to failed/.
+    """
+    try:
+        item = json.loads(path.read_text())
+    except (OSError, ValueError):
+        return True
+    reqs = item.get("requires", []) if isinstance(item, dict) else []
+    return all(Path(os.path.expandvars(r)).exists() for r in reqs)
+
+
 def claim(queue: Path, me: str) -> Path | None:
     """Return a running/ item this worker now owns, or None if there is no work."""
     running = queue / "running"
@@ -116,6 +134,8 @@ def claim(queue: Path, me: str) -> Path | None:
                 log(f"reclaimed {name} from finished job {owner}")
                 return dest
     for p in sorted((queue / "pending").glob("*.json")):
+        if not ready(p):
+            continue
         dest = running / f"{me}__{p.name}"
         try:
             os.rename(p, dest)
@@ -133,6 +153,10 @@ def build_command(item: dict, item_path: Path, args) -> list[str]:
     if kind == "probe":
         out = Path(args.runs_dir) / group / f"cuda_probe_{owner_id()}" / "record.json"
         return [py, str(HERE / "cuda_probe.py"), "--out", str(out)]
+    if kind == "quant":
+        run_dir = Path(args.runs_dir) / item["run"]
+        return [py, str(HERE / "quantize.py"), "--run-dir", str(run_dir),
+                "--cache", args.cache, *[str(a) for a in item.get("args", [])]]
     if kind != "train":
         raise ValueError(f"unknown item kind {kind!r}")
     cmd = [

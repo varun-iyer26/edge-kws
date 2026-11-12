@@ -52,3 +52,17 @@ def test_claim_order_and_own_resume(tmp_path):
     (q / "running" / "777__050_resume.json").rename(q / "done" / "050_resume.json")
     assert worker.claim(q, "777").name == "777__100_a.json"
     assert (q / "pending" / "200_b.json").exists()
+
+
+def test_item_waits_for_required_files(tmp_path):
+    q = tmp_path / "queue"
+    for sub in worker.SUBDIRS:
+        (q / sub).mkdir(parents=True)
+    gate = tmp_path / "cache_meta.json"
+    (q / "pending" / "100_gated.json").write_text(json.dumps({"requires": [str(gate)]}))
+    (q / "pending" / "200_free.json").write_text("{}")
+    assert worker.claim(q, "1").name == "1__200_free.json"
+    (q / "running" / "1__200_free.json").rename(q / "done" / "200_free.json")
+    assert worker.claim(q, "1") is None
+    gate.write_text("{}")
+    assert worker.claim(q, "1").name == "1__100_gated.json"
