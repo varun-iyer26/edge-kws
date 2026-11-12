@@ -5,15 +5,19 @@ appended at the end of each section; nothing is deleted, only marked superseded.
 
 ## Current phase
 
-Phase 0 (prompting protocol, scaffold, access) in progress.
+Stopped on 2026-11-11 at about 19:50 local time at the parent session's
+request: the user is restarting the project as phase-by-phase sessions with
+their own prompts, so the one-shot run of `BRIEF.md` ended after Phase 0 was
+committed and pushed and while Phase 1 and Phase 2 code was written and
+tested locally but not committed. See "Hand-over" at the end of this file.
 
 ## Status by phase
 
 | Phase | State | Check |
 | --- | --- | --- |
-| 0 Protocol, scaffold, access | in progress | pending |
-| 1 Data and features | not started | |
-| 2 Baseline | not started | |
+| 0 Protocol, scaffold, access | complete, pushed (95ae65f) | pytest 6 passed, ruff clean, inventory and PROMPTING.md exist |
+| 1 Data and features | code written and tested on synthetic data; real-data job running on klone | pending on the real subset |
+| 2 Baseline | code written and tested on CPU (training loop, exact resume, schema); nothing trained | pending |
 | 3 Architecture sweep | not started | |
 | 4 Quantization and budget | not started | |
 | 5 Robustness | not started | |
@@ -142,3 +146,162 @@ Phase 0 (prompting protocol, scaffold, access) in progress.
   twenty-five non-target words. They appear only as data labels in the
   manifest's word counts, which must stay truthful; no person is named.
 
+### Phase 2.2 (brought forward), published reference numbers (one Haiku worker)
+
+- Worker E (Hello Edge and CMSIS-NN PDFs, 5 tool calls, 15 records). Hello
+  Edge DS-CNN S: 94.4 percent, 38.6 KB memory for 8-bit weights and
+  activations (not a parameter count), 5.4M operations, where operations are
+  "the total number of multiplications and additions"; S class budget 80 KB
+  and 6 MOps at 10 inferences per second; input 49 frames by 40 MFCC in the
+  general description (the small models' exact feature setting is not in the
+  extracted text). CMSIS-NN: 24.7M ops in 99.1 ms on a NUCLEO-F746ZG
+  (Cortex-M7, 216 MHz), "about 249 MOps per second". Not found: an explicit
+  statement that one MAC is two operations in either paper. Action:
+  `docs/BUDGET.md` derives the 2.0M-MAC budget from 249 MOps/s at two
+  operations per MAC (checked by reproducing the DS-CNN S count) at a 168 MHz
+  Cortex-M4F, states the 100 MHz sensitivity, and marks the budget as an
+  estimate. The DS-CNN S comparison in Phase 2.2 will note the input geometry
+  difference (49 x 10 or 49 x 40 MFCC versus this project's 98 x 40 log-mel).
+
+## Phase 2 decisions
+
+- D2.1 MAC budget 2.0 million per inference, flash 64 kB, RAM 32 kB; see
+  `docs/BUDGET.md`. Reason: the brief fixes flash and RAM; the MAC figure is
+  derived from CMSIS-NN's measured throughput and is the only defensible
+  published basis found.
+- D2.2 Baseline architecture: the published DS-CNN S geometry (64 channels,
+  10 x 4 stride-2 stem, four depthwise-separable blocks) on this project's
+  98 x 40 log-mel input, with stride 2 in the first block so the feature map
+  is 25 x 10. At 7.2M MACs and about 63 kB of stem activations it exceeds the
+  MAC and RAM budgets; it is the literature reference, not a candidate. The
+  sweep's `dscnn` widths 16, 24, and 32 bracket the MAC budget (1.03M, 1.73M,
+  2.57M).
+- D2.3 Families share one skeleton (stem, blocks, global average pool,
+  linear) and have no residual connections, so the inference graph is a
+  chain of convolutions and the peak activation is the largest input plus
+  output of one layer. Reason: keeps the ONNX int8 graph to operators that
+  fuse into QLinearConv, and makes the RAM accounting exact.
+
+## Hand-over (2026-11-11)
+
+### What exists locally (uncommitted on top of 95ae65f)
+
+- `src/kws/features.py` (log-mel and MFCC front end, 98 x 40 framing),
+  `data.py` (scan, twelve-class splits, silence rendering), `cache.py`
+  (int16 waveform and float16 feature caches), `models.py` (dscnn, cnn2d,
+  tcn families; BatchNorm folding), `budget.py` (MAC, flash, RAM counters and
+  the 2.0M-MAC budget), `augment.py` (time shift, SNR-based noise mixing),
+  `configs.py` (baseline, 9 sweep configs, 7 ablation variants), `records.py`
+  and `results/schema.json` (run record schema), `train.py` (AdamW, warmup
+  plus cosine, label smoothing, bf16 or fp16 fallback, per-epoch checkpoint
+  with exact resume, test on the best-validation weights).
+- Scripts: `download_data.py`, `make_subset.py`, `build_splits.py`,
+  `cache_features.py`, `fig_data.py`, `train.py`, `make_jobs.py`,
+  `aggregate.py`, `fig_curves.py`, `budget_table.py`; `slurm/prepare_data.sbatch`
+  and `slurm/train_array.sbatch`; job lists in `slurm/jobs/`.
+- `docs/BUDGET.md` (budget derivation), `results/model_budgets.csv` (static
+  costs of all ten configurations), `results/cluster_inventory.md` now with the
+  remote environment freeze appended.
+- All 43 tests pass locally (`python -m pytest -q`: 39 passed, 4 skipped
+  because `data/subset` is not present yet); `ruff check` is clean.
+- `scripts/sync.sh` now writes `.git_commit` (hash, with `-dirty` when the tree
+  has uncommitted changes) into the mirror so run records carry the commit.
+
+### What exists on the cluster
+
+- Project tree `/gscratch/scrubbed/$USER/edge-kws` with `env.sh`, a Python
+  3.12.16 venv (torch 2.15.0+cu132, pinned stack), and the repository mirror
+  synced from the dirty tree at commit 95ae65f. Disk: about 12 GB (tools and
+  uv cache 8.6 GB, data 3.3 GB and growing).
+- Job 43162824 (`kws-data`, CPU, partition ckpt, 3 h limit, requeue) was
+  running at hand-over: the archive downloaded as 2,428,923,189 bytes with
+  SHA-256 af14739ee7dc311471de98f5f9d2c9191b18aedfe957f4a6ff791c709868ff58
+  (measured; the TFDS catalog's 2.37 GiB is the only published figure), and
+  extraction had started. When it finishes it leaves `data_manifest.json`,
+  `subset_manifest.json`, `splits_summary.json`, `cache_meta.json`, and
+  `disk_usage.txt` under `$KWS_RUNS_DIR/data/`, the 2,000-clip subset under
+  `$KWS_DATA_DIR/subset/`, and the caches under `$KWS_CACHE_DIR/logmel40/`.
+  `scancel 43162824` stops it if the restart does not want it.
+- The GPU probe of the cu132 torch build (job 43162853, a 5-minute srun on
+  ckpt-all) had not started at hand-over. Its local ssh client was stopped,
+  and an attempt to `scancel` it was blocked by the session's permission
+  settings, so it may still be pending; if it runs it exits within seconds.
+  The CUDA build has not yet been exercised on a GPU node.
+
+### What was not done
+
+- No training job was submitted; nothing after Phase 0 was committed or
+  pushed. The Phase 1 check (`pytest tests/test_data.py` on the real subset,
+  the two data figures) has not been run.
+
+### Suggested next steps for the phase-by-phase restart
+
+1. `scripts/pull_results.sh data` to fetch the data manifests into
+   `results/data/`; rsync the remote `data/subset` to local `data/subset`;
+   run `python -m pytest -q tests/test_data.py` and
+   `python scripts/fig_data.py --summary results/data/splits_summary.json --subset data/subset --out figures`.
+2. Commit Phase 1, then verify torch.cuda on a non-P100 node before the
+   baseline: `sbatch --array=0-4 slurm/train_array.sbatch baseline slurm/jobs/baseline.txt`.
+
+
+## Restart session 1 (2026-11-11)
+
+- D2.4 Training goes through a directory work queue drained by long-lived GPU
+  workers (`scripts/worker.py`, `slurm/worker.sbatch`) instead of one job per
+  run. Reason: the account's own GPU partitions are full and every `ckpt-all`
+  submission waits in the queue; two workers with a 2.5-hour limit and
+  `--requeue` pay that wait once. Queue at `$KWS_ROOT/queue/{pending,running,
+  done,failed}`; items claimed by atomic rename in file-name order; a requeued
+  job resumes the items tagged with its own job id, and items of jobs no
+  longer in `squeue` are reclaimed. `touch $KWS_ROOT/queue/STOP` drains the
+  workers after their current item. Workers return their item to `pending/`
+  and exit with 8 minutes of walltime left.
+- Worker jobs 43164636 and 43164637 submitted (ckpt-all, one GPU, P100 nodes
+  excluded). The queue head is `000_cuda_probe.json` (`scripts/cuda_probe.py`),
+  whose record lands at `$KWS_RUNS_DIR/probe/cuda_probe_<jobid>/record.json`.
+  The old one-off probe 43162853 is still pending and is now redundant.
+
+### Restart review of the Phase 1 and 2 code (one Haiku worker plus the orchestrator)
+
+- Worker F (code review of `data.py`, `features.py`, `augment.py`, `cache.py`
+  against the D1.1 to D1.4 specification; 10 tool calls, all sources loaded)
+  returned four findings and confirmed the rest of the specification: list-file
+  splits, held-out noise excluded everywhere, (seed, split) generator, ceil
+  counts, silence gain, zero-fill shift, SNR gain with the near-zero skip, 98
+  frames, mel partition of unity, orthonormal DCT, int16 and float16 caches.
+  - major, `train.py`: normalization statistics came from the first
+    `stats_clips` (4096) training clips. Confirmed and worse than stated: the
+    cache is in split-definition order, grouped by word, so the prefix was
+    almost entirely one word with no silence. Fixed: `stats_clips` is now null
+    by default and the statistics use every training clip (D1.4), matching
+    `train_mean` in the cache's `meta.json`; an integer value takes a
+    fixed-seed random subset, never a prefix.
+  - major, `cache.py`: a partial feature rebuild with a different front-end
+    config left stale splits described by the new config. Confirmed. Fixed:
+    such a rebuild now raises; test added.
+  - nit, `train.py`: epoch-order and augmentation seeds collided across run
+    seeds 500 apart. Fixed with `SeedSequence((seed, epoch, stream))`.
+  - nit, `data.py`: hidden directories were scanned as words. Fixed: names
+    starting with a dot are skipped.
+- Orchestrator review of the training loop against the training specification
+  (AdamW with decoupled decay, warmup plus cosine, label smoothing 0.1, bf16 or
+  fp16 with dynamic loss scaling, gradient clipping, checkpoint-restart,
+  per-epoch CSV, schema-validated record). Met as written: AdamW with decay on
+  weight tensors only, linear warmup then cosine to zero, smoothing 0.1 on the
+  training loss (validation and test loss are unsmoothed cross-entropy),
+  clipping at norm 5 after unscaling, atomic per-epoch checkpoints with RNG
+  state, record with config hash, commit, job id, node, GPU, and wall time
+  validated against `results/schema.json`. Defects found and fixed:
+  - `torch.cuda.is_bf16_supported()` returns True when bf16 is only emulated
+    (checked in the installed torch 2.15 source), so RTX 2080 Ti nodes would
+    have trained in slow emulated bf16 rather than fp16 with loss scaling.
+    `auto` now requires compute capability 8.0 or later; an explicit `bf16`
+    on an older GPU raises.
+  - A preemption after a log row was appended but before the checkpoint was
+    saved left a duplicate epoch row on resume. The log is now rewritten on
+    resume to the rows the checkpoint covers; the resume test covers it.
+  - `git_commit` read the `.git_commit` marker that `sync.sh` leaves in the
+    laptop checkout, so local runs recorded the hash of the last sync. It now
+    reads git whenever `.git` exists and the marker only on the mirror.
+  - `--max-train-clips` took a prefix of the word-sorted cache; it now takes a
+    fixed-seed random subset.
