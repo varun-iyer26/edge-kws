@@ -1,0 +1,109 @@
+{
+ "dataset": "Google Speech Commands",
+ "version": "0.02",
+ "subset": false,
+ "url": "http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz",
+ "archive": "speech_commands_v0.02.tar.gz",
+ "archive_bytes": 2428923189,
+ "archive_sha256": "af14739ee7dc311471de98f5f9d2c9191b18aedfe957f4a6ff791c709868ff58",
+ "published_size_note": "TensorFlow Datasets catalog lists 'Download size: 2.37 GiB' for speech_commands",
+ "license": "CC BY 4.0",
+ "license_source": "Warden 2018, arXiv:1804.03209, section on licensing: 'this dataset has been released under the Creative Commons BY 4.0 license'",
+ "downloaded_at_utc": "2026-11-12T04:45:36+00:00",
+ "extracted_root": "/gscratch/scrubbed/$USER/edge-kws/data/speech_commands_v0.02",
+ "n_clips": 105829,
+ "n_words": 35,
+ "target_words": [
+  "yes",
+  "no",
+  "up",
+  "down",
+  "left",
+  "right",
+  "on",
+  "off",
+  "stop",
+  "go"
+ ],
+ "clips_by_list_file": {
+  "train": 84843,
+  "validation": 9981,
+  "test": 11005
+ },
+ "word_counts": {
+  "backward": 1664,
+  "bed": 2014,
+  "bird": 2064,
+  "cat": 2031,
+  "dog": 2128,
+  "down": 3917,
+  "eight": 3787,
+  "five": 4052,
+  "follow": 1579,
+  "forward": 1557,
+  "four": 3728,
+  "go": 3880,
+  "happy": 2054,
+  "house": 2113,
+  "learn": 1575,
+  "left": 3801,
+  "marvin": 2100,
+  "nine": 3934,
+  "no": 3941,
+  "off": 3745,
+  "on": 3845,
+  "one": 3890,
+  "right": 3778,
+  "seven": 3998,
+  "sheila": 2022,
+  "six": 3860,
+  "stop": 3872,
+  "three": 3727,
+  "tree": 1759,
+  "two": 3880,
+  "up": 3723,
+  "visual": 1592,
+  "wow": 2123,
+  "yes": 4044,
+  "zero": 4052
+ },
+ "background_noise": {
+  "doing_the_dishes.wav": {
+   "frames": 1522930,
+   "seconds": 95.183,
+   "samplerate": 16000
+  },
+  "dude_miaowing.wav": {
+   "frames": 988891,
+   "seconds": 61.806,
+   "samplerate": 16000
+  },
+  "exercise_bike.wav": {
+   "frames": 980062,
+   "seconds": 61.254,
+   "samplerate": 16000
+  },
+  "pink_noise.wav": {
+   "frames": 960000,
+   "seconds": 60.0,
+   "samplerate": 16000
+  },
+  "running_tap.wav": {
+   "frames": 978488,
+   "seconds": 61.156,
+   "samplerate": 16000
+  },
+  "white_noise.wav": {
+   "frames": 960000,
+   "seconds": 60.0,
+   "samplerate": 16000
+  }
+ },
+ "files_in_root": [
+  ".DS_Store",
+  "LICENSE",
+  "README.md",
+  "testing_list.txt",
+  "validation_list.txt"
+ ]
+}

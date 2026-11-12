@@ -1,0 +1,2 @@
+16G	$KWS_ROOT/data
+1.8G	$KWS_ROOT/cache

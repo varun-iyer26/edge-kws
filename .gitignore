@@ -1,5 +1,5 @@
 # Data, feature caches, checkpoints: large and regenerable from scripts/.
-data/
+/data/
 cache/
 checkpoints/
 *.ckpt

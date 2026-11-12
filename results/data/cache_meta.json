@@ -1,0 +1,46 @@
+{
+ "feature_config": {
+  "kind": "logmel",
+  "sample_rate": 16000,
+  "clip_seconds": 1.0,
+  "window_ms": 30.0,
+  "hop_ms": 10.0,
+  "n_fft": 512,
+  "n_mels": 40,
+  "n_mfcc": 10,
+  "fmin_hz": 20.0,
+  "fmax_hz": 4000.0,
+  "log_offset": 1e-06
+ },
+ "clip_samples": 16000,
+ "splits": {
+  "train": {
+   "clips": 36923,
+   "shape": [
+    98,
+    40
+   ],
+   "feat_sha256": "e5b30b2f58c91e3c5d1d4f1a999a8276723f52ddf02a3cc6ad8bd6ccbcb5ce7b",
+   "mean": -5.773703538662213,
+   "std": 4.991557592573677
+  },
+  "validation": {
+   "clips": 4445,
+   "shape": [
+    98,
+    40
+   ],
+   "feat_sha256": "b6733f1b36984af30271e4eb46a9ccda780bb487fbdcb7b4685ba90f11013647"
+  },
+  "test": {
+   "clips": 4890,
+   "shape": [
+    98,
+    40
+   ],
+   "feat_sha256": "518a7b78b924c8717b56523bcd706819e3376b32117804d02540d82c1b7e8419"
+  }
+ },
+ "train_mean": -5.773703538662213,
+ "train_std": 4.991557592573677
+}

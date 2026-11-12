@@ -36,7 +36,10 @@ def class_histogram(summary: dict, out: Path) -> None:
         ax.set_ylabel("clips")
         for i, c in enumerate(counts):
             ax.text(i, c, f"{c}", ha="center", va="bottom", fontsize=6)
-    fig.suptitle("Twelve-class split sizes (unknown and silence are 10% of the keyword count each)")
+    fig.suptitle(
+        "Twelve-class split sizes (unknown and silence are 10% of the keyword count each; "
+        "silence clips are synthesized from training noise recordings)"
+    )
     fig.tight_layout()
     fig.savefig(out)
     plt.close(fig)

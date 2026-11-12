@@ -305,3 +305,39 @@ tested locally but not committed. See "Hand-over" at the end of this file.
     reads git whenever `.git` exists and the marker only on the mirror.
   - `--max-train-clips` took a prefix of the word-sorted cache; it now takes a
     fixed-seed random subset.
+
+## Dataset facts and sources (beside `results/data/data_manifest.json`)
+
+Checked 2026-11-11 for the restart. "Read" means read directly in the source;
+"summarized" means it reached this project through a fetch summarizer.
+
+| Fact | Value | Source and quote | Confidence |
+| --- | --- | --- | --- |
+| License | CC BY 4.0 | Archive `README.md`: "It's licensed under the Creative Commons BY 4.0 license"; archive `LICENSE` is the "Attribution 4.0 International" text (read on klone) | high |
+| Canonical URL | `http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz` (used by `scripts/download_data.py`) | Archive `README.md`: "Its original location was at http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz" (read); same URL as a link annotation in the paper PDF (summarized) | high |
+| Mirror URL | `https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_v0.02.tar.gz` | TensorFlow `speech_commands/train.py`, `--data_url` default (read with curl) | high |
+| Clip count | 105,829 | Archive `README.md`: "version 0.02 of the data set containing 105,829 audio files"; 105,835 wav files on disk = 105,829 + 6 noise files (counted) | high |
+| Twelve classes | ten words plus silence and unknown | `train.py`: `default='yes,no,up,down,left,right,on,off,stop,go'` for `--wanted_words` (read); `input_data.py`: "return [SILENCE_LABEL, UNKNOWN_WORD_LABEL] + wanted_words" (summarized) | high / medium |
+| Split definition | `validation_list.txt` and `testing_list.txt`; everything else is train | Archive `README.md`: "included in this archive as validation_list.txt and testing_list.txt", "Any files that aren't in either of these lists can be considered to be part of the training set" (read) | high |
+| Augmentation recipe (TensorFlow example) | shift 100 ms, noise on 80 percent of clips at volume up to 0.1, silence 10 percent, unknown 10 percent | `train.py` argument definitions, read with curl: `--time_shift_ms` `default=100.0`, `--background_frequency` `default=0.8`, `--background_volume` `default=0.1`, `--silence_percentage` `default=10.0`, `--unknown_percentage` `default=10.0`; shift draw "time_shift_amount = np.random.randint(-time_shift, time_shift)" in `input_data.py` (summarized, and quoted earlier by Worker D) | high |
+
+Deviation from the example recipe, kept from D1.3: noise is mixed at an SNR
+uniform in [0, 20] dB rather than a volume, so the level is interpretable.
+
+Not confirmed: the paper PDF (arXiv 1804.03209) could not be read as text by
+the worker, so no fact above rests on the paper. The TFDS catalog shows CC BY
+4.0 for the article, and notes that its separate test archive uses regular
+one-second silence files; this project renders silence from training noise in
+every split and uses the in-archive `testing_list.txt`, whose test split here
+has 4,890 items.
+
+Worker G (Haiku, two passes, 9 tool calls in total) returned 16 then 11
+records, all summarized and medium confidence. It did not fetch the PDF on the
+first pass, and its first-pass augmentation quotes were help strings without
+the numeric defaults; it was sent back once. Action: the license, URL, split,
+and train.py defaults above were re-checked directly by the orchestrator, and
+those rows cite the direct reads.
+
+Split sizes (seed 0, `results/data/splits_summary.json`): train 36,923,
+validation 4,445, test 4,890. Training noise: doing_the_dishes, dude_miaowing,
+pink_noise, white_noise. Held-out noise: exercise_bike, running_tap.
