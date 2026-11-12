@@ -367,3 +367,21 @@ pink_noise, white_noise. Held-out noise: exercise_bike, running_tap.
 - Provenance note: run records read the commit marker that `sync.sh` leaves on
   the mirror when the record is written, so a sync during a run stamps that run
   with the later marker.
+
+## Ablation from tcn_w48 (2026-11-11, results/ablation.csv, figures/ablation.pdf)
+
+- Base chosen from the sweep: tcn_w48, test accuracy 0.931 / 0.936 / 0.940
+  (min / median / max, 3 seeds), every seed above every tcn_w32 seed.
+- Nine runs, all forced to fp32 so CPU and GPU workers compute the same
+  arithmetic; base rerun in the same group so deltas are paired by seed. The
+  CPU base seed 2 reproduced its sweep accuracy exactly (0.9403).
+- 0.5 s input: -9.5 points mean (per seed -9.06, -9.43, -10.02); unknown
+  accuracy falls from about 0.84 to about 0.68. Matters.
+- No augmentation: +1.3 points on the clean test set (per seed +1.57, +1.53,
+  +0.86). Augmentation exists for noise robustness, which this clean test does
+  not measure; every base run's best epoch was the last (12), so the
+  augmented runs had not converged at 12 epochs.
+- Bootstrap intervals over three paired deltas are the range of those deltas;
+  they are wide and coarse by construction.
+- Silence accuracy is 1.000 in base and no-augmentation runs; see the silence
+  leakage note.
